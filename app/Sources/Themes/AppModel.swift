@@ -420,6 +420,10 @@ final class AppModel {
         }
     }
 
+    /// While the grid scrolls, read by each card's lift: a card that slides under a resting pointer does not rise.
+    /// Not observed, so setting it redraws nothing.
+    @ObservationIgnored static var gridScrolling = false
+
     /// The grid moved, which it does on every frame of a scroll. A card's preview stops at once (the web view would
     /// ride along with the grid, and each card passing a resting pointer would load its page); the detail pane plays
     /// meanwhile, and the card under the pointer plays once the grid has rested for a quarter of a second.
@@ -428,6 +432,7 @@ final class AppModel {
         guard !isScrolling else { return }
         Probe.count("scroll-start")
         isScrolling = true
+        Self.gridScrolling = true
         stills.paused = true
         pointer = nil
         hoverTask?.cancel()
@@ -437,6 +442,7 @@ final class AppModel {
             guard let self else { return }
             Probe.count("scroll-rest")
             self.isScrolling = false
+            Self.gridScrolling = false
             self.stills.paused = false
             self.settle(on: self.pointer)
         }

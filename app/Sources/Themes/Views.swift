@@ -35,10 +35,10 @@ struct BrowseActions {
     var scrolled: () -> Void = {}
 }
 
-/// Where a card's picture comes from: the decoded picture if it is in memory now, and a way to wait for it.
+/// Where a picture comes from: the decoded picture if it is in memory now, and a way to wait for it.
 struct StillSource {
-    var now: (ThemeScene, String, Edges?) -> CGImage? = { _, _, _ in nil }
-    var load: (ThemeScene, String, Edges?) async -> CGImage? = { _, _, _ in nil }
+    var now: (ThemeScene, String, Edges?, PictureForm) -> CGImage? = { _, _, _, _ in nil }
+    var load: (ThemeScene, String, Edges?, PictureForm) async -> CGImage? = { _, _, _, _ in nil }
 }
 
 /// Where the moving preview plays. Asked only by the small views that show it, so a hover redraws those and not the
@@ -61,7 +61,8 @@ struct BrowseRoot: View {
                 // hovered and the pictures are read inside the cards' own small views, never here, so neither redraws
                 // the window
                 BrowseView(state: state, query: $model.query,
-                           stills: StillSource(now: { model.stills.now($0, scheme: $1, strip: $2) }, load: { await model.stills.load($0, scheme: $1, strip: $2) }),
+                           stills: StillSource(now: { model.stills.now($0, scheme: $1, strip: $2, form: $3) },
+                                               load: { await model.stills.load($0, scheme: $1, strip: $2, form: $3) }),
                            place: PreviewPlace(onCard: { id in model.hovered == id && model.state?.selected != id },
                                                inDetail: { model.hovered == nil || model.hovered == model.state?.selected }),
                            scheme: model.scheme(for:), folders: model.folders,
@@ -76,7 +77,9 @@ struct BrowseRoot: View {
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
-        .frame(minWidth: 980, minHeight: 600)
+        .frame(minWidth: 1000, minHeight: 620)
+        .background(Theme.canvas)
+        .tint(Theme.accent)
     }
 }
 
@@ -85,29 +88,41 @@ struct MissingMod: View {
     @State private var copied = false
 
     var body: some View {
-        VStack(spacing: 12) {
+        VStack(spacing: Theme.Space.l) {
+            AppMark(size: 72)
+                .shadow(color: .black.opacity(0.18), radius: 8, y: 4)
             Text(ModInstall.missing)
-                .foregroundStyle(.secondary)
-            HStack(spacing: 8) {
+                .font(.system(size: 15, weight: .semibold))
+            HStack(spacing: Theme.Space.s) {
                 Text(ModInstall.command)
-                    .font(.system(.body, design: .monospaced))
+                    .font(.system(size: 12, design: .monospaced))
                     .textSelection(.enabled)
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 6)
-                    .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
-                Button(copied ? "Copied" : "Copy") {
+                    .padding(.horizontal, Theme.Space.m)
+                    .padding(.vertical, Theme.Space.s)
+                    .background(Theme.well, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+                    .overlay { RoundedRectangle(cornerRadius: 8, style: .continuous).strokeBorder(Theme.hairline) }
+                Button {
                     NSPasteboard.general.clearContents()
                     NSPasteboard.general.setString(ModInstall.command, forType: .string)
                     copied = true
+                } label: {
+                    Label(copied ? "Copied" : "Copy", systemImage: copied ? "checkmark" : "doc.on.doc")
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundStyle(Theme.onAccent)
+                        .padding(.horizontal, Theme.Space.m)
+                        .padding(.vertical, 7)
+                        .background(Theme.accentFill, in: Capsule())
                 }
+                .buttonStyle(.plain)
                 .accessibilityIdentifier("copy-install")
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Theme.canvas)
     }
 }
 
-/// Show, Type and Look down the side; the scenes as a grid; the chosen scene, moving, with its controls.
+/// Show, Type and Look down the side; the scenes as a grid of posters; the chosen scene, moving, with its controls.
 struct BrowseView: View {
     var state: BrowseState
     var query: Binding<String>
@@ -122,15 +137,19 @@ struct BrowseView: View {
             // the sidebar keeps to its width: content that would be wider lines up on the leading edge and is clipped at
             // the trailing one, never centered past both
             Sidebar(state: state, act: act)
-                .frame(width: 232, alignment: .leading)
+                .frame(width: 240, alignment: .leading)
                 .clipped()
-            Divider()
+                .background(Theme.panel)
+            // the dividers run up under the window's buttons with the panels
+            Rectangle().fill(Theme.hairline).frame(width: 1).ignoresSafeArea(.container, edges: .top)
             SceneGrid(state: state, query: query, stills: stills, place: place, scheme: scheme, folders: folders, act: act)
                 .frame(maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
-            Divider()
+                .background(Theme.canvas)
+            Rectangle().fill(Theme.hairline).frame(width: 1).ignoresSafeArea(.container, edges: .top)
             DetailPane(detail: state.detail, failure: state.failure, notice: state.notice, typed: state.typed, strip: state.strip, stills: stills, place: place,
                        scheme: scheme, folders: folders, act: act)
-                .frame(width: 330)
+                .frame(width: 340)
+                .background(Theme.panel)
         }
     }
 }
@@ -142,69 +161,114 @@ struct Sidebar: View {
     var act: BrowseActions
     @Environment(\.isSnapshot) private var isSnapshot
 
+    /// Show's kinds, each with its mark.
+    static func symbol(show: String) -> String {
+        switch show {
+        case "event": return "star"
+        case "live": return "dot.radiowaves.left.and.right"
+        case "replay": return "gobackward"
+        case "playable": return "gamecontroller"
+        default: return "square.grid.2x2"
+        }
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             Heading("Look")
-            Flow(spacing: 4) {
+            // the look as one segmented row: a chip for each, the chosen one raised
+            HStack(spacing: 2) {
                 ForEach(state.lookRows) { row in
-                    Chip(selected: state.look == row.key, help: row.count.map { "\($0) scenes" } ?? "", action: { act.perform(.look(row.key)) }) { Text(row.label) }
+                    Segment(label: row.label, selected: state.look == row.key, help: row.count.map { "\($0) scenes" } ?? "") { act.perform(.look(row.key)) }
                         .accessibilityIdentifier("look-\(row.label)")
                 }
             }
-            .padding(.horizontal, 14)
-            .padding(.bottom, 10)
+            .padding(2)
+            .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+            .padding(.horizontal, Theme.Space.m)
+            .padding(.bottom, Theme.Space.m)
             Scroll(isSnapshot: isSnapshot) {
                 VStack(alignment: .leading, spacing: 1) {
                     Heading("Show")
                     ForEach(state.list.showRows) { row in
-                        SidebarRow(label: row.label, count: row.count, selected: state.show == (row.show ?? ""), dim: false, help: row.note) { act.perform(row.set) }
+                        SidebarRow(label: row.label, count: row.count, selected: state.show == (row.show ?? ""), dim: false, help: row.note,
+                                   icon: .glyph(Self.symbol(show: row.show ?? ""))) { act.perform(row.set) }
                             .accessibilityIdentifier("show-\(row.label)")
                     }
                     // Random and Off: a one-off scene of the kind at the look, and the app's own look
                     ForEach(state.list.showActs) { row in
-                        SidebarRow(label: row.label, count: nil, selected: row.cur, dim: false, help: row.note, symbol: row.kind == .random ? "shuffle" : "power") { act.run(row) }
+                        SidebarRow(label: row.label, count: nil, selected: row.cur, dim: false, help: row.note,
+                                   icon: .glyph(row.kind == .random ? "shuffle" : "power")) { act.run(row) }
                             .accessibilityIdentifier("show-\(row.label)")
                     }
-                    Heading("Type").padding(.top, 10)
+                    Heading("Type").padding(.top, Theme.Space.m)
                     ForEach(state.list.typeRows) { row in
-                        SidebarRow(label: row.label, count: row.count, selected: state.type == row.key, dim: row.dim, help: row.note) { act.perform(row.set) }
+                        SidebarRow(label: row.label, count: row.count, selected: state.type == row.key, dim: row.dim, help: row.note,
+                                   icon: .tile(row.key.isEmpty ? nil : row.label)) { act.perform(row.set) }
                             .accessibilityIdentifier("type-\(row.label)")
                     }
-                    Heading("Settings").padding(.top, 10)
+                    Heading("Settings").padding(.top, Theme.Space.m)
                     SettingsSection(settings: state.settings, act: act)
                 }
-                .padding(.bottom, 12)
+                .padding(.bottom, Theme.Space.l)
             }
         }
-        .padding(.top, 10)
+        .padding(.top, Theme.Space.s)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .background(Color.primary.opacity(0.035))
     }
 }
 
-/// Show's settings in the sidebar: the holidays in season, and the place the live scenes are drawn for, the current
-/// location or a city typed.
+/// One of the look's choices, in its segmented row.
+struct Segment: View {
+    var label: String
+    var selected: Bool
+    var help: String
+    var action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            Text(label)
+                .font(.system(size: 12, weight: selected ? .semibold : .regular))
+                .lineLimit(1)
+                .foregroundStyle(selected ? Theme.onAccent : Color.primary)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 4)
+                .background {
+                    if selected {
+                        RoundedRectangle(cornerRadius: 6, style: .continuous).fill(Theme.accentFill)
+                            .shadow(color: .black.opacity(0.12), radius: 1, y: 0.5)
+                    }
+                }
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .help(help)
+    }
+}
+
+/// Show's settings in the sidebar, one grouped box: the holidays in season, the place the live scenes are drawn for
+/// (the current location or a city typed), and the shuffle.
 struct SettingsSection: View {
     var settings: SettingsState
     var act: BrowseActions
-    @Environment(\.isSnapshot) private var isSnapshot
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 0) {
             HStack {
                 Text("Holidays in season").font(.system(size: 13))
-                Spacer(minLength: 4)
+                Spacer(minLength: Theme.Space.xs)
                 Switch(on: settings.holidays) { act.setHolidays($0) }
                     .accessibilityIdentifier("holidays")
             }
-            VStack(alignment: .leading, spacing: 4) {
+            .padding(.vertical, Theme.Space.s)
+            Divider()
+            VStack(alignment: .leading, spacing: Theme.Space.s) {
                 HStack(spacing: 6) {
                     Text("Place").font(.system(size: 13))
-                    Spacer(minLength: 4)
+                    Spacer(minLength: Theme.Space.xs)
                     Text(settings.place).font(.system(size: 12)).foregroundStyle(.secondary).lineLimit(1)
                 }
                 Chip(selected: settings.isHere, help: "rounded to about 5 km", action: act.useCurrentLocation) {
-                    Label("Current location", systemImage: "location")
+                    Label("Current location", systemImage: "location.fill")
                 }
                 .accessibilityIdentifier("place-here")
                 if let location = settings.location {
@@ -213,25 +277,32 @@ struct SettingsSection: View {
                 FieldText(placeholder: "City", text: settings.placeTyped, set: { act.typeIn("place-at", $0) }, submit: {})
                     .accessibilityIdentifier("place-city")
                 ForEach(settings.placeRows) { row in
-                    SidebarRow(label: row.label, count: nil, selected: false, dim: false, help: row.note) { act.run(row) }
+                    SidebarRow(label: row.label, count: nil, selected: false, dim: false, help: row.note, icon: .glyph("mappin"), inset: 0) { act.run(row) }
                         .accessibilityIdentifier("place-\(row.label)")
                 }
                 if let message = settings.placeMessage {
                     Text(message).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1...2)
                 }
             }
+            .padding(.vertical, Theme.Space.s)
             // Shuffle: how often the scene changes by itself, then from what; each pick is written at once
             ForEach(settings.shuffle) { column in
-                VStack(alignment: .leading, spacing: 4) {
+                Divider()
+                VStack(alignment: .leading, spacing: 6) {
                     Text(column.key == "shuffle-every" ? "Shuffle every" : "Shuffle from").font(.system(size: 13))
                     MenuChoice(selection: column.current?.key ?? column.rows.first?.key ?? "", options: column.rows.map { ($0.key, $0.label) }, width: nil) { key in
                         if let row = column.rows.first(where: { $0.key == key }) { act.setting("shuffle", column.key, row) }
                     }
                     .accessibilityIdentifier(column.key)
                 }
+                .padding(.vertical, Theme.Space.s)
             }
         }
-        .padding(.horizontal, 14)
+        .padding(.horizontal, Theme.Space.m)
+        .padding(.vertical, Theme.Space.xs)
+        .background(Theme.well, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .overlay { RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(Theme.hairline) }
+        .padding(.horizontal, Theme.Space.m)
     }
 }
 
@@ -256,12 +327,14 @@ struct FieldText: View {
             }
         }
         .font(.system(size: 12))
-        .padding(.horizontal, 7)
-        .padding(.vertical, 4)
-        .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6))
+        .padding(.horizontal, Theme.Space.s)
+        .padding(.vertical, 5)
+        .background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 7, style: .continuous))
+        .overlay { RoundedRectangle(cornerRadius: 7, style: .continuous).strokeBorder(Theme.hairline) }
     }
 }
 
+/// A section's heading: small and quiet, above its rows.
 struct Heading: View {
     var text: String
     init(_ text: String) { self.text = text }
@@ -269,11 +342,17 @@ struct Heading: View {
     var body: some View {
         Text(text)
             .font(.system(size: 11, weight: .semibold))
-            .foregroundStyle(.secondary)
-            .padding(.horizontal, 14)
-            .padding(.top, 4)
-            .padding(.bottom, 4)
+            .foregroundStyle(.tertiary)
+            .padding(.horizontal, Theme.Space.l)
+            .padding(.top, Theme.Space.xs)
+            .padding(.bottom, Theme.Space.xs)
     }
+}
+
+/// What leads a sidebar row: a type's coloured tile, or a plain mark the same width.
+enum RowIcon {
+    case tile(String?)
+    case glyph(String)
 }
 
 struct SidebarRow: View {
@@ -282,27 +361,33 @@ struct SidebarRow: View {
     var selected: Bool
     var dim: Bool
     var help: String
-    var symbol: String? = nil
+    var icon: RowIcon? = nil
+    var inset: CGFloat = Theme.Space.s
     var action: () -> Void
 
     var body: some View {
         Button(action: action) {
-            HStack(spacing: 6) {
-                if let symbol { Image(systemName: symbol).font(.system(size: 11)).foregroundStyle(.secondary).frame(width: 14) }
+            HStack(spacing: Theme.Space.s) {
+                switch icon {
+                case .tile(let type): TypeTile(type: type, size: 20).opacity(dim ? 0.45 : 1)
+                case .glyph(let symbol):
+                    Image(systemName: symbol).font(.system(size: 12, weight: .medium)).foregroundStyle(selected ? Theme.accent : .secondary).frame(width: 20)
+                case nil: EmptyView()
+                }
                 Text(label).lineLimit(1)
-                Spacer(minLength: 4)
-                if let count { Text("\(count)").monospacedDigit().foregroundStyle(selected ? .primary : .secondary) }
+                Spacer(minLength: Theme.Space.xs)
+                if let count { Badge(count: count, strong: selected) }
             }
             .font(.system(size: 13, weight: selected ? .semibold : .regular))
             .foregroundStyle(dim ? .tertiary : .primary)
-            .padding(.horizontal, 10)
+            .padding(.horizontal, Theme.Space.s)
             .padding(.vertical, 4)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(selected ? Color.accentColor.opacity(0.18) : .clear, in: RoundedRectangle(cornerRadius: 6))
+            .background(selected ? Theme.selection : .clear, in: RoundedRectangle(cornerRadius: 7, style: .continuous))
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .padding(.horizontal, 6)
+        .padding(.horizontal, inset)
         .help(help)
     }
 }
@@ -324,11 +409,13 @@ struct Chip<Label: View>: View {
         Button(action: action) {
             label
                 .font(.system(size: 12, weight: selected ? .semibold : .regular))
+                .foregroundStyle(selected ? Theme.onAccent : Color.primary)
                 .lineLimit(1)
                 .fixedSize()
-                .padding(.horizontal, 7)
+                .padding(.horizontal, 10)
                 .padding(.vertical, 4)
-                .background(selected ? Color.accentColor.opacity(0.22) : Color.primary.opacity(0.06), in: Capsule())
+                .background(selected ? Theme.accentFill : Theme.well, in: Capsule())
+                .overlay { Capsule().strokeBorder(selected ? Color.clear : Theme.hairline) }
                 .contentShape(Capsule())
         }
         .buttonStyle(.plain)
@@ -370,10 +457,10 @@ struct SceneGrid: View {
 
     var body: some View {
         let _ = Probe.count("grid-body")
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 10) {
+        VStack(alignment: .leading, spacing: Theme.Space.m) {
+            HStack(spacing: Theme.Space.m) {
                 SearchField(text: query)
-                    .frame(maxWidth: 320)
+                    .frame(maxWidth: 340)
                 Spacer(minLength: 0)
             }
             Text(state.list.line)
@@ -390,7 +477,7 @@ struct SceneGrid: View {
                             Chip(selected: filter.chosen == row.key, help: row.note, action: { act.filter(filter.key, row) }) {
                                 HStack(spacing: 6) {
                                     if filter.key.hasPrefix("busy:"), let n = Int(row.key), n > 0 { BusyDots(level: n) } else { Text(row.label) }
-                                    if let count = row.count { Text("\(count)").foregroundStyle(.secondary) }
+                                    if let count = row.count { Text("\(count)").monospacedDigit().opacity(0.6) }
                                 }
                                 .opacity(row.dim ? 0.55 : 1)
                             }
@@ -410,7 +497,7 @@ struct SceneGrid: View {
                 }
             }
             Scroll(isSnapshot: isSnapshot, onScroll: act.scrolled) {
-                LazyVGrid(columns: [GridItem(.adaptive(minimum: 172, maximum: 250), spacing: 14, alignment: .top)], alignment: .leading, spacing: 16) {
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: 118, maximum: 172), spacing: 18, alignment: .top)], alignment: .leading, spacing: 22) {
                     // each card by its scene's id, made only when it scrolls into view, and redrawn only when its own
                     // values change
                     ForEach(state.list.scenes + state.list.hidden, id: \.id) { scene in
@@ -422,12 +509,14 @@ struct SceneGrid: View {
                             .equatable()
                     }
                 }
-                .padding(.vertical, 4)
-                .padding(.trailing, 4)
+                // room for a chosen card's ring and its shadow
+                .padding(.vertical, 6)
+                .padding(.horizontal, 6)
             }
+            .padding(.horizontal, -6)
         }
-        .padding(.horizontal, 16)
-        .padding(.top, 12)
+        .padding(.horizontal, Theme.Space.l + Theme.Space.xs)
+        .padding(.top, Theme.Space.l)
     }
 }
 
@@ -437,8 +526,8 @@ struct ChipRow<Content: View>: View {
     @ViewBuilder var content: Content
 
     var body: some View {
-        HStack(alignment: .top, spacing: 6) {
-            Text(title).font(.system(size: 12)).foregroundStyle(.secondary).padding(.top, 4)
+        HStack(alignment: .top, spacing: Theme.Space.s) {
+            Text(title).font(.system(size: 12, weight: .medium)).foregroundStyle(.secondary).padding(.top, 5)
             Flow(spacing: 6) { content }
         }
     }
@@ -486,19 +575,12 @@ struct SearchField: View {
     @Environment(\.isSnapshot) private var isSnapshot
 
     var body: some View {
-        if isSnapshot {
-            HStack(spacing: 6) {
-                Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
+        HStack(spacing: Theme.Space.s) {
+            Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
+            if isSnapshot {
                 Text(text.wrappedValue.isEmpty ? "Search" : text.wrappedValue).foregroundStyle(text.wrappedValue.isEmpty ? .tertiary : .primary)
                 Spacer()
-            }
-            .font(.system(size: 13))
-            .padding(.horizontal, 8)
-            .padding(.vertical, 5)
-            .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 7))
-        } else {
-            HStack(spacing: 6) {
-                Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
+            } else {
                 TextField("Search", text: text)
                     .textFieldStyle(.plain)
                     .accessibilityIdentifier("search")
@@ -508,14 +590,18 @@ struct SearchField: View {
                         .accessibilityIdentifier("search-clear")
                 }
             }
-            .font(.system(size: 13))
-            .padding(.horizontal, 8)
-            .padding(.vertical, 5)
-            .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 7))
         }
+        .font(.system(size: 13))
+        .padding(.horizontal, 10)
+        .padding(.vertical, 6)
+        .background(Theme.well, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .overlay { RoundedRectangle(cornerRadius: 8, style: .continuous).strokeBorder(Theme.hairline) }
+        .shadow(color: .black.opacity(0.04), radius: 1, y: 1)
     }
 }
 
+/// A card: the scene's poster, its two side gutters where it draws its subject, then its name, and its type when the
+/// grid holds more than one.
 struct SceneCard: View, Equatable {
     var scene: ThemeScene
     /// What its picture draws: the scene, or for a scene with options the form its values name.
@@ -537,30 +623,44 @@ struct SceneCard: View, Equatable {
             && a.scheme == b.scheme && a.strip == b.strip && a.folders == b.folders
     }
 
+    static let corner: CGFloat = 10
+
     var body: some View {
         let _ = Probe.count("card-body")
-        VStack(alignment: .leading, spacing: 5) {
-            ScenePicture(scene: drawing, scheme: scheme, strip: strip, stills: stills, playing: { place.onCard(scene.id) }, folders: folders, compact: true)
-                .aspectRatio(16 / 10, contentMode: .fit)
-                .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+        let shape = RoundedRectangle(cornerRadius: Self.corner, style: .continuous)
+        VStack(alignment: .leading, spacing: Theme.Space.s) {
+            ScenePicture(scene: drawing, scheme: scheme, strip: strip, form: .poster, stills: stills, playing: { place.onCard(scene.id) }, folders: folders, compact: true)
+                .aspectRatio(Poster.standard.aspect, contentMode: .fit)
+                .clipShape(shape)
+                .overlay { shape.strokeBorder(Color.primary.opacity(0.10), lineWidth: 0.5) }
+                // the shadow is cast by a plain shape behind the picture, which costs far less to draw than the picture's own
+                .background { shape.fill(Color(nsColor: NSColor(hex: ScenePage.background(scheme)))).shadow(color: .black.opacity(0.16), radius: 5, y: 3) }
+                // a scene the look hides is washed with the canvas: an opacity on the card would apply to each layer
+                // of the picture apart, and the opaque ones under it would add back up to nearly full strength
+                .overlay { if dim { shape.fill(Theme.canvas.opacity(0.6)) } }
                 .overlay {
-                    RoundedRectangle(cornerRadius: 8, style: .continuous)
-                        .strokeBorder(selected ? Color.accentColor : Color.primary.opacity(0.12), lineWidth: selected ? 2.5 : 1)
+                    if selected {
+                        RoundedRectangle(cornerRadius: Self.corner + 4, style: .continuous).strokeBorder(Theme.accent, lineWidth: 2.5).padding(-4)
+                    }
                 }
-            VStack(alignment: .leading, spacing: 1) {
+            VStack(alignment: .leading, spacing: 2) {
                 HStack(spacing: 5) {
-                    if onShow { Circle().fill(Color.accentColor).frame(width: 7, height: 7) }
+                    if onShow { Circle().fill(Theme.accent).frame(width: 7, height: 7) }
                     Text(scene.shortName).font(.system(size: 12.5, weight: selected ? .semibold : .medium)).lineLimit(1).truncationMode(.tail)
                 }
                 if showType, let theme = scene.theme {
-                    Text(theme).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1)
+                    HStack(spacing: 5) {
+                        TypeTile(type: theme, size: 13)
+                        Text(theme).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1)
+                    }
                 }
             }
             .padding(.horizontal, 2)
+            .opacity(dim ? 0.5 : 1)
         }
-        .opacity(dim ? 0.5 : 1)
         .contentShape(Rectangle())
-        .onHover { act.hover(scene.id, $0) }
+        // one hover handler for the lift and the preview: a second onHover on the same view never hears the pointer
+        .modifier(Lift(enabled: !dim) { act.hover(scene.id, $0) })
         // a click is Enter: the scene shows at once
         .onTapGesture { act.select(scene.id) }
         .accessibilityElement(children: .ignore)
@@ -571,13 +671,14 @@ struct SceneCard: View, Equatable {
     }
 }
 
-/// A scene's picture: its still, the shared preview playing over it when this is where it plays, or for a scene the
-/// mod draws at run time, a still placeholder with its blurb. The still comes decoded from memory when it is there,
-/// else it is loaded off the main thread once the card is on screen.
+/// A scene's picture, as a poster (cards) or the whole window (the detail): its still, the shared preview playing over
+/// it when this is where it plays, or for a scene the mod draws at run time, a placeholder. The still comes decoded
+/// from memory when it is there, else it is loaded off the main thread once the picture is on screen.
 struct ScenePicture: View {
     var scene: ThemeScene
     var scheme: String
     var strip: Edges?
+    var form: PictureForm = .window
     var stills: StillSource
     var playing: () -> Bool
     var folders: Folders
@@ -587,24 +688,25 @@ struct ScenePicture: View {
 
     var body: some View {
         let _ = Probe.count("picture-body")
-        let key = StillStore.key(scene, scheme, strip)
-        let image = loaded?.key == key ? loaded?.image : stills.now(scene, scheme, strip)
+        let key = StillStore.key(scene, scheme, strip, form)
+        let image = loaded?.key == key ? loaded?.image : stills.now(scene, scheme, strip, form)
         ZStack {
             Rectangle().fill(Color(nsColor: NSColor(hex: ScenePage.background(scheme))))
             if scene.isDrawnLive {
                 LivePlaceholder(scene: scene, scheme: scheme, compact: compact)
             } else if let image {
-                Image(decorative: image, scale: 2).resizable().scaledToFill()
+                // a poster of the strip moved is wider than the card's: it fits, on the window's colour
+                Image(decorative: image, scale: 2).resizable().aspectRatio(contentMode: form == .poster ? .fit : .fill)
             } else if isSnapshot {
-                SampleArt(seed: scene.id, scheme: scheme)
+                SampleArt(seed: scene.id, scheme: scheme, form: form)
             }
             if !isSnapshot && !scene.isDrawnLive {
-                PreviewOverlay(scene: scene, scheme: scheme, strip: strip, folders: folders, playing: playing)
+                PreviewOverlay(scene: scene, scheme: scheme, strip: strip, form: form, folders: folders, playing: playing)
             }
         }
         .task(id: key) {
             guard !scene.isDrawnLive, image == nil else { return }
-            if let image = await stills.load(scene, scheme, strip) { loaded = (key, image) }
+            if let image = await stills.load(scene, scheme, strip, form) { loaded = (key, image) }
         }
     }
 }
@@ -615,6 +717,7 @@ struct PreviewOverlay: View {
     var scene: ThemeScene
     var scheme: String
     var strip: Edges?
+    var form: PictureForm
     var folders: Folders
     var playing: () -> Bool
 
@@ -622,14 +725,14 @@ struct PreviewOverlay: View {
         let _ = Probe.count("overlay-body")
         if playing() {
             // the preview is only to look at: the card under it keeps the pointer and clicks, the grid its scrolls
-            PreviewSlot(scene: scene, scheme: scheme, strip: strip, folders: folders, active: true)
+            PreviewSlot(scene: scene, scheme: scheme, strip: strip, form: form, folders: folders, active: true)
                 .allowsHitTesting(false)
         }
     }
 }
 
-/// The ten or so scenes the mod draws at run time (skies, Kalshi, the DSN, Lichess TV, the weather, air traffic)
-/// have no file to preview.
+/// The scenes the mod draws at run time (skies, Kalshi, the DSN, Lichess TV, the weather, air traffic, Find My) have
+/// no file to preview: their mark on a wash of their type's colour.
 struct LivePlaceholder: View {
     var scene: ThemeScene
     var scheme: String
@@ -650,52 +753,124 @@ struct LivePlaceholder: View {
         case "weather": return "cloud.sun"
         case "daylight": return "sun.horizon"
         case "planets": return "circle.circle"
-        default: return "sparkles"
+        default: return TypeStyle.of(scene.theme).symbol
         }
     }
 
     var body: some View {
-        let ink: Color = scheme == "dark" ? .white : .black
-        VStack(spacing: compact ? 6 : 10) {
-            Image(systemName: symbol).font(.system(size: compact ? 22 : 34, weight: .light))
-            Text(scene.plainBlurb)
-                .font(.system(size: compact ? 10.5 : 12))
-                .multilineTextAlignment(.center)
-                .lineLimit(compact ? 2 : 3)
-                .padding(.horizontal, 12)
+        let tint = TypeStyle.of(scene.theme).color
+        if compact {
+            mark(tint)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(LinearGradient(colors: [tint.opacity(scheme == "dark" ? 0.30 : 0.22), tint.opacity(0.04)], startPoint: .top, endPoint: .bottom))
+        } else {
+            // the window's shape: the mark in the right gutter, where the scene draws, clear of the chat
+            GeometryReader { g in
+                mark(tint).position(x: g.size.width * 0.855, y: g.size.height * 0.45)
+            }
+            .background(LinearGradient(colors: [tint.opacity(scheme == "dark" ? 0.30 : 0.22), tint.opacity(0.04)], startPoint: .top, endPoint: .bottom))
         }
-        .foregroundStyle(ink.opacity(0.62))
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(LinearGradient(colors: [ink.opacity(0.03), ink.opacity(0.10)], startPoint: .top, endPoint: .bottom))
+    }
+
+    func mark(_ tint: Color) -> some View {
+        VStack(spacing: compact ? Theme.Space.m : Theme.Space.s) {
+            Image(systemName: symbol)
+                .font(.system(size: compact ? 30 : 26, weight: .light))
+                .foregroundStyle(tint)
+                // every mark the same height, so the Live pills line up across the grid
+                .frame(height: compact ? 40 : 34)
+            HStack(spacing: 4) {
+                Circle().fill(Color(nsColor: .systemRed)).frame(width: 5, height: 5)
+                Text("Live")
+            }
+            .font(.system(size: compact ? 10 : 11, weight: .semibold))
+            .foregroundStyle(scheme == "dark" ? Color.white.opacity(0.75) : Color.black.opacity(0.6))
+            .padding(.horizontal, 7)
+            .padding(.vertical, 2.5)
+            .background((scheme == "dark" ? Color.white : Color.black).opacity(0.08), in: Capsule())
+        }
     }
 }
 
-/// Made-up art for snapshot cards, so screenshots never need WebKit or a real scene.
+/// Made-up art for snapshot pictures, so screenshots never need WebKit or a real scene: in a poster, two panels.
 struct SampleArt: View {
     var seed: String
     var scheme: String
+    var form: PictureForm = .window
 
     var body: some View {
+        if form == .poster {
+            let panels = Poster.standard.panels
+            GeometryReader { g in
+                HStack(spacing: g.size.width / Poster.standard.width) {
+                    art(0).frame(width: g.size.width * panels[0].width / Poster.standard.width)
+                    art(1).frame(width: g.size.width * panels[1].width / Poster.standard.width)
+                }
+            }
+            .background(Color(nsColor: NSColor(hex: ScenePage.seam(scheme))))
+        } else {
+            art(0)
+        }
+    }
+
+    func art(_ part: Int) -> some View {
         let h = Double(abs(seed.hashValue % 1000)) / 1000
         let hue = Double(seed.unicodeScalars.reduce(0) { ($0 * 31 + Int($1.value)) % 997 }) / 997
         let dark = scheme == "dark"
-        GeometryReader { g in
+        return GeometryReader { g in
             ZStack {
                 LinearGradient(colors: [Color(hue: hue, saturation: 0.45, brightness: dark ? 0.22 : 0.92),
                                         Color(hue: hue, saturation: 0.55, brightness: dark ? 0.12 : 0.78)], startPoint: .top, endPoint: .bottom)
                 Circle().fill(Color(hue: (hue + 0.12).truncatingRemainder(dividingBy: 1), saturation: 0.5, brightness: dark ? 0.85 : 0.55).opacity(0.85))
-                    .frame(width: g.size.width * 0.16).position(x: g.size.width * 0.78, y: g.size.height * 0.28)
+                    .frame(width: min(g.size.width, g.size.height) * (part == 0 ? 0.34 : 0.22))
+                    .position(x: g.size.width * (part == 0 ? 0.62 : 0.4), y: g.size.height * (part == 0 ? 0.22 : 0.4))
                 Path { p in
                     p.move(to: CGPoint(x: 0, y: g.size.height))
                     for i in 0...8 {
                         let x = g.size.width * Double(i) / 8
-                        p.addLine(to: CGPoint(x: x, y: g.size.height * (0.62 + 0.14 * sin(Double(i) * 1.7 + hue * 9 + h))))
+                        p.addLine(to: CGPoint(x: x, y: g.size.height * (0.62 + 0.14 * sin(Double(i + part * 3) * 1.7 + hue * 9 + h))))
                     }
                     p.addLine(to: CGPoint(x: g.size.width, y: g.size.height))
                 }
                 .fill(Color(hue: hue, saturation: 0.6, brightness: dark ? 0.08 : 0.45).opacity(0.9))
             }
         }
+    }
+}
+
+/// A faint chat column over the detail's picture, where Claude puts the conversation, so the picture reads as the
+/// backdrop behind it: a question, a few lines of answer, the box to type in.
+struct ChatMock: View {
+    var scheme: String
+
+    var body: some View {
+        let ink: Color = scheme == "dark" ? .white : .black
+        GeometryReader { g in
+            let w = g.size.width, h = g.size.height
+            // the clear middle every scene keeps runs from 25% to 79% of the width; the column sits inside it
+            let left = w * 0.335, width = w * 0.37
+            let line = max(h * 0.016, 2)
+            ZStack(alignment: .topLeading) {
+                RoundedRectangle(cornerRadius: h * 0.025, style: .continuous).fill(ink.opacity(0.09))
+                    .frame(width: width * 0.52, height: h * 0.075)
+                    .offset(x: left + width * 0.48, y: h * 0.09)
+                ForEach(0..<5, id: \.self) { i in
+                    Capsule().fill(ink.opacity(0.07))
+                        .frame(width: width * [0.96, 0.9, 0.94, 0.7, 0.82][i], height: line)
+                        .offset(x: left, y: h * (0.23 + 0.05 * Double(i)) + (i >= 3 ? h * 0.04 : 0))
+                }
+                RoundedRectangle(cornerRadius: h * 0.025, style: .continuous).fill(ink.opacity(0.09))
+                    .frame(width: width * 0.4, height: h * 0.06)
+                    .offset(x: left + width * 0.6, y: h * 0.56)
+                RoundedRectangle(cornerRadius: h * 0.035, style: .continuous)
+                    .fill(ink.opacity(0.05))
+                    .overlay { RoundedRectangle(cornerRadius: h * 0.035, style: .continuous).strokeBorder(ink.opacity(0.14), lineWidth: 0.75) }
+                    .frame(width: width, height: h * 0.11)
+                    .offset(x: left, y: h * 0.82)
+            }
+        }
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
     }
 }
 
@@ -717,40 +892,117 @@ struct DetailPane: View {
     var body: some View {
         let _ = Probe.count("detail-body")
         if let d = detail {
-            VStack(alignment: .leading, spacing: 14) {
-                ScenePicture(scene: d.drawing, scheme: scheme(d.drawing), strip: Edges.of(d.drawing, strip), stills: stills, playing: place.inDetail,
+            let look = scheme(d.drawing)
+            let shape = RoundedRectangle(cornerRadius: 12, style: .continuous)
+            VStack(alignment: .leading, spacing: Theme.Space.l) {
+                ScenePicture(scene: d.drawing, scheme: look, strip: Edges.of(d.drawing, strip), form: .window, stills: stills, playing: place.inDetail,
                              folders: folders, compact: false)
                     .aspectRatio(16 / 10, contentMode: .fit)
-                    .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
-                    .overlay { RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(Color.primary.opacity(0.12)) }
+                    .overlay { ChatMock(scheme: look) }
+                    .clipShape(shape)
+                    .overlay { shape.strokeBorder(Color.primary.opacity(0.10), lineWidth: 0.5) }
+                    .background { shape.fill(Color(nsColor: NSColor(hex: ScenePage.background(look)))).shadow(color: .black.opacity(0.18), radius: 8, y: 4) }
                     .accessibilityIdentifier("preview")
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(d.scene.name).font(.system(size: 16, weight: .semibold)).lineLimit(2)
-                    Text(d.scene.plainBlurb).font(.system(size: 12)).foregroundStyle(.secondary).lineLimit(1...3)
-                    HStack(spacing: 10) {
-                        if let busy = d.scene.busy { HStack(spacing: 5) { Text("Busy"); BusyDots(level: busy) } }
-                        Text(d.scene.oneWay == true ? "Light or dark, each drawing its own" : d.scene.isTwoWay ? "Light or dark" : "\(d.scene.looksOrBoth[0].capitalized) only")
-                        if d.isOnShow { Label("On show", systemImage: "circle.fill").labelStyle(OnShowLabel()) }
+                VStack(alignment: .leading, spacing: Theme.Space.s) {
+                    Text(d.scene.shortName).font(.system(size: 20, weight: .bold)).lineLimit(2)
+                    if let theme = d.scene.theme {
+                        HStack(spacing: 6) {
+                            TypeTile(type: theme, size: 18)
+                            Text(theme).font(.system(size: 13, weight: .medium)).foregroundStyle(.secondary)
+                        }
                     }
-                    .font(.system(size: 11))
-                    .foregroundStyle(.secondary)
+                    Flow(spacing: 6) {
+                        if d.isOnShow { Pill(tint: Theme.accent) { Circle().fill(Theme.accent).frame(width: 6, height: 6); Text("On show") } }
+                        if let busy = d.scene.busy { Pill { Text("Busy"); BusyDots(level: busy) } }
+                        ForEach(d.scene.looksOrBoth, id: \.self) { look in
+                            Pill { Image(systemName: look == "dark" ? "moon.fill" : "sun.max.fill"); Text(look.capitalized) }
+                        }
+                        ForEach(Self.tags(d.scene), id: \.0) { tag in
+                            Pill { Image(systemName: tag.1); Text(tag.0) }
+                        }
+                    }
+                    .padding(.top, 2)
                 }
                 // the scene's own columns, as the menus list them on its place; a click on a row is Enter on it
                 Scroll(isSnapshot: isSnapshot) {
-                    VStack(alignment: .leading, spacing: 14) {
-                        ForEach(d.controls) { control in
-                            ControlView(control: control, typed: typed[control.key] ?? "", act: act)
+                    VStack(alignment: .leading, spacing: Theme.Space.m) {
+                        ForEach(Self.groups(d.controls), id: \.first!.id) { group in
+                            if group.count == 1, group[0].style == .list {
+                                ListBox(control: group[0], typed: typed[group[0].key] ?? "", act: act)
+                            } else {
+                                SettingsBox(controls: group, act: act)
+                            }
                         }
                         if let notice { Text(notice).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1...3) }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.bottom, Theme.Space.s)
                 }
                 if let failure { Text(failure).font(.system(size: 11)).foregroundStyle(.red).lineLimit(2) }
             }
-            .padding(16)
+            .padding(Theme.Space.l)
+            .padding(.top, Theme.Space.xs)
             .frame(maxHeight: .infinity, alignment: .top)
         } else {
             Color.clear
+        }
+    }
+
+    /// The kinds a scene is, as Show names them, each with its mark.
+    static func tags(_ scene: ThemeScene) -> [(String, String)] {
+        [("live", "Live", "dot.radiowaves.left.and.right"), ("replay", "Replay", "gobackward"), ("playable", "Playable", "gamecontroller"), ("event", "Event", "star")]
+            .filter { scene.tagList.contains($0.0) }.map { ($0.1, $0.2) }
+    }
+
+    /// The controls in the menus' order, a run of pop-ups and switches in one box, each list in a box of its own.
+    static func groups(_ controls: [DetailControl]) -> [[DetailControl]] {
+        var out: [[DetailControl]] = []
+        for control in controls {
+            if control.style != .list, let last = out.last, last.allSatisfy({ $0.style != .list }) {
+                out[out.count - 1].append(control)
+            } else {
+                out.append([control])
+            }
+        }
+        return out
+    }
+}
+
+/// A run of a scene's settings in one box, titles in one column and their values lined up in the next: a pop-up of a
+/// column's values, or a button that writes one setting.
+struct SettingsBox: View {
+    var controls: [DetailControl]
+    var act: BrowseActions
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            ForEach(Array(controls.enumerated()), id: \.element.id) { index, control in
+                if index > 0 { Divider() }
+                ControlView(control: control, typed: "", act: act)
+                    .padding(.vertical, 7)
+            }
+        }
+        .padding(.horizontal, Theme.Space.m)
+        .padding(.vertical, 3)
+        .background(Theme.well, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .overlay { RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(Theme.hairline) }
+    }
+}
+
+/// One of a scene's columns as a list, in its own box under its title, with a field when the column has one.
+struct ListBox: View {
+    var control: DetailControl
+    var typed: String
+    var act: BrowseActions
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(control.title).font(.system(size: 11, weight: .semibold)).foregroundStyle(.secondary).padding(.leading, 4)
+            ControlView(control: control, typed: typed, act: act)
+                .padding(.horizontal, 10)
+                .padding(.vertical, Theme.Space.s)
+                .background(Theme.well, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .overlay { RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(Theme.hairline) }
         }
     }
 }
@@ -763,6 +1015,9 @@ struct ControlView: View {
     var control: DetailControl
     var typed: String
     var act: BrowseActions
+
+    /// The titles' column in a settings box.
+    static let titleWidth: CGFloat = 92
 
     var placeholder: String {
         switch control.text {
@@ -778,38 +1033,53 @@ struct ControlView: View {
     var body: some View {
         switch control.style {
         case .choice:
-            Field(control.title) {
-                MenuChoice(selection: control.selected ?? control.rows.first?.key ?? "", options: control.rows.map { ($0.key, $0.label) }) { key in
+            HStack(spacing: Theme.Space.s) {
+                Text(control.title).font(.system(size: 12)).foregroundStyle(.secondary).lineLimit(1).frame(width: Self.titleWidth, alignment: .leading)
+                MenuChoice(selection: control.selected ?? control.rows.first?.key ?? "", options: control.rows.map { ($0.key, $0.label) }, width: nil) { key in
                     if let row = control.rows.first(where: { $0.key == key }) { act.click(control.key, row) }
                 }
                 .accessibilityIdentifier("control-\(control.title)")
             }
         case .action:
             if let row = control.rows.first {
-                Button { act.click(control.key, row) } label: {
-                    Text(row.label).font(.system(size: 12)).padding(.horizontal, 8).padding(.vertical, 4)
-                        .background(Color.primary.opacity(0.07), in: RoundedRectangle(cornerRadius: 6))
+                // "Callouts: on": the setting's name in the titles' column, its value on the button that changes it
+                let parts = row.label.components(separatedBy: ": ")
+                HStack(spacing: Theme.Space.s) {
+                    if parts.count == 2 {
+                        Text(parts[0]).font(.system(size: 12)).foregroundStyle(.secondary).lineLimit(1).frame(width: Self.titleWidth, alignment: .leading)
+                    }
+                    Button { act.click(control.key, row) } label: {
+                        HStack(spacing: 6) {
+                            Text(parts.count == 2 ? parts[1] : row.label).lineLimit(1)
+                            Spacer(minLength: Theme.Space.xs)
+                            Image(systemName: "arrow.triangle.2.circlepath").font(.system(size: 10, weight: .semibold)).foregroundStyle(.secondary)
+                        }
+                        .font(.system(size: 12))
+                        .padding(.horizontal, Theme.Space.s)
+                        .padding(.vertical, 4)
+                        .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .help(row.note)
+                    .accessibilityIdentifier("control-\(row.label)")
                 }
-                .buttonStyle(.plain)
-                .help(row.note)
-                .accessibilityIdentifier("control-\(row.label)")
             }
         case .list:
-            Field(control.title) {
-                VStack(alignment: .leading, spacing: 2) {
-                    if control.text != nil {
-                        FieldText(placeholder: placeholder, text: typed, set: { act.typeIn(control.key, $0) }, submit: { act.submit(control.key) })
-                            .frame(width: 280)
-                            .accessibilityIdentifier("field-\(control.title)")
-                    }
-                    if let message = control.message { Text(message).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1...3) }
-                    ForEach(control.rows.prefix(60)) { row in
-                        RowButton(row: row, isOpen: control.open == row.key) { act.click(control.key, row) }
-                            .accessibilityIdentifier("row-\(row.label)")
-                    }
-                    if control.rows.count > 60 {
-                        Text("\(control.rows.count - 60) more: type words to narrow them").font(.system(size: 11)).foregroundStyle(.secondary)
-                    }
+            VStack(alignment: .leading, spacing: 2) {
+                if control.text != nil {
+                    FieldText(placeholder: placeholder, text: typed, set: { act.typeIn(control.key, $0) }, submit: { act.submit(control.key) })
+                        .frame(maxWidth: .infinity)
+                        .padding(.bottom, Theme.Space.xs)
+                        .accessibilityIdentifier("field-\(control.title)")
+                }
+                if let message = control.message { Text(message).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1...3) }
+                ForEach(control.rows.prefix(60)) { row in
+                    RowButton(row: row, isOpen: control.open == row.key) { act.click(control.key, row) }
+                        .accessibilityIdentifier("row-\(row.label)")
+                }
+                if control.rows.count > 60 {
+                    Text("\(control.rows.count - 60) more: type words to narrow them").font(.system(size: 11)).foregroundStyle(.secondary)
                 }
             }
         }
@@ -825,25 +1095,25 @@ struct RowButton: View {
 
     var body: some View {
         Button(action: action) {
-            HStack(spacing: 8) {
+            HStack(spacing: Theme.Space.s) {
                 switch row.kind {
                 case .branch:
                     Image(systemName: isOpen ? "chevron.down" : "chevron.right").font(.system(size: 10, weight: .semibold))
-                        .foregroundStyle(isOpen ? Color.accentColor : .secondary).frame(width: 15)
+                        .foregroundStyle(isOpen ? Theme.accent : .secondary).frame(width: 15)
                 case .random:
                     Image(systemName: "shuffle").font(.system(size: 11)).foregroundStyle(.secondary).frame(width: 15)
                 default:
-                    Image(systemName: row.cur ? "largecircle.fill.circle" : "circle").foregroundStyle(row.cur ? Color.accentColor : .secondary).frame(width: 15)
+                    Image(systemName: row.cur ? "largecircle.fill.circle" : "circle").foregroundStyle(row.cur ? Theme.accent : .secondary).frame(width: 15)
                 }
                 Text(row.label).lineLimit(1).fontDesign(row.key.hasPrefix("team:") ? .monospaced : .default)
                 Spacer(minLength: 0)
-                if let count = row.count { Text("\(count)").monospacedDigit().foregroundStyle(.secondary) }
+                if let count = row.count { Badge(count: count) }
             }
-            .font(.system(size: 13, weight: isOpen ? .semibold : .regular))
+            .font(.system(size: 13, weight: isOpen || row.cur ? .semibold : .regular))
             .foregroundStyle(row.dim ? .tertiary : .primary)
-            .padding(.vertical, 3)
-            .padding(.horizontal, isOpen ? 4 : 0)
-            .background(isOpen ? Color.accentColor.opacity(0.14) : .clear, in: RoundedRectangle(cornerRadius: 5))
+            .padding(.vertical, 4)
+            .padding(.horizontal, 6)
+            .background(isOpen ? Theme.selection : .clear, in: RoundedRectangle(cornerRadius: 6, style: .continuous))
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -868,31 +1138,6 @@ struct BusyDots: View {
     }
 }
 
-struct OnShowLabel: LabelStyle {
-    func makeBody(configuration: Configuration) -> some View {
-        HStack(spacing: 4) {
-            configuration.icon.font(.system(size: 6)).foregroundStyle(Color.accentColor)
-            configuration.title
-        }
-    }
-}
-
-struct Field<Content: View>: View {
-    var title: String
-    @ViewBuilder var content: Content
-    init(_ title: String, @ViewBuilder content: () -> Content) {
-        self.title = title
-        self.content = content()
-    }
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text(title).font(.system(size: 11, weight: .semibold)).foregroundStyle(.secondary)
-            content
-        }
-    }
-}
-
 /// A pop-up menu of choices; in a snapshot, a drawn stand-in.
 struct MenuChoice: View {
     var selection: String
@@ -905,22 +1150,23 @@ struct MenuChoice: View {
     var body: some View {
         if isSnapshot {
             HStack {
-                Text(options.first { $0.0 == selection }?.1 ?? selection)
+                Text(options.first { $0.0 == selection }?.1 ?? selection).lineLimit(1)
                 Spacer()
                 Image(systemName: "chevron.up.chevron.down").font(.system(size: 10))
             }
-            .font(.system(size: 13))
+            .font(.system(size: 12))
             .padding(.horizontal, 9)
             .padding(.vertical, 4)
             .frame(width: width.map { $0 - 20 })
             .frame(maxWidth: width == nil ? .infinity : nil, alignment: .leading)
-            .background(Color.primary.opacity(0.07), in: RoundedRectangle(cornerRadius: 6))
+            .background(Color.primary.opacity(0.06), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
         } else {
             Picker("", selection: Binding(get: { selection }, set: { choose($0) })) {
                 ForEach(options, id: \.0) { Text($0.1).tag($0.0) }
             }
             .labelsHidden()
             .pickerStyle(.menu)
+            .controlSize(.small)
             .frame(width: width, alignment: .leading)
             .frame(maxWidth: width == nil ? .infinity : nil, alignment: .leading)
         }
@@ -935,7 +1181,7 @@ struct Switch: View {
 
     var body: some View {
         if isSnapshot {
-            Capsule().fill(on ? Color.accentColor : Color.primary.opacity(0.2))
+            Capsule().fill(on ? Theme.accent : Color.primary.opacity(0.2))
                 .frame(width: 32, height: 18)
                 .overlay(alignment: on ? .trailing : .leading) { Circle().fill(.white).padding(2) }
         } else {

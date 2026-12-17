@@ -1,19 +1,46 @@
 # Themes for Claude
 
-Animated backdrops for the Claude desktop app: about 250 scenes behind the chat, from the sky overhead and live air
-traffic to chess, sports, holidays, and games you can play. One choice switches every open chat at once.
+Animated backdrops for the Claude desktop app: about 250 scenes behind the chat, from Turing machines and flow
+matching to chess, sports, holidays, live air traffic, and games you can play. One choice switches every open chat at once.
+
+<p align="center"><img src="docs/gallery/hero-christmas.gif" alt="Friends in the snow under lit pines on both sides of the window, the middle left clear for the chat" width="800"></p>
+
+Every scene keeps the middle of the window clear for the chat. Each picture below puts a scene's two sides together:
+
+<table>
+<tr>
+<td width="25%"><img src="docs/gallery/turing-machine.gif" alt="A Turing machine's tape, head and rule table working out a GCD in unary" width="100%"><br><sub>Turing machine: GCD</sub></td>
+<td width="25%"><img src="docs/gallery/brainfuck-gcd.gif" alt="A Brainfuck program's source, compiled code and tape computing gcd(48, 18)" width="100%"><br><sub>Brainfuck: GCD</sub></td>
+<td width="25%"><img src="docs/gallery/pipeline-primes.gif" alt="A five-stage RISC-V pipeline running a sieve of the primes below 30" width="100%"><br><sub>Pipeline: primes</sub></td>
+<td width="25%"><img src="docs/gallery/life-alu.gif" alt="A 2-bit ALU built from glider guns in Conway's Game of Life" width="100%"><br><sub>Life: a 2-bit ALU</sub></td>
+</tr>
+<tr>
+<td width="25%"><img src="docs/gallery/wireworld-computer.gif" alt="A Wireworld machine of 7,264 cells working out gcd(48, 18)" width="100%"><br><sub>Wireworld: a GCD machine</sub></td>
+<td width="25%"><img src="docs/gallery/flow-field.gif" alt="Noise flowing onto five clusters along the flow matching velocity field" width="100%"><br><sub>Flow matching</sub></td>
+<td width="25%"><img src="docs/gallery/schrodinger-bridge.gif" alt="Noise draws joined to data draws by Brownian bridges, with the coupling matrix" width="100%"><br><sub>Schrödinger bridge</sub></td>
+<td width="25%"><img src="docs/gallery/model-inference.gif" alt="A tiny transformer generating text one token at a time, with its attention" width="100%"><br><sub>Model inference</sub></td>
+</tr>
+<tr>
+<td width="25%"><img src="docs/gallery/euler-line.gif" alt="A moving triangle whose circumcenter, centroid, nine-point center and orthocenter stay on one line" width="100%"><br><sub>Euler line</sub></td>
+<td width="25%"><img src="docs/gallery/feuerbach.gif" alt="A nine-point circle touching the incircle and the three excircles" width="100%"><br><sub>Feuerbach's theorem</sub></td>
+<td width="25%"><img src="docs/gallery/textbook-covers.gif" alt="Math textbook covers whose figures draw themselves" width="100%"><br><sub>Textbook covers</sub></td>
+<td width="25%"><img src="docs/gallery/doubles.gif" alt="A sliding number-tile game played by a lookahead search" width="100%"><br><sub>Doubles</sub></td>
+</tr>
+<tr>
+<td width="25%"><img src="docs/gallery/grandmasters.gif" alt="Two chess players in a dark room, the moves listed beside them" width="100%"><br><sub>Grandmasters</sub></td>
+<td width="25%"><img src="docs/gallery/super-bowl-li.gif" alt="A replay of Super Bowl LI with the scoreboard" width="100%"><br><sub>Super Bowl LI, replayed</sub></td>
+<td width="25%"><img src="docs/gallery/christmas.gif" alt="Friends in the snow under lit pines" width="100%"><br><sub>Christmas</sub></td>
+<td width="25%"><img src="docs/gallery/web-swing.gif" alt="A hero swinging between city towers" width="100%"><br><sub>Web swing</sub></td>
+</tr>
+</table>
+
+Some scenes are drawn live from public data while they are on show:
 
 | | |
 | --- | --- |
 | ![The sky chart, with the constellations overhead](docs/gallery/sky.png)<br>Sky: the constellations over your place | ![Planes landing and taking off at JFK, seen from a hill, with a map of the field](docs/gallery/air-traffic-spotter.png)<br>Air traffic: the spotter at JFK, live |
 | ![Two globes with the day's earthquakes, and lists of the biggest and the latest](docs/gallery/live-earth-quakes.png)<br>Live Earth: the day's earthquakes | ![A basketball court beside a card with the live score and each team's chance](docs/gallery/kalshi-game.png)<br>Kalshi: a game's score and odds, live |
-| ![A football field with a scoreboard reading DAL and PHI](docs/gallery/football.png)<br>Football: a simulated game, or a real team's followed live | ![Two chess players in a dark room by a rainy window, with the moves listed](docs/gallery/grandmasters.png)<br>Grandmasters: Carlsen and Nakamura |
-| ![A poker table with your hand, a pair of nines](docs/gallery/game-night.png)<br>Game Night: Hold'em | ![Snowy pines with lights, presents, and a full moon](docs/gallery/christmas.png)<br>Christmas |
-| ![A haunted house on a hill under a full moon, with bats and pumpkins](docs/gallery/halloween.png)<br>Halloween: the haunted house | ![A doorway with marigolds and a rangoli, and fireworks over lit diyas](docs/gallery/diwali.png)<br>Diwali: diyas and rangoli |
-| ![Two Game of Life patterns, an R-pentomino and a Diehard, with their generations](docs/gallery/game-of-life.png)<br>Automata: the Game of Life | ![A small processor's registers, program, and output, lit bit by bit](docs/gallery/circuits.png)<br>Circuits: a processor running its program |
-| ![Two maps of towns, rivers, and bridges, one still growing tile by tile](docs/gallery/tile-worlds.png)<br>Tile worlds: towns grown tile by tile | ![Two views of the Mandelbrot set](docs/gallery/mandelbrot.png)<br>Fractals: the Mandelbrot set |
 
-Every scene keeps the middle of the window clear, where the chat sits.
 
 ## Install
 

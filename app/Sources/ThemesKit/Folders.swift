@@ -136,8 +136,10 @@ public struct Folders: Sendable, Equatable {
     public var catalogTS: URL { mod.appendingPathComponent("hooks/catalog.ts") }
     public var scenes: URL { mod.appendingPathComponent("scenes") }
     public var stills: URL { cache.appendingPathComponent("stills") }
-    /// The mod's own pictures of its scenes at card size, drawn by its src/thumbs.mjs.
+    /// The mod's own pictures of its scenes at card size, drawn by its src/thumbs.mjs: the whole window in thumbs/, and
+    /// in posters/ its two side gutters, where the scene draws its subject (Poster), each <file stem>[-dark].jpg.
     public var thumbs: URL { scenes.appendingPathComponent("thumbs") }
+    public var posters: URL { scenes.appendingPathComponent("posters") }
 
     /// The folder the choice and the settings are read from and written to, looked up again on every call.
     public var settingsFolder: URL {

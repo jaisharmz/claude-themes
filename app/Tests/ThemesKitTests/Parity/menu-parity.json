@@ -12,11 +12,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -24,12 +24,12 @@
      "Place: not set",
      "Off"
     ],
-    "current": "All 227"
+    "current": "All 243"
    },
    {
     "title": "Type",
     "rows": [
-     "All types 227",
+     "All types 243",
      "Christmas 5",
      "New Year's Eve 2",
      "Lunar New Year 2",
@@ -37,18 +37,19 @@
      "Diwali 3",
      "Thanksgiving 3",
      "Hanukkah 2",
-     "Automata 17",
+     "Automata 18",
      "Circuits 16",
      "Systems 4",
      "Algorithms 2",
-     "Turing complete 8",
+     "Turing complete 9",
      "Machine learning 3",
+     "Diffusion 7",
      "Tile worlds 3",
      "Arcade 9",
      "Runners 5",
      "Heroes 3",
      "Platformer 3",
-     "Puzzles 4",
+     "Puzzles 5",
      "Shops 2",
      "Dungeon 1",
      "Worlds 4",
@@ -59,7 +60,8 @@
      "Fractals 4",
      "Curves 4",
      "Fields 9",
-     "Geometry 2",
+     "Geometry 7",
+     "Math 1",
      "Illusions 5",
      "Outer billiards 4",
      "Sand 3",
@@ -81,7 +83,7 @@
      "Anthropic 23",
      "Random"
     ],
-    "current": "All types 227"
+    "current": "All types 243"
    },
    {
     "title": "Busy",
@@ -110,11 +112,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -167,11 +169,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -215,11 +217,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -263,11 +265,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -275,18 +277,18 @@
      "Place: not set",
      "Off"
     ],
-    "current": "Playable 62"
+    "current": "Playable 64"
    },
    {
     "title": "Type",
     "rows": [
-     "All types 62",
-     "Automata 17",
+     "All types 64",
+     "Automata 18",
      "Tile worlds 1",
      "Arcade 5",
      "Runners 3",
      "Platformer 3",
-     "Puzzles 3",
+     "Puzzles 4",
      "Shops 2",
      "Dungeon 1",
      "Satisfying 1",
@@ -301,7 +303,7 @@
      "Anthropic 1",
      "Random"
     ],
-    "current": "All types 62"
+    "current": "All types 64"
    },
    {
     "title": "Busy",
@@ -326,11 +328,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 198",
+     "All 214",
      "Events 9",
      "Live 30",
      "Replays 4",
-     "Playable 55",
+     "Playable 57",
      "Random",
      "Look: System",
      "Shuffle: off",
@@ -338,12 +340,12 @@
      "Place: not set",
      "Off"
     ],
-    "current": "All 198"
+    "current": "All 214"
    },
    {
     "title": "Type",
     "rows": [
-     "All types 198",
+     "All types 214",
      "Christmas 5",
      "New Year's Eve 2",
      "Lunar New Year 2",
@@ -351,18 +353,19 @@
      "Diwali 3",
      "Thanksgiving 3",
      "Hanukkah 2",
-     "Automata 17",
+     "Automata 18",
      "Circuits 16",
      "Systems 4",
      "Algorithms 2",
-     "Turing complete 8",
+     "Turing complete 9",
      "Machine learning 3",
+     "Diffusion 7",
      "Tile worlds 3",
      "Arcade 9",
      "Runners 5",
      "Heroes 2",
      "Platformer 3",
-     "Puzzles 4",
+     "Puzzles 5",
      "Shops 2",
      "Dungeon 1",
      "Worlds 4",
@@ -373,7 +376,8 @@
      "Fractals 3",
      "Curves 4",
      "Fields 9",
-     "Geometry 2",
+     "Geometry 7",
+     "Math 1",
      "Illusions 5",
      "Outer billiards 4",
      "Sand 1",
@@ -395,7 +399,7 @@
      "Anthropic 11",
      "Random"
     ],
-    "current": "All types 198",
+    "current": "All types 214",
     "dim": [
      "Flight 0",
      "Night shift 0",
@@ -430,11 +434,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -442,12 +446,12 @@
      "Place: not set",
      "Off"
     ],
-    "current": "All 227"
+    "current": "All 243"
    },
    {
     "title": "Type",
     "rows": [
-     "All types 227",
+     "All types 243",
      "Christmas 5",
      "New Year's Eve 2",
      "Lunar New Year 2",
@@ -455,18 +459,19 @@
      "Diwali 3",
      "Thanksgiving 3",
      "Hanukkah 2",
-     "Automata 17",
+     "Automata 18",
      "Circuits 16",
      "Systems 4",
      "Algorithms 2",
-     "Turing complete 8",
+     "Turing complete 9",
      "Machine learning 3",
+     "Diffusion 7",
      "Tile worlds 3",
      "Arcade 9",
      "Runners 5",
      "Heroes 3",
      "Platformer 3",
-     "Puzzles 4",
+     "Puzzles 5",
      "Shops 2",
      "Dungeon 1",
      "Worlds 4",
@@ -477,7 +482,8 @@
      "Fractals 4",
      "Curves 4",
      "Fields 9",
-     "Geometry 2",
+     "Geometry 7",
+     "Math 1",
      "Illusions 5",
      "Outer billiards 4",
      "Sand 3",
@@ -539,11 +545,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -597,7 +603,7 @@
    {
     "title": "Type",
     "rows": [
-     "All types 227",
+     "All types 243",
      "Christmas 5",
      "New Year's Eve 2",
      "Lunar New Year 2",
@@ -605,18 +611,19 @@
      "Diwali 3",
      "Thanksgiving 3",
      "Hanukkah 2",
-     "Automata 17",
+     "Automata 18",
      "Circuits 16",
      "Systems 4",
      "Algorithms 2",
-     "Turing complete 8",
+     "Turing complete 9",
      "Machine learning 3",
+     "Diffusion 7",
      "Tile worlds 3",
      "Arcade 9",
      "Runners 5",
      "Heroes 3",
      "Platformer 3",
-     "Puzzles 4",
+     "Puzzles 5",
      "Shops 2",
      "Dungeon 1",
      "Worlds 4",
@@ -627,7 +634,8 @@
      "Fractals 4",
      "Curves 4",
      "Fields 9",
-     "Geometry 2",
+     "Geometry 7",
+     "Math 1",
      "Illusions 5",
      "Outer billiards 4",
      "Sand 3",
@@ -687,7 +695,7 @@
    {
     "title": "Type",
     "rows": [
-     "All types 227",
+     "All types 243",
      "Christmas 5",
      "New Year's Eve 2",
      "Lunar New Year 2",
@@ -695,18 +703,19 @@
      "Diwali 3",
      "Thanksgiving 3",
      "Hanukkah 2",
-     "Automata 17",
+     "Automata 18",
      "Circuits 16",
      "Systems 4",
      "Algorithms 2",
-     "Turing complete 8",
+     "Turing complete 9",
      "Machine learning 3",
+     "Diffusion 7",
      "Tile worlds 3",
      "Arcade 9",
      "Runners 5",
      "Heroes 3",
      "Platformer 3",
-     "Puzzles 4",
+     "Puzzles 5",
      "Shops 2",
      "Dungeon 1",
      "Worlds 4",
@@ -717,7 +726,8 @@
      "Fractals 4",
      "Curves 4",
      "Fields 9",
-     "Geometry 2",
+     "Geometry 7",
+     "Math 1",
      "Illusions 5",
      "Outer billiards 4",
      "Sand 3",
@@ -739,7 +749,7 @@
      "Anthropic 23",
      "Random"
     ],
-    "current": "All types 227"
+    "current": "All types 243"
    },
    {
     "title": "Sport",
@@ -2845,11 +2855,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -2857,7 +2867,7 @@
      "Place: not set",
      "Off"
     ],
-    "current": "All 227"
+    "current": "All 243"
    },
    {
     "title": "Holidays",
@@ -3491,11 +3501,11 @@
    {
     "title": "Show",
     "rows": [
-     "All 227",
+     "All 243",
      "Events 12",
      "Live 31",
      "Replays 6",
-     "Playable 62",
+     "Playable 64",
      "Random",
      "Look: Dark",
      "Shuffle: off",
@@ -3503,7 +3513,7 @@
      "Place: current location",
      "Off"
     ],
-    "current": "All 227"
+    "current": "All 243"
    },
    {
     "title": "Place",

@@ -63,9 +63,12 @@ enum Snapshot {
                        folders: Folders, dark: Bool, to url: URL) {
         let state = menu.browseState(query: query, selected: selected, picks: picks, filters: filters)
         let scheme = { (s: ThemeScene) in AppModel.scheme(for: s, look: state.look, computer: dark ? "dark" : "light") }
-        let view = BrowseView(state: state, query: .constant(query), stills: StillSource(now: { stills.readNow($0, scheme: $1, strip: $2) }), place: PreviewPlace(),
+        let view = BrowseView(state: state, query: .constant(query), stills: StillSource(now: { stills.readNow($0, scheme: $1, strip: $2, form: $3) }), place: PreviewPlace(),
                               scheme: scheme, folders: folders, act: BrowseActions())
         render(view, size: CGSize(width: 1200, height: 780), dark: dark, to: url)
+        // and in the other appearance, so both are looked at: <name>-light.png or <name>-dark.png
+        let other = url.deletingPathExtension().lastPathComponent + (dark ? "-light" : "-dark")
+        render(view, size: CGSize(width: 1200, height: 780), dark: !dark, to: url.deletingLastPathComponent().appendingPathComponent("\(other).png"))
     }
 
     /// Every size macOS asks for in an .iconset, for iconutil to pack into AppIcon.icns.

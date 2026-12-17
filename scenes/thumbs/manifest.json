@@ -1,9 +1,14 @@
 {
  "recipe": "{\"page\":[1440,900],\"width\":480,\"moment\":6,\"quality\":80,\"format\":\"jpeg\"}",
+ "posterRecipe": "{\"scale\":0.8204732510288064,\"width\":320,\"height\":569,\"top\":81,\"panels\":[{\"from\":158.4,\"x\":0,\"width\":165},{\"from\":1137.6000000000001,\"x\":166,\"width\":154}],\"moment\":6,\"quality\":60,\"format\":\"jpeg\"}",
  "scenes": {
   "86fe762732aa2025": {
    "file": "snow-pines-friends-mavyon.svg",
    "thumbs": {
+    "light": "snow-pines-friends-mavyon.jpg",
+    "dark": "snow-pines-friends-mavyon-dark.jpg"
+   },
+   "posters": {
     "light": "snow-pines-friends-mavyon.jpg",
     "dark": "snow-pines-friends-mavyon-dark.jpg"
    }
@@ -13,11 +18,19 @@
    "thumbs": {
     "light": "snow-pines-cabin-13v3qk4.jpg",
     "dark": "snow-pines-cabin-13v3qk4-dark.jpg"
+   },
+   "posters": {
+    "light": "snow-pines-cabin-13v3qk4.jpg",
+    "dark": "snow-pines-cabin-13v3qk4-dark.jpg"
    }
   },
   "ce422073c9f9242a": {
    "file": "snow-pines-bus-n4ccdf.svg",
    "thumbs": {
+    "light": "snow-pines-bus-n4ccdf.jpg",
+    "dark": "snow-pines-bus-n4ccdf-dark.jpg"
+   },
+   "posters": {
     "light": "snow-pines-bus-n4ccdf.jpg",
     "dark": "snow-pines-bus-n4ccdf-dark.jpg"
    }
@@ -27,11 +40,19 @@
    "thumbs": {
     "light": "snow-pines-christmas-1rl6y99.jpg",
     "dark": "snow-pines-christmas-1rl6y99-dark.jpg"
+   },
+   "posters": {
+    "light": "snow-pines-christmas-1rl6y99.jpg",
+    "dark": "snow-pines-christmas-1rl6y99-dark.jpg"
    }
   },
   "f06cb36ad9d82d7d": {
    "file": "snow-pines-classic-1pdm5oj.svg",
    "thumbs": {
+    "light": "snow-pines-classic-1pdm5oj.jpg",
+    "dark": "snow-pines-classic-1pdm5oj-dark.jpg"
+   },
+   "posters": {
     "light": "snow-pines-classic-1pdm5oj.jpg",
     "dark": "snow-pines-classic-1pdm5oj-dark.jpg"
    }
@@ -41,11 +62,19 @@
    "thumbs": {
     "light": "new-year-newyear-toast-x55ec5.jpg",
     "dark": "new-year-newyear-toast-x55ec5-dark.jpg"
+   },
+   "posters": {
+    "light": "new-year-newyear-toast-x55ec5.jpg",
+    "dark": "new-year-newyear-toast-x55ec5-dark.jpg"
    }
   },
   "252abf78b8f3daeb": {
    "file": "lunar-new-year-lunar-lanterns-fzpu14.svg",
    "thumbs": {
+    "light": "lunar-new-year-lunar-lanterns-fzpu14.jpg",
+    "dark": "lunar-new-year-lunar-lanterns-fzpu14-dark.jpg"
+   },
+   "posters": {
     "light": "lunar-new-year-lunar-lanterns-fzpu14.jpg",
     "dark": "lunar-new-year-lunar-lanterns-fzpu14-dark.jpg"
    }
@@ -55,11 +84,19 @@
    "thumbs": {
     "light": "lunar-new-year-lunar-dragon-yafs6o.jpg",
     "dark": "lunar-new-year-lunar-dragon-yafs6o-dark.jpg"
+   },
+   "posters": {
+    "light": "lunar-new-year-lunar-dragon-yafs6o.jpg",
+    "dark": "lunar-new-year-lunar-dragon-yafs6o-dark.jpg"
    }
   },
   "4c7e19f9b2d4af8c": {
    "file": "halloween-halloween-house-1en2ftp.svg",
    "thumbs": {
+    "light": "halloween-halloween-house-1en2ftp.jpg",
+    "dark": "halloween-halloween-house-1en2ftp-dark.jpg"
+   },
+   "posters": {
     "light": "halloween-halloween-house-1en2ftp.jpg",
     "dark": "halloween-halloween-house-1en2ftp-dark.jpg"
    }
@@ -69,11 +106,19 @@
    "thumbs": {
     "light": "halloween-halloween-patch-nzkc3f.jpg",
     "dark": "halloween-halloween-patch-nzkc3f-dark.jpg"
+   },
+   "posters": {
+    "light": "halloween-halloween-patch-nzkc3f.jpg",
+    "dark": "halloween-halloween-patch-nzkc3f-dark.jpg"
    }
   },
   "9397a0482720b7ce": {
    "file": "halloween-halloween-street-ixem66.svg",
    "thumbs": {
+    "light": "halloween-halloween-street-ixem66.jpg",
+    "dark": "halloween-halloween-street-ixem66-dark.jpg"
+   },
+   "posters": {
     "light": "halloween-halloween-street-ixem66.jpg",
     "dark": "halloween-halloween-street-ixem66-dark.jpg"
    }
@@ -83,11 +128,19 @@
    "thumbs": {
     "light": "halloween-halloween-friends-epcuqe.jpg",
     "dark": "halloween-halloween-friends-epcuqe-dark.jpg"
+   },
+   "posters": {
+    "light": "halloween-halloween-friends-epcuqe.jpg",
+    "dark": "halloween-halloween-friends-epcuqe-dark.jpg"
    }
   },
   "5e994ae9742c316a": {
    "file": "pixel-halloween-pixel-halloween-house-uny6g2.svg",
    "thumbs": {
+    "light": "pixel-halloween-pixel-halloween-house-uny6g2.jpg",
+    "dark": "pixel-halloween-pixel-halloween-house-uny6g2-dark.jpg"
+   },
+   "posters": {
     "light": "pixel-halloween-pixel-halloween-house-uny6g2.jpg",
     "dark": "pixel-halloween-pixel-halloween-house-uny6g2-dark.jpg"
    }
@@ -97,11 +150,19 @@
    "thumbs": {
     "light": "pixel-halloween-pixel-halloween-patch-1f6d7qw.jpg",
     "dark": "pixel-halloween-pixel-halloween-patch-1f6d7qw-dark.jpg"
+   },
+   "posters": {
+    "light": "pixel-halloween-pixel-halloween-patch-1f6d7qw.jpg",
+    "dark": "pixel-halloween-pixel-halloween-patch-1f6d7qw-dark.jpg"
    }
   },
   "d2a3547f9842ca52": {
    "file": "diwali-diwali-diyas-13933pt.svg",
    "thumbs": {
+    "light": "diwali-diwali-diyas-13933pt.jpg",
+    "dark": "diwali-diwali-diyas-13933pt-dark.jpg"
+   },
+   "posters": {
     "light": "diwali-diwali-diyas-13933pt.jpg",
     "dark": "diwali-diwali-diyas-13933pt-dark.jpg"
    }
@@ -111,11 +172,19 @@
    "thumbs": {
     "light": "diwali-diwali-rangoli-lpfk2j.jpg",
     "dark": "diwali-diwali-rangoli-lpfk2j-dark.jpg"
+   },
+   "posters": {
+    "light": "diwali-diwali-rangoli-lpfk2j.jpg",
+    "dark": "diwali-diwali-rangoli-lpfk2j-dark.jpg"
    }
   },
   "0626e1008853cd43": {
    "file": "diwali-diwali-lanterns-suhfx5.svg",
    "thumbs": {
+    "light": "diwali-diwali-lanterns-suhfx5.jpg",
+    "dark": "diwali-diwali-lanterns-suhfx5-dark.jpg"
+   },
+   "posters": {
     "light": "diwali-diwali-lanterns-suhfx5.jpg",
     "dark": "diwali-diwali-lanterns-suhfx5-dark.jpg"
    }
@@ -125,11 +194,19 @@
    "thumbs": {
     "light": "thanksgiving-thanksgiving-table-voebdp.jpg",
     "dark": "thanksgiving-thanksgiving-table-voebdp-dark.jpg"
+   },
+   "posters": {
+    "light": "thanksgiving-thanksgiving-table-voebdp.jpg",
+    "dark": "thanksgiving-thanksgiving-table-voebdp-dark.jpg"
    }
   },
   "63df3986244ab86a": {
    "file": "thanksgiving-thanksgiving-leaves-1a0rn83.svg",
    "thumbs": {
+    "light": "thanksgiving-thanksgiving-leaves-1a0rn83.jpg",
+    "dark": "thanksgiving-thanksgiving-leaves-1a0rn83-dark.jpg"
+   },
+   "posters": {
     "light": "thanksgiving-thanksgiving-leaves-1a0rn83.jpg",
     "dark": "thanksgiving-thanksgiving-leaves-1a0rn83-dark.jpg"
    }
@@ -139,11 +216,19 @@
    "thumbs": {
     "light": "thanksgiving-thanksgiving-parade-16jdx1s.jpg",
     "dark": "thanksgiving-thanksgiving-parade-16jdx1s-dark.jpg"
+   },
+   "posters": {
+    "light": "thanksgiving-thanksgiving-parade-16jdx1s.jpg",
+    "dark": "thanksgiving-thanksgiving-parade-16jdx1s-dark.jpg"
    }
   },
   "a82e2c9766986ca0": {
    "file": "hanukkah-hanukkah-dreidels-3fl9w3.svg",
    "thumbs": {
+    "light": "hanukkah-hanukkah-dreidels-3fl9w3.jpg",
+    "dark": "hanukkah-hanukkah-dreidels-3fl9w3-dark.jpg"
+   },
+   "posters": {
     "light": "hanukkah-hanukkah-dreidels-3fl9w3.jpg",
     "dark": "hanukkah-hanukkah-dreidels-3fl9w3-dark.jpg"
    }
@@ -153,11 +238,19 @@
    "thumbs": {
     "light": "automata-life-evolving-uplud7.jpg",
     "dark": "automata-life-evolving-uplud7-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-evolving-uplud7.jpg",
+    "dark": "automata-life-evolving-uplud7-dark.jpg"
    }
   },
   "e7bcb727af03eb00": {
    "file": "automata-life-night-15m92m8.svg",
    "thumbs": {
+    "light": "automata-life-night-15m92m8.jpg",
+    "dark": "automata-life-night-15m92m8-dark.jpg"
+   },
+   "posters": {
     "light": "automata-life-night-15m92m8.jpg",
     "dark": "automata-life-night-15m92m8-dark.jpg"
    }
@@ -167,11 +260,19 @@
    "thumbs": {
     "light": "automata-life-swarm-h2nqi.jpg",
     "dark": "automata-life-swarm-h2nqi-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-swarm-h2nqi.jpg",
+    "dark": "automata-life-swarm-h2nqi-dark.jpg"
    }
   },
   "6aed477bffb90415": {
    "file": "automata-life-traffic-1ic0ed.svg",
    "thumbs": {
+    "light": "automata-life-traffic-1ic0ed.jpg",
+    "dark": "automata-life-traffic-1ic0ed-dark.jpg"
+   },
+   "posters": {
     "light": "automata-life-traffic-1ic0ed.jpg",
     "dark": "automata-life-traffic-1ic0ed-dark.jpg"
    }
@@ -181,11 +282,19 @@
    "thumbs": {
     "light": "automata-life-garden-1xzanoq.jpg",
     "dark": "automata-life-garden-1xzanoq-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-garden-1xzanoq.jpg",
+    "dark": "automata-life-garden-1xzanoq-dark.jpg"
    }
   },
   "91b324ca1fda6164": {
    "file": "automata-life-drift-1x6mvrm.svg",
    "thumbs": {
+    "light": "automata-life-drift-1x6mvrm.jpg",
+    "dark": "automata-life-drift-1x6mvrm-dark.jpg"
+   },
+   "posters": {
     "light": "automata-life-drift-1x6mvrm.jpg",
     "dark": "automata-life-drift-1x6mvrm-dark.jpg"
    }
@@ -195,11 +304,19 @@
    "thumbs": {
     "light": "automata-life-still-16gyt55.jpg",
     "dark": "automata-life-still-16gyt55-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-still-16gyt55.jpg",
+    "dark": "automata-life-still-16gyt55-dark.jpg"
    }
   },
   "b26f0cdb37e84a42": {
    "file": "automata-wireworld-16ms552.svg",
    "thumbs": {
+    "light": "automata-wireworld-16ms552.jpg",
+    "dark": "automata-wireworld-16ms552-dark.jpg"
+   },
+   "posters": {
     "light": "automata-wireworld-16ms552.jpg",
     "dark": "automata-wireworld-16ms552-dark.jpg"
    }
@@ -209,11 +326,19 @@
    "thumbs": {
     "light": "automata-wireworld-quiet-q4gzhy.jpg",
     "dark": "automata-wireworld-quiet-q4gzhy-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-wireworld-quiet-q4gzhy.jpg",
+    "dark": "automata-wireworld-quiet-q4gzhy-dark.jpg"
    }
   },
   "2812d874c0b8989a": {
    "file": "automata-rule-30-11qs113.svg",
    "thumbs": {
+    "light": "automata-rule-30-11qs113.jpg",
+    "dark": "automata-rule-30-11qs113-dark.jpg"
+   },
+   "posters": {
     "light": "automata-rule-30-11qs113.jpg",
     "dark": "automata-rule-30-11qs113-dark.jpg"
    }
@@ -223,11 +348,19 @@
    "thumbs": {
     "light": "automata-life-shooters-15u7za9.jpg",
     "dark": "automata-life-shooters-15u7za9-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-shooters-15u7za9.jpg",
+    "dark": "automata-life-shooters-15u7za9-dark.jpg"
    }
   },
   "60a55789ce316021": {
    "file": "automata-life-adder-78dth.svg",
    "thumbs": {
+    "light": "automata-life-adder-78dth.jpg",
+    "dark": "automata-life-adder-78dth-dark.jpg"
+   },
+   "posters": {
     "light": "automata-life-adder-78dth.jpg",
     "dark": "automata-life-adder-78dth-dark.jpg"
    }
@@ -237,11 +370,19 @@
    "thumbs": {
     "light": "automata-wireworld-counter-4wi19u.jpg",
     "dark": "automata-wireworld-counter-4wi19u-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-wireworld-counter-4wi19u.jpg",
+    "dark": "automata-wireworld-counter-4wi19u-dark.jpg"
    }
   },
   "3e75563d4b846dc3": {
    "file": "automata-brians-brain-awiawl.svg",
    "thumbs": {
+    "light": "automata-brians-brain-awiawl.jpg",
+    "dark": "automata-brians-brain-awiawl-dark.jpg"
+   },
+   "posters": {
     "light": "automata-brians-brain-awiawl.jpg",
     "dark": "automata-brians-brain-awiawl-dark.jpg"
    }
@@ -251,11 +392,19 @@
    "thumbs": {
     "light": "automata-langtons-ant-ygcadg.jpg",
     "dark": "automata-langtons-ant-ygcadg-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-langtons-ant-ygcadg.jpg",
+    "dark": "automata-langtons-ant-ygcadg-dark.jpg"
    }
   },
   "6de6c2cc8c2bf227": {
    "file": "automata-rule-110-1neljm8.svg",
    "thumbs": {
+    "light": "automata-rule-110-1neljm8.jpg",
+    "dark": "automata-rule-110-1neljm8-dark.jpg"
+   },
+   "posters": {
     "light": "automata-rule-110-1neljm8.jpg",
     "dark": "automata-rule-110-1neljm8-dark.jpg"
    }
@@ -265,11 +414,41 @@
    "thumbs": {
     "light": "automata-gray-scott-18r1me5.jpg",
     "dark": "automata-gray-scott-18r1me5-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-gray-scott-18r1me5.jpg",
+    "dark": "automata-gray-scott-18r1me5-dark.jpg"
+   }
+  },
+  "cab4fdf94c8accfd": {
+   "file": "automata-life-circuits-zcrx6o.svg",
+   "thumbs": {
+    "light": "automata-life-circuits-zcrx6o.jpg",
+    "dark": "automata-life-circuits-zcrx6o-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-circuits-zcrx6o.jpg",
+    "dark": "automata-life-circuits-zcrx6o-dark.jpg"
+   }
+  },
+  "cfdaa0e9348cfa0b": {
+   "file": "automata-wireworld-computer-1vvn6sf.svg",
+   "thumbs": {
+    "light": "automata-wireworld-computer-1vvn6sf.jpg",
+    "dark": "automata-wireworld-computer-1vvn6sf-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-wireworld-computer-1vvn6sf.jpg",
+    "dark": "automata-wireworld-computer-1vvn6sf-dark.jpg"
    }
   },
   "8234b30bfc85645d": {
    "file": "circuits-circuits-gates-1h3gjko.svg",
    "thumbs": {
+    "light": "circuits-circuits-gates-1h3gjko.jpg",
+    "dark": "circuits-circuits-gates-1h3gjko-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-circuits-gates-1h3gjko.jpg",
     "dark": "circuits-circuits-gates-1h3gjko-dark.jpg"
    }
@@ -279,11 +458,19 @@
    "thumbs": {
     "light": "circuits-circuits-multiplier-1fks0xm.jpg",
     "dark": "circuits-circuits-multiplier-1fks0xm-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-circuits-multiplier-1fks0xm.jpg",
+    "dark": "circuits-circuits-multiplier-1fks0xm-dark.jpg"
    }
   },
   "13d01a06431c4880": {
    "file": "circuits-circuits-cpu-2sbk7d.svg",
    "thumbs": {
+    "light": "circuits-circuits-cpu-2sbk7d.jpg",
+    "dark": "circuits-circuits-cpu-2sbk7d-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-circuits-cpu-2sbk7d.jpg",
     "dark": "circuits-circuits-cpu-2sbk7d-dark.jpg"
    }
@@ -293,11 +480,19 @@
    "thumbs": {
     "light": "circuits-circuits-ripple-1fisu3w.jpg",
     "dark": "circuits-circuits-ripple-1fisu3w-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-circuits-ripple-1fisu3w.jpg",
+    "dark": "circuits-circuits-ripple-1fisu3w-dark.jpg"
    }
   },
   "4aa028f01ae2e9ee": {
    "file": "circuits-circuits-lookahead-r1isur.svg",
    "thumbs": {
+    "light": "circuits-circuits-lookahead-r1isur.jpg",
+    "dark": "circuits-circuits-lookahead-r1isur-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-circuits-lookahead-r1isur.jpg",
     "dark": "circuits-circuits-lookahead-r1isur-dark.jpg"
    }
@@ -307,11 +502,19 @@
    "thumbs": {
     "light": "circuits-circuits-select-1pbdntg.jpg",
     "dark": "circuits-circuits-select-1pbdntg-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-circuits-select-1pbdntg.jpg",
+    "dark": "circuits-circuits-select-1pbdntg-dark.jpg"
    }
   },
   "ea15207fb69b6169": {
    "file": "circuits-circuits-prefix-jpwd60.svg",
    "thumbs": {
+    "light": "circuits-circuits-prefix-jpwd60.jpg",
+    "dark": "circuits-circuits-prefix-jpwd60-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-circuits-prefix-jpwd60.jpg",
     "dark": "circuits-circuits-prefix-jpwd60-dark.jpg"
    }
@@ -321,11 +524,19 @@
    "thumbs": {
     "light": "circuits-circuits-carry-save-kf8ef7.jpg",
     "dark": "circuits-circuits-carry-save-kf8ef7-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-circuits-carry-save-kf8ef7.jpg",
+    "dark": "circuits-circuits-carry-save-kf8ef7-dark.jpg"
    }
   },
   "38718926f0e63613": {
    "file": "circuits-circuits-array-xdzud2.svg",
    "thumbs": {
+    "light": "circuits-circuits-array-xdzud2.jpg",
+    "dark": "circuits-circuits-array-xdzud2-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-circuits-array-xdzud2.jpg",
     "dark": "circuits-circuits-array-xdzud2-dark.jpg"
    }
@@ -335,11 +546,19 @@
    "thumbs": {
     "light": "circuits-circuits-wallace-5xw9gl.jpg",
     "dark": "circuits-circuits-wallace-5xw9gl-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-circuits-wallace-5xw9gl.jpg",
+    "dark": "circuits-circuits-wallace-5xw9gl-dark.jpg"
    }
   },
   "e1a8d8c00fb01047": {
    "file": "circuits-circuits-booth-1c9zel4.svg",
    "thumbs": {
+    "light": "circuits-circuits-booth-1c9zel4.jpg",
+    "dark": "circuits-circuits-booth-1c9zel4-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-circuits-booth-1c9zel4.jpg",
     "dark": "circuits-circuits-booth-1c9zel4-dark.jpg"
    }
@@ -349,11 +568,19 @@
    "thumbs": {
     "light": "circuits-circuits-race-crrwxv.jpg",
     "dark": "circuits-circuits-race-crrwxv-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-circuits-race-crrwxv.jpg",
+    "dark": "circuits-circuits-race-crrwxv-dark.jpg"
    }
   },
   "d88d04989b9b03f8": {
    "file": "circuits-machine-cmos-inverter-16fuxp0.svg",
    "thumbs": {
+    "light": "circuits-machine-cmos-inverter-16fuxp0.jpg",
+    "dark": "circuits-machine-cmos-inverter-16fuxp0-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-machine-cmos-inverter-16fuxp0.jpg",
     "dark": "circuits-machine-cmos-inverter-16fuxp0-dark.jpg"
    }
@@ -363,11 +590,19 @@
    "thumbs": {
     "light": "circuits-machine-pipeline-7vy34e.jpg",
     "dark": "circuits-machine-pipeline-7vy34e-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-machine-pipeline-7vy34e.jpg",
+    "dark": "circuits-machine-pipeline-7vy34e-dark.jpg"
    }
   },
   "41e0b76484bdf82c": {
    "file": "circuits-machine-cache-controller-bm8vik.svg",
    "thumbs": {
+    "light": "circuits-machine-cache-controller-bm8vik.jpg",
+    "dark": "circuits-machine-cache-controller-bm8vik-dark.jpg"
+   },
+   "posters": {
     "light": "circuits-machine-cache-controller-bm8vik.jpg",
     "dark": "circuits-machine-cache-controller-bm8vik-dark.jpg"
    }
@@ -377,11 +612,19 @@
    "thumbs": {
     "light": "circuits-machine-mesi-do148d.jpg",
     "dark": "circuits-machine-mesi-do148d-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-machine-mesi-do148d.jpg",
+    "dark": "circuits-machine-mesi-do148d-dark.jpg"
    }
   },
   "1be0b86b82d17bd4": {
    "file": "systems-systems-race-condition-qhzdpj.svg",
    "thumbs": {
+    "light": "systems-systems-race-condition-qhzdpj.jpg",
+    "dark": "systems-systems-race-condition-qhzdpj-dark.jpg"
+   },
+   "posters": {
     "light": "systems-systems-race-condition-qhzdpj.jpg",
     "dark": "systems-systems-race-condition-qhzdpj-dark.jpg"
    }
@@ -391,11 +634,19 @@
    "thumbs": {
     "light": "systems-systems-ring-buffer-vcpsp8.jpg",
     "dark": "systems-systems-ring-buffer-vcpsp8-dark.jpg"
+   },
+   "posters": {
+    "light": "systems-systems-ring-buffer-vcpsp8.jpg",
+    "dark": "systems-systems-ring-buffer-vcpsp8-dark.jpg"
    }
   },
   "748c6e766aab681b": {
    "file": "systems-systems-cache-replacement-ijvx8k.svg",
    "thumbs": {
+    "light": "systems-systems-cache-replacement-ijvx8k.jpg",
+    "dark": "systems-systems-cache-replacement-ijvx8k-dark.jpg"
+   },
+   "posters": {
     "light": "systems-systems-cache-replacement-ijvx8k.jpg",
     "dark": "systems-systems-cache-replacement-ijvx8k-dark.jpg"
    }
@@ -405,11 +656,19 @@
    "thumbs": {
     "light": "systems-systems-priority-queue-ifmppg.jpg",
     "dark": "systems-systems-priority-queue-ifmppg-dark.jpg"
+   },
+   "posters": {
+    "light": "systems-systems-priority-queue-ifmppg.jpg",
+    "dark": "systems-systems-priority-queue-ifmppg-dark.jpg"
    }
   },
   "9c840e6a336f7e51": {
    "file": "algorithms-algorithms-sorting-race-wwrnj8.svg",
    "thumbs": {
+    "light": "algorithms-algorithms-sorting-race-wwrnj8.jpg",
+    "dark": "algorithms-algorithms-sorting-race-wwrnj8-dark.jpg"
+   },
+   "posters": {
     "light": "algorithms-algorithms-sorting-race-wwrnj8.jpg",
     "dark": "algorithms-algorithms-sorting-race-wwrnj8-dark.jpg"
    }
@@ -419,11 +678,30 @@
    "thumbs": {
     "light": "algorithms-algorithms-fibonacci-a003cu.jpg",
     "dark": "algorithms-algorithms-fibonacci-a003cu-dark.jpg"
+   },
+   "posters": {
+    "light": "algorithms-algorithms-fibonacci-a003cu.jpg",
+    "dark": "algorithms-algorithms-fibonacci-a003cu-dark.jpg"
+   }
+  },
+  "617fc2a9258c4e07": {
+   "file": "turing-turing-machine-1m767ps.svg",
+   "thumbs": {
+    "light": "turing-turing-machine-1m767ps.jpg",
+    "dark": "turing-turing-machine-1m767ps-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-machine-1m767ps.jpg",
+    "dark": "turing-turing-machine-1m767ps-dark.jpg"
    }
   },
   "462f4789e5a2cdcc": {
    "file": "turing-turing-brainfuck-s6w5km.svg",
    "thumbs": {
+    "light": "turing-turing-brainfuck-s6w5km.jpg",
+    "dark": "turing-turing-brainfuck-s6w5km-dark.jpg"
+   },
+   "posters": {
     "light": "turing-turing-brainfuck-s6w5km.jpg",
     "dark": "turing-turing-brainfuck-s6w5km-dark.jpg"
    }
@@ -433,11 +711,19 @@
    "thumbs": {
     "light": "turing-turing-subleq-1tfr1ap.jpg",
     "dark": "turing-turing-subleq-1tfr1ap-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-subleq-1tfr1ap.jpg",
+    "dark": "turing-turing-subleq-1tfr1ap-dark.jpg"
    }
   },
   "647a072dcb2acfd5": {
    "file": "turing-turing-scheme-4eufv3.svg",
    "thumbs": {
+    "light": "turing-turing-scheme-4eufv3.jpg",
+    "dark": "turing-turing-scheme-4eufv3-dark.jpg"
+   },
+   "posters": {
     "light": "turing-turing-scheme-4eufv3.jpg",
     "dark": "turing-turing-scheme-4eufv3-dark.jpg"
    }
@@ -447,11 +733,19 @@
    "thumbs": {
     "light": "turing-turing-lambda-1wie6uz.jpg",
     "dark": "turing-turing-lambda-1wie6uz-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-lambda-1wie6uz.jpg",
+    "dark": "turing-turing-lambda-1wie6uz-dark.jpg"
    }
   },
   "a98e5e4ad54b3423": {
    "file": "turing-turing-dominoes-yd1gi9.svg",
    "thumbs": {
+    "light": "turing-turing-dominoes-yd1gi9.jpg",
+    "dark": "turing-turing-dominoes-yd1gi9-dark.jpg"
+   },
+   "posters": {
     "light": "turing-turing-dominoes-yd1gi9.jpg",
     "dark": "turing-turing-dominoes-yd1gi9-dark.jpg"
    }
@@ -461,11 +755,19 @@
    "thumbs": {
     "light": "turing-turing-billiard-balls-1egtvdk.jpg",
     "dark": "turing-turing-billiard-balls-1egtvdk-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-billiard-balls-1egtvdk.jpg",
+    "dark": "turing-turing-billiard-balls-1egtvdk-dark.jpg"
    }
   },
   "38084e9d001b8eae": {
    "file": "turing-turing-loops-jx8wt4.svg",
    "thumbs": {
+    "light": "turing-turing-loops-jx8wt4.jpg",
+    "dark": "turing-turing-loops-jx8wt4-dark.jpg"
+   },
+   "posters": {
     "light": "turing-turing-loops-jx8wt4.jpg",
     "dark": "turing-turing-loops-jx8wt4-dark.jpg"
    }
@@ -475,11 +777,19 @@
    "thumbs": {
     "light": "turing-turing-mtg-i0x7x0.jpg",
     "dark": "turing-turing-mtg-i0x7x0-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-mtg-i0x7x0.jpg",
+    "dark": "turing-turing-mtg-i0x7x0-dark.jpg"
    }
   },
   "f11dba5de57cb711": {
    "file": "learning-learning-inference-ikkpg6.svg",
    "thumbs": {
+    "light": "learning-learning-inference-ikkpg6.jpg",
+    "dark": "learning-learning-inference-ikkpg6-dark.jpg"
+   },
+   "posters": {
     "light": "learning-learning-inference-ikkpg6.jpg",
     "dark": "learning-learning-inference-ikkpg6-dark.jpg"
    }
@@ -489,6 +799,10 @@
    "thumbs": {
     "light": "learning-learning-lander-1j1zrbb.jpg",
     "dark": "learning-learning-lander-1j1zrbb-dark.jpg"
+   },
+   "posters": {
+    "light": "learning-learning-lander-1j1zrbb.jpg",
+    "dark": "learning-learning-lander-1j1zrbb-dark.jpg"
    }
   },
   "46a8d13e22101211": {
@@ -496,11 +810,96 @@
    "thumbs": {
     "light": "learning-learning-cartpole-dnqf7p.jpg",
     "dark": "learning-learning-cartpole-dnqf7p-dark.jpg"
+   },
+   "posters": {
+    "light": "learning-learning-cartpole-dnqf7p.jpg",
+    "dark": "learning-learning-cartpole-dnqf7p-dark.jpg"
+   }
+  },
+  "4dc1c4ac9593206e": {
+   "file": "diffusion-diffusion-average-1r9d6y2.svg",
+   "thumbs": {
+    "light": "diffusion-diffusion-average-1r9d6y2.jpg",
+    "dark": "diffusion-diffusion-average-1r9d6y2-dark.jpg"
+   },
+   "posters": {
+    "light": "diffusion-diffusion-average-1r9d6y2.jpg",
+    "dark": "diffusion-diffusion-average-1r9d6y2-dark.jpg"
+   }
+  },
+  "01c2c986e6833801": {
+   "file": "diffusion-diffusion-field-2bif8f.svg",
+   "thumbs": {
+    "light": "diffusion-diffusion-field-2bif8f.jpg",
+    "dark": "diffusion-diffusion-field-2bif8f-dark.jpg"
+   },
+   "posters": {
+    "light": "diffusion-diffusion-field-2bif8f.jpg",
+    "dark": "diffusion-diffusion-field-2bif8f-dark.jpg"
+   }
+  },
+  "2c1c522b4764d930": {
+   "file": "diffusion-diffusion-reverse-1inzezw.svg",
+   "thumbs": {
+    "light": "diffusion-diffusion-reverse-1inzezw.jpg",
+    "dark": "diffusion-diffusion-reverse-1inzezw-dark.jpg"
+   },
+   "posters": {
+    "light": "diffusion-diffusion-reverse-1inzezw.jpg",
+    "dark": "diffusion-diffusion-reverse-1inzezw-dark.jpg"
+   }
+  },
+  "bfa35d25077aac1f": {
+   "file": "diffusion-diffusion-steps-pg6jym.svg",
+   "thumbs": {
+    "light": "diffusion-diffusion-steps-pg6jym.jpg",
+    "dark": "diffusion-diffusion-steps-pg6jym-dark.jpg"
+   },
+   "posters": {
+    "light": "diffusion-diffusion-steps-pg6jym.jpg",
+    "dark": "diffusion-diffusion-steps-pg6jym-dark.jpg"
+   }
+  },
+  "8184fc35bc1eba23": {
+   "file": "diffusion-diffusion-guidance-gz7m5z.svg",
+   "thumbs": {
+    "light": "diffusion-diffusion-guidance-gz7m5z.jpg",
+    "dark": "diffusion-diffusion-guidance-gz7m5z-dark.jpg"
+   },
+   "posters": {
+    "light": "diffusion-diffusion-guidance-gz7m5z.jpg",
+    "dark": "diffusion-diffusion-guidance-gz7m5z-dark.jpg"
+   }
+  },
+  "d813fe4d1c6d9d38": {
+   "file": "diffusion-diffusion-bridge-qgnjjw.svg",
+   "thumbs": {
+    "light": "diffusion-diffusion-bridge-qgnjjw.jpg",
+    "dark": "diffusion-diffusion-bridge-qgnjjw-dark.jpg"
+   },
+   "posters": {
+    "light": "diffusion-diffusion-bridge-qgnjjw.jpg",
+    "dark": "diffusion-diffusion-bridge-qgnjjw-dark.jpg"
+   }
+  },
+  "eec87857162bf862": {
+   "file": "diffusion-diffusion-reflow-1uvbz85.svg",
+   "thumbs": {
+    "light": "diffusion-diffusion-reflow-1uvbz85.jpg",
+    "dark": "diffusion-diffusion-reflow-1uvbz85-dark.jpg"
+   },
+   "posters": {
+    "light": "diffusion-diffusion-reflow-1uvbz85.jpg",
+    "dark": "diffusion-diffusion-reflow-1uvbz85-dark.jpg"
    }
   },
   "a7dc0040aad2ed51": {
    "file": "wfc-wfc-town-xb1syi.svg",
    "thumbs": {
+    "light": "wfc-wfc-town-xb1syi.jpg",
+    "dark": "wfc-wfc-town-xb1syi-dark.jpg"
+   },
+   "posters": {
     "light": "wfc-wfc-town-xb1syi.jpg",
     "dark": "wfc-wfc-town-xb1syi-dark.jpg"
    }
@@ -510,11 +909,19 @@
    "thumbs": {
     "light": "wfc-wfc-circuit-12slzbz.jpg",
     "dark": "wfc-wfc-circuit-12slzbz-dark.jpg"
+   },
+   "posters": {
+    "light": "wfc-wfc-circuit-12slzbz.jpg",
+    "dark": "wfc-wfc-circuit-12slzbz-dark.jpg"
    }
   },
   "963f1d18afbc7b7b": {
    "file": "wfc-wfc-dungeon-16l2g55.svg",
    "thumbs": {
+    "light": "wfc-wfc-dungeon-16l2g55.jpg",
+    "dark": "wfc-wfc-dungeon-16l2g55-dark.jpg"
+   },
+   "posters": {
     "light": "wfc-wfc-dungeon-16l2g55.jpg",
     "dark": "wfc-wfc-dungeon-16l2g55-dark.jpg"
    }
@@ -524,11 +931,19 @@
    "thumbs": {
     "light": "arcade-rally-luybh.jpg",
     "dark": "arcade-rally-luybh-dark.jpg"
+   },
+   "posters": {
+    "light": "arcade-rally-luybh.jpg",
+    "dark": "arcade-rally-luybh-dark.jpg"
    }
   },
   "a2b379e1b8de6bd1": {
    "file": "arcade-snake-1roj4aj.svg",
    "thumbs": {
+    "light": "arcade-snake-1roj4aj.jpg",
+    "dark": "arcade-snake-1roj4aj-dark.jpg"
+   },
+   "posters": {
     "light": "arcade-snake-1roj4aj.jpg",
     "dark": "arcade-snake-1roj4aj-dark.jpg"
    }
@@ -538,11 +953,19 @@
    "thumbs": {
     "light": "arcade-bricks-pdjli8.jpg",
     "dark": "arcade-bricks-pdjli8-dark.jpg"
+   },
+   "posters": {
+    "light": "arcade-bricks-pdjli8.jpg",
+    "dark": "arcade-bricks-pdjli8-dark.jpg"
    }
   },
   "1d22e7bfcc01ea96": {
    "file": "arcade-volley-1r00jm6.svg",
    "thumbs": {
+    "light": "arcade-volley-1r00jm6.jpg",
+    "dark": "arcade-volley-1r00jm6-dark.jpg"
+   },
+   "posters": {
     "light": "arcade-volley-1r00jm6.jpg",
     "dark": "arcade-volley-1r00jm6-dark.jpg"
    }
@@ -552,11 +975,19 @@
    "thumbs": {
     "light": "arcade-arcade-rocks-bn72h9.jpg",
     "dark": "arcade-arcade-rocks-bn72h9-dark.jpg"
+   },
+   "posters": {
+    "light": "arcade-arcade-rocks-bn72h9.jpg",
+    "dark": "arcade-arcade-rocks-bn72h9-dark.jpg"
    }
   },
   "90f385525857b8bb": {
    "file": "arcade-arcade-alien-waves-gxtjai.svg",
    "thumbs": {
+    "light": "arcade-arcade-alien-waves-gxtjai.jpg",
+    "dark": "arcade-arcade-alien-waves-gxtjai-dark.jpg"
+   },
+   "posters": {
     "light": "arcade-arcade-alien-waves-gxtjai.jpg",
     "dark": "arcade-arcade-alien-waves-gxtjai-dark.jpg"
    }
@@ -566,18 +997,30 @@
    "thumbs": {
     "light": "arcade-arcade-ball-drop-19zh22d.jpg",
     "dark": "arcade-arcade-ball-drop-19zh22d-dark.jpg"
+   },
+   "posters": {
+    "light": "arcade-arcade-ball-drop-19zh22d.jpg",
+    "dark": "arcade-arcade-ball-drop-19zh22d-dark.jpg"
    }
   },
-  "62c25d4ca79f5485": {
-   "file": "arcade-arcade-claw-5vn4yr.svg",
+  "296739cb6fa0dd07": {
+   "file": "arcade-arcade-claw-jlnag4.svg",
    "thumbs": {
-    "light": "arcade-arcade-claw-5vn4yr.jpg",
-    "dark": "arcade-arcade-claw-5vn4yr-dark.jpg"
+    "light": "arcade-arcade-claw-jlnag4.jpg",
+    "dark": "arcade-arcade-claw-jlnag4-dark.jpg"
+   },
+   "posters": {
+    "light": "arcade-arcade-claw-jlnag4.jpg",
+    "dark": "arcade-arcade-claw-jlnag4-dark.jpg"
    }
   },
   "6e782b29f69d7cf0": {
    "file": "arcade-arcade-corridors-6qnspn.svg",
    "thumbs": {
+    "light": "arcade-arcade-corridors-6qnspn.jpg",
+    "dark": "arcade-arcade-corridors-6qnspn-dark.jpg"
+   },
+   "posters": {
     "light": "arcade-arcade-corridors-6qnspn.jpg",
     "dark": "arcade-arcade-corridors-6qnspn-dark.jpg"
    }
@@ -587,11 +1030,19 @@
    "thumbs": {
     "light": "runners-runners-stack-5qmkdd.jpg",
     "dark": "runners-runners-stack-5qmkdd-dark.jpg"
+   },
+   "posters": {
+    "light": "runners-runners-stack-5qmkdd.jpg",
+    "dark": "runners-runners-stack-5qmkdd-dark.jpg"
    }
   },
   "13fdff0f2986f99a": {
    "file": "runners-runners-collect-102hfzs.svg",
    "thumbs": {
+    "light": "runners-runners-collect-102hfzs.jpg",
+    "dark": "runners-runners-collect-102hfzs-dark.jpg"
+   },
+   "posters": {
     "light": "runners-runners-collect-102hfzs.jpg",
     "dark": "runners-runners-collect-102hfzs-dark.jpg"
    }
@@ -601,11 +1052,19 @@
    "thumbs": {
     "light": "runners-runners-dodge-yttaw.jpg",
     "dark": "runners-runners-dodge-yttaw-dark.jpg"
+   },
+   "posters": {
+    "light": "runners-runners-dodge-yttaw.jpg",
+    "dark": "runners-runners-dodge-yttaw-dark.jpg"
    }
   },
   "8c2ea6740ee24bd6": {
    "file": "runners-runners-ruin-runner-x0fxal.svg",
    "thumbs": {
+    "light": "runners-runners-ruin-runner-x0fxal.jpg",
+    "dark": "runners-runners-ruin-runner-x0fxal-dark.jpg"
+   },
+   "posters": {
     "light": "runners-runners-ruin-runner-x0fxal.jpg",
     "dark": "runners-runners-ruin-runner-x0fxal-dark.jpg"
    }
@@ -615,11 +1074,19 @@
    "thumbs": {
     "light": "runners-runners-side-swipe-1dg5m9u.jpg",
     "dark": "runners-runners-side-swipe-1dg5m9u-dark.jpg"
+   },
+   "posters": {
+    "light": "runners-runners-side-swipe-1dg5m9u.jpg",
+    "dark": "runners-runners-side-swipe-1dg5m9u-dark.jpg"
    }
   },
   "e80b111bf151364a": {
    "file": "heroes-heroes-web-swing-1mzpacp.svg",
    "thumbs": {
+    "light": "heroes-heroes-web-swing-1mzpacp.jpg",
+    "dark": "heroes-heroes-web-swing-1mzpacp-dark.jpg"
+   },
+   "posters": {
     "light": "heroes-heroes-web-swing-1mzpacp.jpg",
     "dark": "heroes-heroes-web-swing-1mzpacp-dark.jpg"
    }
@@ -628,11 +1095,18 @@
    "file": "heroes-heroes-night-glide-71symc.svg",
    "thumbs": {
     "dark": "heroes-heroes-night-glide-71symc-dark.jpg"
+   },
+   "posters": {
+    "dark": "heroes-heroes-night-glide-71symc-dark.jpg"
    }
   },
   "0b26840ef6729ce0": {
    "file": "heroes-heroes-flight-14an7ce.svg",
    "thumbs": {
+    "light": "heroes-heroes-flight-14an7ce.jpg",
+    "dark": "heroes-heroes-flight-14an7ce-dark.jpg"
+   },
+   "posters": {
     "light": "heroes-heroes-flight-14an7ce.jpg",
     "dark": "heroes-heroes-flight-14an7ce-dark.jpg"
    }
@@ -642,11 +1116,19 @@
    "thumbs": {
     "light": "platformer-platformer-pixel-9xtes9.jpg",
     "dark": "platformer-platformer-pixel-9xtes9-dark.jpg"
+   },
+   "posters": {
+    "light": "platformer-platformer-pixel-9xtes9.jpg",
+    "dark": "platformer-platformer-pixel-9xtes9-dark.jpg"
    }
   },
   "a1f73d8bc25108aa": {
    "file": "platformer-platformer-flat-vehmur.svg",
    "thumbs": {
+    "light": "platformer-platformer-flat-vehmur.jpg",
+    "dark": "platformer-platformer-flat-vehmur-dark.jpg"
+   },
+   "posters": {
     "light": "platformer-platformer-flat-vehmur.jpg",
     "dark": "platformer-platformer-flat-vehmur-dark.jpg"
    }
@@ -656,11 +1138,19 @@
    "thumbs": {
     "light": "platformer-platformer-ledge-1hbe36e.jpg",
     "dark": "platformer-platformer-ledge-1hbe36e-dark.jpg"
+   },
+   "posters": {
+    "light": "platformer-platformer-ledge-1hbe36e.jpg",
+    "dark": "platformer-platformer-ledge-1hbe36e-dark.jpg"
    }
   },
   "edc6d1e8fb01b396": {
    "file": "puzzles-puzzles-wells-1uqdx0w.svg",
    "thumbs": {
+    "light": "puzzles-puzzles-wells-1uqdx0w.jpg",
+    "dark": "puzzles-puzzles-wells-1uqdx0w-dark.jpg"
+   },
+   "posters": {
     "light": "puzzles-puzzles-wells-1uqdx0w.jpg",
     "dark": "puzzles-puzzles-wells-1uqdx0w-dark.jpg"
    }
@@ -670,11 +1160,19 @@
    "thumbs": {
     "light": "puzzles-puzzles-mines-1p6i817.jpg",
     "dark": "puzzles-puzzles-mines-1p6i817-dark.jpg"
+   },
+   "posters": {
+    "light": "puzzles-puzzles-mines-1p6i817.jpg",
+    "dark": "puzzles-puzzles-mines-1p6i817-dark.jpg"
    }
   },
   "9dbd8cd96dfb3a5a": {
    "file": "puzzles-liquids-rack-sbbj27.svg",
    "thumbs": {
+    "light": "puzzles-liquids-rack-sbbj27.jpg",
+    "dark": "puzzles-liquids-rack-sbbj27-dark.jpg"
+   },
+   "posters": {
     "light": "puzzles-liquids-rack-sbbj27.jpg",
     "dark": "puzzles-liquids-rack-sbbj27-dark.jpg"
    }
@@ -684,11 +1182,30 @@
    "thumbs": {
     "light": "puzzles-puzzles-rule-words-1w36vhg.jpg",
     "dark": "puzzles-puzzles-rule-words-1w36vhg-dark.jpg"
+   },
+   "posters": {
+    "light": "puzzles-puzzles-rule-words-1w36vhg.jpg",
+    "dark": "puzzles-puzzles-rule-words-1w36vhg-dark.jpg"
+   }
+  },
+  "3386688f62206ebe": {
+   "file": "puzzles-puzzles-doubles-4iluv0.svg",
+   "thumbs": {
+    "light": "puzzles-puzzles-doubles-4iluv0.jpg",
+    "dark": "puzzles-puzzles-doubles-4iluv0-dark.jpg"
+   },
+   "posters": {
+    "light": "puzzles-puzzles-doubles-4iluv0.jpg",
+    "dark": "puzzles-puzzles-doubles-4iluv0-dark.jpg"
    }
   },
   "4795de3f581d280f": {
    "file": "shops-shops-pizza-1mtj3w5.svg",
    "thumbs": {
+    "light": "shops-shops-pizza-1mtj3w5.jpg",
+    "dark": "shops-shops-pizza-1mtj3w5-dark.jpg"
+   },
+   "posters": {
     "light": "shops-shops-pizza-1mtj3w5.jpg",
     "dark": "shops-shops-pizza-1mtj3w5-dark.jpg"
    }
@@ -698,11 +1215,19 @@
    "thumbs": {
     "light": "shops-shops-icecream-1iej0lm.jpg",
     "dark": "shops-shops-icecream-1iej0lm-dark.jpg"
+   },
+   "posters": {
+    "light": "shops-shops-icecream-1iej0lm.jpg",
+    "dark": "shops-shops-icecream-1iej0lm-dark.jpg"
    }
   },
   "0ac556fa9cd59c00": {
    "file": "dungeon-dungeon-crawl-j02b9x.svg",
    "thumbs": {
+    "light": "dungeon-dungeon-crawl-j02b9x.jpg",
+    "dark": "dungeon-dungeon-crawl-j02b9x-dark.jpg"
+   },
+   "posters": {
     "light": "dungeon-dungeon-crawl-j02b9x.jpg",
     "dark": "dungeon-dungeon-crawl-j02b9x-dark.jpg"
    }
@@ -712,13 +1237,21 @@
    "thumbs": {
     "light": "worlds-worlds-creature-trail-jpid7q.jpg",
     "dark": "worlds-worlds-creature-trail-jpid7q-dark.jpg"
+   },
+   "posters": {
+    "light": "worlds-worlds-creature-trail-jpid7q.jpg",
+    "dark": "worlds-worlds-creature-trail-jpid7q-dark.jpg"
    }
   },
-  "708db7b9bdbcd292": {
-   "file": "worlds-worlds-village-1pu4z2e.svg",
+  "f715253363b98e2b": {
+   "file": "worlds-worlds-village-j7odrx.svg",
    "thumbs": {
-    "light": "worlds-worlds-village-1pu4z2e.jpg",
-    "dark": "worlds-worlds-village-1pu4z2e-dark.jpg"
+    "light": "worlds-worlds-village-j7odrx.jpg",
+    "dark": "worlds-worlds-village-j7odrx-dark.jpg"
+   },
+   "posters": {
+    "light": "worlds-worlds-village-j7odrx.jpg",
+    "dark": "worlds-worlds-village-j7odrx-dark.jpg"
    }
   },
   "0c047c850c376c6f": {
@@ -726,18 +1259,30 @@
    "thumbs": {
     "light": "worlds-worlds-idle-mine-1x9tw06.jpg",
     "dark": "worlds-worlds-idle-mine-1x9tw06-dark.jpg"
+   },
+   "posters": {
+    "light": "worlds-worlds-idle-mine-1x9tw06.jpg",
+    "dark": "worlds-worlds-idle-mine-1x9tw06-dark.jpg"
    }
   },
-  "1572a26498beacdf": {
-   "file": "worlds-worlds-street-walk-1odmkqe.svg",
+  "f91516b1c02470b1": {
+   "file": "worlds-worlds-street-walk-16ouefw.svg",
    "thumbs": {
-    "light": "worlds-worlds-street-walk-1odmkqe.jpg",
-    "dark": "worlds-worlds-street-walk-1odmkqe-dark.jpg"
+    "light": "worlds-worlds-street-walk-16ouefw.jpg",
+    "dark": "worlds-worlds-street-walk-16ouefw-dark.jpg"
+   },
+   "posters": {
+    "light": "worlds-worlds-street-walk-16ouefw.jpg",
+    "dark": "worlds-worlds-street-walk-16ouefw-dark.jpg"
    }
   },
   "057573544ec6a8ba": {
    "file": "satisfying-satisfying-parkour-1q7oymc.svg",
    "thumbs": {
+    "light": "satisfying-satisfying-parkour-1q7oymc.jpg",
+    "dark": "satisfying-satisfying-parkour-1q7oymc-dark.jpg"
+   },
+   "posters": {
     "light": "satisfying-satisfying-parkour-1q7oymc.jpg",
     "dark": "satisfying-satisfying-parkour-1q7oymc-dark.jpg"
    }
@@ -747,11 +1292,19 @@
    "thumbs": {
     "light": "satisfying-satisfying-cutting-11pizaq.jpg",
     "dark": "satisfying-satisfying-cutting-11pizaq-dark.jpg"
+   },
+   "posters": {
+    "light": "satisfying-satisfying-cutting-11pizaq.jpg",
+    "dark": "satisfying-satisfying-cutting-11pizaq-dark.jpg"
    }
   },
   "7d3bc6387c2983ae": {
    "file": "satisfying-satisfying-marbles-1we8ub9.svg",
    "thumbs": {
+    "light": "satisfying-satisfying-marbles-1we8ub9.jpg",
+    "dark": "satisfying-satisfying-marbles-1we8ub9-dark.jpg"
+   },
+   "posters": {
     "light": "satisfying-satisfying-marbles-1we8ub9.jpg",
     "dark": "satisfying-satisfying-marbles-1we8ub9-dark.jpg"
    }
@@ -761,11 +1314,19 @@
    "thumbs": {
     "light": "satisfying-satisfying-rings-tsee5f.jpg",
     "dark": "satisfying-satisfying-rings-tsee5f-dark.jpg"
+   },
+   "posters": {
+    "light": "satisfying-satisfying-rings-tsee5f.jpg",
+    "dark": "satisfying-satisfying-rings-tsee5f-dark.jpg"
    }
   },
   "4290057cdd7813f0": {
    "file": "satisfying-satisfying-lathe-flpdo.svg",
    "thumbs": {
+    "light": "satisfying-satisfying-lathe-flpdo.jpg",
+    "dark": "satisfying-satisfying-lathe-flpdo-dark.jpg"
+   },
+   "posters": {
     "light": "satisfying-satisfying-lathe-flpdo.jpg",
     "dark": "satisfying-satisfying-lathe-flpdo-dark.jpg"
    }
@@ -775,11 +1336,19 @@
    "thumbs": {
     "light": "sports-football-1uj3xbb.jpg",
     "dark": "sports-football-1uj3xbb-dark.jpg"
+   },
+   "posters": {
+    "light": "sports-football-1uj3xbb.jpg",
+    "dark": "sports-football-1uj3xbb-dark.jpg"
    }
   },
   "554ab826d0061469": {
    "file": "sports-football-classic-ub6et.svg",
    "thumbs": {
+    "light": "sports-football-classic-ub6et.jpg",
+    "dark": "sports-football-classic-ub6et-dark.jpg"
+   },
+   "posters": {
     "light": "sports-football-classic-ub6et.jpg",
     "dark": "sports-football-classic-ub6et-dark.jpg"
    }
@@ -789,11 +1358,19 @@
    "thumbs": {
     "light": "sports-soccer-xgzyp6.jpg",
     "dark": "sports-soccer-xgzyp6-dark.jpg"
+   },
+   "posters": {
+    "light": "sports-soccer-xgzyp6.jpg",
+    "dark": "sports-soccer-xgzyp6-dark.jpg"
    }
   },
   "51a9bc826f83be35": {
    "file": "sports-soccer-classic-1anjqtq.svg",
    "thumbs": {
+    "light": "sports-soccer-classic-1anjqtq.jpg",
+    "dark": "sports-soccer-classic-1anjqtq-dark.jpg"
+   },
+   "posters": {
     "light": "sports-soccer-classic-1anjqtq.jpg",
     "dark": "sports-soccer-classic-1anjqtq-dark.jpg"
    }
@@ -803,11 +1380,19 @@
    "thumbs": {
     "light": "sports-basketball-d4dt2c.jpg",
     "dark": "sports-basketball-d4dt2c-dark.jpg"
+   },
+   "posters": {
+    "light": "sports-basketball-d4dt2c.jpg",
+    "dark": "sports-basketball-d4dt2c-dark.jpg"
    }
   },
   "e0689511ae6a4d01": {
    "file": "sports-basketball-classic-1ebyrqs.svg",
    "thumbs": {
+    "light": "sports-basketball-classic-1ebyrqs.jpg",
+    "dark": "sports-basketball-classic-1ebyrqs-dark.jpg"
+   },
+   "posters": {
     "light": "sports-basketball-classic-1ebyrqs.jpg",
     "dark": "sports-basketball-classic-1ebyrqs-dark.jpg"
    }
@@ -816,44 +1401,58 @@
    "file": "sports-baseball-ug5i1b.svg",
    "thumbs": {
     "dark": "sports-baseball-ug5i1b-dark.jpg"
+   },
+   "posters": {
+    "dark": "sports-baseball-ug5i1b-dark.jpg"
    }
   },
   "6db091420804515f": {
    "file": "sports-baseball-classic-q1pu2c.svg",
    "thumbs": {
     "dark": "sports-baseball-classic-q1pu2c-dark.jpg"
+   },
+   "posters": {
+    "dark": "sports-baseball-classic-q1pu2c-dark.jpg"
    }
   },
-  "acd2e476b435c4bc": {
-   "file": "racing-racing-grand-prix-10zejpe.svg",
+  "fea2f93b543726e3": {
+   "file": "fights-fights-boxing-k2x2vv.svg",
    "thumbs": {
-    "light": "racing-racing-grand-prix-10zejpe.jpg",
-    "dark": "racing-racing-grand-prix-10zejpe-dark.jpg"
+    "light": "fights-fights-boxing-k2x2vv.jpg",
+    "dark": "fights-fights-boxing-k2x2vv-dark.jpg"
+   },
+   "posters": {
+    "light": "fights-fights-boxing-k2x2vv.jpg",
+    "dark": "fights-fights-boxing-k2x2vv-dark.jpg"
    }
   },
-  "45bc974e3b2d8140": {
-   "file": "fights-fights-boxing-1dedtwb.svg",
+  "cf8bf588b44c493c": {
+   "file": "fights-fights-mma-20v8a7.svg",
    "thumbs": {
-    "light": "fights-fights-boxing-1dedtwb.jpg",
-    "dark": "fights-fights-boxing-1dedtwb-dark.jpg"
-   }
-  },
-  "a2dcdb75d6e21d6c": {
-   "file": "fights-fights-mma-1gxx6vc.svg",
-   "thumbs": {
-    "light": "fights-fights-mma-1gxx6vc.jpg",
-    "dark": "fights-fights-mma-1gxx6vc-dark.jpg"
+    "light": "fights-fights-mma-20v8a7.jpg",
+    "dark": "fights-fights-mma-20v8a7-dark.jpg"
+   },
+   "posters": {
+    "light": "fights-fights-mma-20v8a7.jpg",
+    "dark": "fights-fights-mma-20v8a7-dark.jpg"
    }
   },
   "b899e47aad3c55a2": {
    "file": "fractals-fractals-mandelbrot-1ealv9l.svg",
    "thumbs": {
     "dark": "fractals-fractals-mandelbrot-1ealv9l-dark.jpg"
+   },
+   "posters": {
+    "dark": "fractals-fractals-mandelbrot-1ealv9l-dark.jpg"
    }
   },
   "f2c2cb3bb18bb2b5": {
    "file": "fractals-fractals-dragon-ln7el5.svg",
    "thumbs": {
+    "light": "fractals-fractals-dragon-ln7el5.jpg",
+    "dark": "fractals-fractals-dragon-ln7el5-dark.jpg"
+   },
+   "posters": {
     "light": "fractals-fractals-dragon-ln7el5.jpg",
     "dark": "fractals-fractals-dragon-ln7el5-dark.jpg"
    }
@@ -863,11 +1462,19 @@
    "thumbs": {
     "light": "fractals-fractals-tree-1nz621.jpg",
     "dark": "fractals-fractals-tree-1nz621-dark.jpg"
+   },
+   "posters": {
+    "light": "fractals-fractals-tree-1nz621.jpg",
+    "dark": "fractals-fractals-tree-1nz621-dark.jpg"
    }
   },
   "dc242608b5ea8361": {
    "file": "fractals-fractals-hilbert-1eazn8r.svg",
    "thumbs": {
+    "light": "fractals-fractals-hilbert-1eazn8r.jpg",
+    "dark": "fractals-fractals-hilbert-1eazn8r-dark.jpg"
+   },
+   "posters": {
     "light": "fractals-fractals-hilbert-1eazn8r.jpg",
     "dark": "fractals-fractals-hilbert-1eazn8r-dark.jpg"
    }
@@ -877,11 +1484,19 @@
    "thumbs": {
     "light": "curves-curves-epicycles-f3owc2.jpg",
     "dark": "curves-curves-epicycles-f3owc2-dark.jpg"
+   },
+   "posters": {
+    "light": "curves-curves-epicycles-f3owc2.jpg",
+    "dark": "curves-curves-epicycles-f3owc2-dark.jpg"
    }
   },
   "51b60340c446229d": {
    "file": "curves-curves-spirograph-92ie2k.svg",
    "thumbs": {
+    "light": "curves-curves-spirograph-92ie2k.jpg",
+    "dark": "curves-curves-spirograph-92ie2k-dark.jpg"
+   },
+   "posters": {
     "light": "curves-curves-spirograph-92ie2k.jpg",
     "dark": "curves-curves-spirograph-92ie2k-dark.jpg"
    }
@@ -891,11 +1506,19 @@
    "thumbs": {
     "light": "curves-curves-harmonograph-vg06dh.jpg",
     "dark": "curves-curves-harmonograph-vg06dh-dark.jpg"
+   },
+   "posters": {
+    "light": "curves-curves-harmonograph-vg06dh.jpg",
+    "dark": "curves-curves-harmonograph-vg06dh-dark.jpg"
    }
   },
   "060f93dbdb2a1e04": {
    "file": "curves-curves-butterfly-1furzms.svg",
    "thumbs": {
+    "light": "curves-curves-butterfly-1furzms.jpg",
+    "dark": "curves-curves-butterfly-1furzms-dark.jpg"
+   },
+   "posters": {
     "light": "curves-curves-butterfly-1furzms.jpg",
     "dark": "curves-curves-butterfly-1furzms-dark.jpg"
    }
@@ -905,11 +1528,19 @@
    "thumbs": {
     "light": "fields-fields-charges-1izr0z5.jpg",
     "dark": "fields-fields-charges-1izr0z5-dark.jpg"
+   },
+   "posters": {
+    "light": "fields-fields-charges-1izr0z5.jpg",
+    "dark": "fields-fields-charges-1izr0z5-dark.jpg"
    }
   },
   "b0b69a6c80f625a3": {
    "file": "fields-fields-slopes-1g17po2.svg",
    "thumbs": {
+    "light": "fields-fields-slopes-1g17po2.jpg",
+    "dark": "fields-fields-slopes-1g17po2-dark.jpg"
+   },
+   "posters": {
     "light": "fields-fields-slopes-1g17po2.jpg",
     "dark": "fields-fields-slopes-1g17po2-dark.jpg"
    }
@@ -919,11 +1550,19 @@
    "thumbs": {
     "light": "fields-fields-phase-10bkbb.jpg",
     "dark": "fields-fields-phase-10bkbb-dark.jpg"
+   },
+   "posters": {
+    "light": "fields-fields-phase-10bkbb.jpg",
+    "dark": "fields-fields-phase-10bkbb-dark.jpg"
    }
   },
   "7bb3ba2bd8a1d9b7": {
    "file": "fields-fields-flow-1at3q91.svg",
    "thumbs": {
+    "light": "fields-fields-flow-1at3q91.jpg",
+    "dark": "fields-fields-flow-1at3q91-dark.jpg"
+   },
+   "posters": {
     "light": "fields-fields-flow-1at3q91.jpg",
     "dark": "fields-fields-flow-1at3q91-dark.jpg"
    }
@@ -933,11 +1572,19 @@
    "thumbs": {
     "light": "fields-fields-gravity-2c4y8d.jpg",
     "dark": "fields-fields-gravity-2c4y8d-dark.jpg"
+   },
+   "posters": {
+    "light": "fields-fields-gravity-2c4y8d.jpg",
+    "dark": "fields-fields-gravity-2c4y8d-dark.jpg"
    }
   },
   "c64bb36628fd6968": {
    "file": "fields-fields-waves-r0jjo9.svg",
    "thumbs": {
+    "light": "fields-fields-waves-r0jjo9.jpg",
+    "dark": "fields-fields-waves-r0jjo9-dark.jpg"
+   },
+   "posters": {
     "light": "fields-fields-waves-r0jjo9.jpg",
     "dark": "fields-fields-waves-r0jjo9-dark.jpg"
    }
@@ -947,11 +1594,19 @@
    "thumbs": {
     "light": "fields-fields-attractors-lwn7ys.jpg",
     "dark": "fields-fields-attractors-lwn7ys-dark.jpg"
+   },
+   "posters": {
+    "light": "fields-fields-attractors-lwn7ys.jpg",
+    "dark": "fields-fields-attractors-lwn7ys-dark.jpg"
    }
   },
   "833bc13cdf6fd7b9": {
    "file": "fields-fields-domain-13zh8lr.svg",
    "thumbs": {
+    "light": "fields-fields-domain-13zh8lr.jpg",
+    "dark": "fields-fields-domain-13zh8lr-dark.jpg"
+   },
+   "posters": {
     "light": "fields-fields-domain-13zh8lr.jpg",
     "dark": "fields-fields-domain-13zh8lr-dark.jpg"
    }
@@ -961,11 +1616,19 @@
    "thumbs": {
     "light": "fields-fields-vortex-street-115x8t8.jpg",
     "dark": "fields-fields-vortex-street-115x8t8-dark.jpg"
+   },
+   "posters": {
+    "light": "fields-fields-vortex-street-115x8t8.jpg",
+    "dark": "fields-fields-vortex-street-115x8t8-dark.jpg"
    }
   },
   "9490a4b839a9363d": {
    "file": "geometry-geometry-persistence-qj3bd5.svg",
    "thumbs": {
+    "light": "geometry-geometry-persistence-qj3bd5.jpg",
+    "dark": "geometry-geometry-persistence-qj3bd5-dark.jpg"
+   },
+   "posters": {
     "light": "geometry-geometry-persistence-qj3bd5.jpg",
     "dark": "geometry-geometry-persistence-qj3bd5-dark.jpg"
    }
@@ -975,11 +1638,85 @@
    "thumbs": {
     "light": "geometry-geometry-delaunay-u7ra0x.jpg",
     "dark": "geometry-geometry-delaunay-u7ra0x-dark.jpg"
+   },
+   "posters": {
+    "light": "geometry-geometry-delaunay-u7ra0x.jpg",
+    "dark": "geometry-geometry-delaunay-u7ra0x-dark.jpg"
+   }
+  },
+  "b6f809049cf6f57e": {
+   "file": "geometry-geometry-circumcircle-incircle-bkwslp.svg",
+   "thumbs": {
+    "light": "geometry-geometry-circumcircle-incircle-bkwslp.jpg",
+    "dark": "geometry-geometry-circumcircle-incircle-bkwslp-dark.jpg"
+   },
+   "posters": {
+    "light": "geometry-geometry-circumcircle-incircle-bkwslp.jpg",
+    "dark": "geometry-geometry-circumcircle-incircle-bkwslp-dark.jpg"
+   }
+  },
+  "139d752d34f5d345": {
+   "file": "geometry-geometry-euler-line-10dh65b.svg",
+   "thumbs": {
+    "light": "geometry-geometry-euler-line-10dh65b.jpg",
+    "dark": "geometry-geometry-euler-line-10dh65b-dark.jpg"
+   },
+   "posters": {
+    "light": "geometry-geometry-euler-line-10dh65b.jpg",
+    "dark": "geometry-geometry-euler-line-10dh65b-dark.jpg"
+   }
+  },
+  "6bd4e63269c6626d": {
+   "file": "geometry-geometry-nine-point-circle-m96dwp.svg",
+   "thumbs": {
+    "light": "geometry-geometry-nine-point-circle-m96dwp.jpg",
+    "dark": "geometry-geometry-nine-point-circle-m96dwp-dark.jpg"
+   },
+   "posters": {
+    "light": "geometry-geometry-nine-point-circle-m96dwp.jpg",
+    "dark": "geometry-geometry-nine-point-circle-m96dwp-dark.jpg"
+   }
+  },
+  "78e509a2738648ee": {
+   "file": "geometry-geometry-feuerbach-t0aac9.svg",
+   "thumbs": {
+    "light": "geometry-geometry-feuerbach-t0aac9.jpg",
+    "dark": "geometry-geometry-feuerbach-t0aac9-dark.jpg"
+   },
+   "posters": {
+    "light": "geometry-geometry-feuerbach-t0aac9.jpg",
+    "dark": "geometry-geometry-feuerbach-t0aac9-dark.jpg"
+   }
+  },
+  "01c98fce0ea82154": {
+   "file": "geometry-geometry-compass-construction-17zte2k.svg",
+   "thumbs": {
+    "light": "geometry-geometry-compass-construction-17zte2k.jpg",
+    "dark": "geometry-geometry-compass-construction-17zte2k-dark.jpg"
+   },
+   "posters": {
+    "light": "geometry-geometry-compass-construction-17zte2k.jpg",
+    "dark": "geometry-geometry-compass-construction-17zte2k-dark.jpg"
+   }
+  },
+  "551671b4cdb4dfab": {
+   "file": "math-covers-shelf-1ql990w.svg",
+   "thumbs": {
+    "light": "math-covers-shelf-1ql990w.jpg",
+    "dark": "math-covers-shelf-1ql990w-dark.jpg"
+   },
+   "posters": {
+    "light": "math-covers-shelf-1ql990w.jpg",
+    "dark": "math-covers-shelf-1ql990w-dark.jpg"
    }
   },
   "002fece878f8e112": {
    "file": "illusions-illusions-lilac-chaser-17q3dhm.svg",
    "thumbs": {
+    "light": "illusions-illusions-lilac-chaser-17q3dhm.jpg",
+    "dark": "illusions-illusions-lilac-chaser-17q3dhm-dark.jpg"
+   },
+   "posters": {
     "light": "illusions-illusions-lilac-chaser-17q3dhm.jpg",
     "dark": "illusions-illusions-lilac-chaser-17q3dhm-dark.jpg"
    }
@@ -989,11 +1726,19 @@
    "thumbs": {
     "light": "illusions-illusions-stepping-feet-1hzh2hc.jpg",
     "dark": "illusions-illusions-stepping-feet-1hzh2hc-dark.jpg"
+   },
+   "posters": {
+    "light": "illusions-illusions-stepping-feet-1hzh2hc.jpg",
+    "dark": "illusions-illusions-stepping-feet-1hzh2hc-dark.jpg"
    }
   },
   "f904348da23a1b10": {
    "file": "illusions-illusions-breathing-square-1fipxyi.svg",
    "thumbs": {
+    "light": "illusions-illusions-breathing-square-1fipxyi.jpg",
+    "dark": "illusions-illusions-breathing-square-1fipxyi-dark.jpg"
+   },
+   "posters": {
     "light": "illusions-illusions-breathing-square-1fipxyi.jpg",
     "dark": "illusions-illusions-breathing-square-1fipxyi-dark.jpg"
    }
@@ -1003,11 +1748,19 @@
    "thumbs": {
     "light": "illusions-illusions-peripheral-drift-sc6e0.jpg",
     "dark": "illusions-illusions-peripheral-drift-sc6e0-dark.jpg"
+   },
+   "posters": {
+    "light": "illusions-illusions-peripheral-drift-sc6e0.jpg",
+    "dark": "illusions-illusions-peripheral-drift-sc6e0-dark.jpg"
    }
   },
   "284996e27fd37f04": {
    "file": "illusions-illusions-air-bending-11ah0s9.svg",
    "thumbs": {
+    "light": "illusions-illusions-air-bending-11ah0s9.jpg",
+    "dark": "illusions-illusions-air-bending-11ah0s9-dark.jpg"
+   },
+   "posters": {
     "light": "illusions-illusions-air-bending-11ah0s9.jpg",
     "dark": "illusions-illusions-air-bending-11ah0s9-dark.jpg"
    }
@@ -1017,11 +1770,19 @@
    "thumbs": {
     "light": "billiards-billiards-pentagon-r0kpaj.jpg",
     "dark": "billiards-billiards-pentagon-r0kpaj-dark.jpg"
+   },
+   "posters": {
+    "light": "billiards-billiards-pentagon-r0kpaj.jpg",
+    "dark": "billiards-billiards-pentagon-r0kpaj-dark.jpg"
    }
   },
   "a7fbdcc8aa6ed18c": {
    "file": "billiards-billiards-kite-13nhy2b.svg",
    "thumbs": {
+    "light": "billiards-billiards-kite-13nhy2b.jpg",
+    "dark": "billiards-billiards-kite-13nhy2b-dark.jpg"
+   },
+   "posters": {
     "light": "billiards-billiards-kite-13nhy2b.jpg",
     "dark": "billiards-billiards-kite-13nhy2b-dark.jpg"
    }
@@ -1031,11 +1792,19 @@
    "thumbs": {
     "light": "billiards-billiards-hyperbolic-3b8d0q.jpg",
     "dark": "billiards-billiards-hyperbolic-3b8d0q-dark.jpg"
+   },
+   "posters": {
+    "light": "billiards-billiards-hyperbolic-3b8d0q.jpg",
+    "dark": "billiards-billiards-hyperbolic-3b8d0q-dark.jpg"
    }
   },
   "dcb10666f0e98242": {
    "file": "billiards-billiards-polygons-p0vga3.svg",
    "thumbs": {
+    "light": "billiards-billiards-polygons-p0vga3.jpg",
+    "dark": "billiards-billiards-polygons-p0vga3-dark.jpg"
+   },
+   "posters": {
     "light": "billiards-billiards-polygons-p0vga3.jpg",
     "dark": "billiards-billiards-polygons-p0vga3-dark.jpg"
    }
@@ -1044,11 +1813,17 @@
    "file": "sand-sand-hourglass-1ks2841.svg",
    "thumbs": {
     "dark": "sand-sand-hourglass-1ks2841-dark.jpg"
+   },
+   "posters": {
+    "dark": "sand-sand-hourglass-1ks2841-dark.jpg"
    }
   },
   "2d815a162948e2d5": {
    "file": "sand-sand-elements-q82ova.svg",
    "thumbs": {
+    "dark": "sand-sand-elements-q82ova-dark.jpg"
+   },
+   "posters": {
     "dark": "sand-sand-elements-q82ova-dark.jpg"
    }
   },
@@ -1056,11 +1831,18 @@
    "file": "sand-sand-painting-kpmd0g.svg",
    "thumbs": {
     "light": "sand-sand-painting-kpmd0g.jpg"
+   },
+   "posters": {
+    "light": "sand-sand-painting-kpmd0g.jpg"
    }
   },
   "401f3d15583762df": {
    "file": "sand-sand-lab-vm0aau.svg",
    "thumbs": {
+    "light": "sand-sand-lab-vm0aau.jpg",
+    "dark": "sand-sand-lab-vm0aau-dark.jpg"
+   },
+   "posters": {
     "light": "sand-sand-lab-vm0aau.jpg",
     "dark": "sand-sand-lab-vm0aau-dark.jpg"
    }
@@ -1070,11 +1852,19 @@
    "thumbs": {
     "light": "tinkering-tinker-frost-1lj24lo.jpg",
     "dark": "tinkering-tinker-frost-1lj24lo-dark.jpg"
+   },
+   "posters": {
+    "light": "tinkering-tinker-frost-1lj24lo.jpg",
+    "dark": "tinkering-tinker-frost-1lj24lo-dark.jpg"
    }
   },
   "fe7b87f4fa47e485": {
    "file": "tinkering-tinker-marbles-15hz2fl.svg",
    "thumbs": {
+    "light": "tinkering-tinker-marbles-15hz2fl.jpg",
+    "dark": "tinkering-tinker-marbles-15hz2fl-dark.jpg"
+   },
+   "posters": {
     "light": "tinkering-tinker-marbles-15hz2fl.jpg",
     "dark": "tinkering-tinker-marbles-15hz2fl-dark.jpg"
    }
@@ -1083,11 +1873,17 @@
    "file": "flight-flight-cockpit-1ev9fb4.svg",
    "thumbs": {
     "dark": "flight-flight-cockpit-1ev9fb4-dark.jpg"
+   },
+   "posters": {
+    "dark": "flight-flight-cockpit-1ev9fb4-dark.jpg"
    }
   },
   "ea59e74eca3a9468": {
    "file": "flight-flight-chase-t0vqf.svg",
    "thumbs": {
+    "light": "flight-flight-chase-t0vqf.jpg"
+   },
+   "posters": {
     "light": "flight-flight-chase-t0vqf.jpg"
    }
   },
@@ -1095,11 +1891,17 @@
    "file": "flight-flight-night-pjngax.svg",
    "thumbs": {
     "dark": "flight-flight-night-pjngax-dark.jpg"
+   },
+   "posters": {
+    "dark": "flight-flight-night-pjngax-dark.jpg"
    }
   },
   "b9ab9ca5c8c36cad": {
    "file": "night-shift-night-shift-office-10jini4.svg",
    "thumbs": {
+    "dark": "night-shift-night-shift-office-10jini4-dark.jpg"
+   },
+   "posters": {
     "dark": "night-shift-night-shift-office-10jini4-dark.jpg"
    }
   },
@@ -1107,11 +1909,18 @@
    "file": "night-shift-night-shift-cameras-1dx0q89.svg",
    "thumbs": {
     "dark": "night-shift-night-shift-cameras-1dx0q89-dark.jpg"
+   },
+   "posters": {
+    "dark": "night-shift-night-shift-cameras-1dx0q89-dark.jpg"
    }
   },
   "ecccbac4d3a96b37": {
    "file": "board-games-board-chess-classics-13ck009.svg",
    "thumbs": {
+    "light": "board-games-board-chess-classics-13ck009.jpg",
+    "dark": "board-games-board-chess-classics-13ck009-dark.jpg"
+   },
+   "posters": {
     "light": "board-games-board-chess-classics-13ck009.jpg",
     "dark": "board-games-board-chess-classics-13ck009-dark.jpg"
    }
@@ -1121,11 +1930,19 @@
    "thumbs": {
     "light": "board-games-board-chess-engines-15gdli8.jpg",
     "dark": "board-games-board-chess-engines-15gdli8-dark.jpg"
+   },
+   "posters": {
+    "light": "board-games-board-chess-engines-15gdli8.jpg",
+    "dark": "board-games-board-chess-engines-15gdli8-dark.jpg"
    }
   },
   "5b2c18cd782f384b": {
    "file": "board-games-board-checkers-1nkweuq.svg",
    "thumbs": {
+    "light": "board-games-board-checkers-1nkweuq.jpg",
+    "dark": "board-games-board-checkers-1nkweuq-dark.jpg"
+   },
+   "posters": {
     "light": "board-games-board-checkers-1nkweuq.jpg",
     "dark": "board-games-board-checkers-1nkweuq-dark.jpg"
    }
@@ -1135,11 +1952,19 @@
    "thumbs": {
     "light": "grandmasters-zjkeb5.jpg",
     "dark": "grandmasters-zjkeb5-dark.jpg"
+   },
+   "posters": {
+    "light": "grandmasters-zjkeb5.jpg",
+    "dark": "grandmasters-zjkeb5-dark.jpg"
    }
   },
   "603b58c9520585f2": {
    "file": "cue-games-cue-pool-zzi5v9.svg",
    "thumbs": {
+    "light": "cue-games-cue-pool-zzi5v9.jpg",
+    "dark": "cue-games-cue-pool-zzi5v9-dark.jpg"
+   },
+   "posters": {
     "light": "cue-games-cue-pool-zzi5v9.jpg",
     "dark": "cue-games-cue-pool-zzi5v9-dark.jpg"
    }
@@ -1149,18 +1974,19 @@
    "thumbs": {
     "light": "cue-games-cue-carrom-1muwevo.jpg",
     "dark": "cue-games-cue-carrom-1muwevo-dark.jpg"
-   }
-  },
-  "56416e5890611213": {
-   "file": "cue-games-table-ping-pong-4h1yh1.svg",
-   "thumbs": {
-    "light": "cue-games-table-ping-pong-4h1yh1.jpg",
-    "dark": "cue-games-table-ping-pong-4h1yh1-dark.jpg"
+   },
+   "posters": {
+    "light": "cue-games-cue-carrom-1muwevo.jpg",
+    "dark": "cue-games-cue-carrom-1muwevo-dark.jpg"
    }
   },
   "80160714da22c4ba": {
    "file": "cue-games-table-beer-pong-1csr20b.svg",
    "thumbs": {
+    "light": "cue-games-table-beer-pong-1csr20b.jpg",
+    "dark": "cue-games-table-beer-pong-1csr20b-dark.jpg"
+   },
+   "posters": {
     "light": "cue-games-table-beer-pong-1csr20b.jpg",
     "dark": "cue-games-table-beer-pong-1csr20b-dark.jpg"
    }
@@ -1170,11 +1996,19 @@
    "thumbs": {
     "light": "game-night-game-night-poker-9vs114.jpg",
     "dark": "game-night-game-night-poker-9vs114-dark.jpg"
+   },
+   "posters": {
+    "light": "game-night-game-night-poker-9vs114.jpg",
+    "dark": "game-night-game-night-poker-9vs114-dark.jpg"
    }
   },
   "c0f6a5f859aec9c9": {
    "file": "game-night-game-night-blackjack-17elltv.svg",
    "thumbs": {
+    "light": "game-night-game-night-blackjack-17elltv.jpg",
+    "dark": "game-night-game-night-blackjack-17elltv-dark.jpg"
+   },
+   "posters": {
     "light": "game-night-game-night-blackjack-17elltv.jpg",
     "dark": "game-night-game-night-blackjack-17elltv-dark.jpg"
    }
@@ -1184,11 +2018,19 @@
    "thumbs": {
     "light": "game-night-game-night-teen-patti-14atbkp.jpg",
     "dark": "game-night-game-night-teen-patti-14atbkp-dark.jpg"
+   },
+   "posters": {
+    "light": "game-night-game-night-teen-patti-14atbkp.jpg",
+    "dark": "game-night-game-night-teen-patti-14atbkp-dark.jpg"
    }
   },
   "5676616faef817b3": {
    "file": "game-night-game-night-solitaire-i97xgv.svg",
    "thumbs": {
+    "light": "game-night-game-night-solitaire-i97xgv.jpg",
+    "dark": "game-night-game-night-solitaire-i97xgv-dark.jpg"
+   },
+   "posters": {
     "light": "game-night-game-night-solitaire-i97xgv.jpg",
     "dark": "game-night-game-night-solitaire-i97xgv-dark.jpg"
    }
@@ -1197,11 +2039,17 @@
    "file": "space-red-light-153z9ll.svg",
    "thumbs": {
     "dark": "space-red-light-153z9ll-dark.jpg"
+   },
+   "posters": {
+    "dark": "space-red-light-153z9ll-dark.jpg"
    }
   },
   "34280ad9d7c9b69f": {
    "file": "space-wheel-station-151lgnp.svg",
    "thumbs": {
+    "dark": "space-wheel-station-151lgnp-dark.jpg"
+   },
+   "posters": {
     "dark": "space-wheel-station-151lgnp-dark.jpg"
    }
   },
@@ -1209,11 +2057,17 @@
    "file": "space-event-horizon-89ogl5.svg",
    "thumbs": {
     "dark": "space-event-horizon-89ogl5-dark.jpg"
+   },
+   "posters": {
+    "dark": "space-event-horizon-89ogl5-dark.jpg"
    }
   },
   "5c6a2e56f2d52dbd": {
    "file": "space-ringed-planet-87gxgk.svg",
    "thumbs": {
+    "dark": "space-ringed-planet-87gxgk-dark.jpg"
+   },
+   "posters": {
     "dark": "space-ringed-planet-87gxgk-dark.jpg"
    }
   },
@@ -1221,11 +2075,18 @@
    "file": "screensavers-dvd-xfocns.svg",
    "thumbs": {
     "dark": "screensavers-dvd-xfocns-dark.jpg"
+   },
+   "posters": {
+    "dark": "screensavers-dvd-xfocns-dark.jpg"
    }
   },
   "b5604d91ae15dd2c": {
    "file": "screensavers-saver-pipes-auq40x.svg",
    "thumbs": {
+    "light": "screensavers-saver-pipes-auq40x.jpg",
+    "dark": "screensavers-saver-pipes-auq40x-dark.jpg"
+   },
+   "posters": {
     "light": "screensavers-saver-pipes-auq40x.jpg",
     "dark": "screensavers-saver-pipes-auq40x-dark.jpg"
    }
@@ -1235,17 +2096,28 @@
    "thumbs": {
     "light": "screensavers-saver-polygons-1nf5hwi.jpg",
     "dark": "screensavers-saver-polygons-1nf5hwi-dark.jpg"
+   },
+   "posters": {
+    "light": "screensavers-saver-polygons-1nf5hwi.jpg",
+    "dark": "screensavers-saver-polygons-1nf5hwi-dark.jpg"
    }
   },
   "8efc78ae2266541d": {
    "file": "screensavers-saver-starfield-ji0j87.svg",
    "thumbs": {
     "dark": "screensavers-saver-starfield-ji0j87-dark.jpg"
+   },
+   "posters": {
+    "dark": "screensavers-saver-starfield-ji0j87-dark.jpg"
    }
   },
   "df5e1ece4ba67dac": {
    "file": "screensavers-saver-maze-1o66gxo.svg",
    "thumbs": {
+    "light": "screensavers-saver-maze-1o66gxo.jpg",
+    "dark": "screensavers-saver-maze-1o66gxo-dark.jpg"
+   },
+   "posters": {
     "light": "screensavers-saver-maze-1o66gxo.jpg",
     "dark": "screensavers-saver-maze-1o66gxo-dark.jpg"
    }
@@ -1255,11 +2127,18 @@
    "thumbs": {
     "light": "screensavers-saver-rotating-3d-r693zx.jpg",
     "dark": "screensavers-saver-rotating-3d-r693zx-dark.jpg"
+   },
+   "posters": {
+    "light": "screensavers-saver-rotating-3d-r693zx.jpg",
+    "dark": "screensavers-saver-rotating-3d-r693zx-dark.jpg"
    }
   },
   "0ac1ac6dac80bfd1": {
    "file": "anthropic-honu-lagoon-1sjgyhp.svg",
    "thumbs": {
+    "light": "anthropic-honu-lagoon-1sjgyhp.jpg"
+   },
+   "posters": {
     "light": "anthropic-honu-lagoon-1sjgyhp.jpg"
    }
   },
@@ -1267,11 +2146,17 @@
    "file": "anthropic-koi-mosaic-1lyzidm.svg",
    "thumbs": {
     "light": "anthropic-koi-mosaic-1lyzidm.jpg"
+   },
+   "posters": {
+    "light": "anthropic-koi-mosaic-1lyzidm.jpg"
    }
   },
   "d2144637fff40131": {
    "file": "anthropic-halftone-dawn-1tk3ida.svg",
    "thumbs": {
+    "light": "anthropic-halftone-dawn-1tk3ida.jpg"
+   },
+   "posters": {
     "light": "anthropic-halftone-dawn-1tk3ida.jpg"
    }
   },
@@ -1279,11 +2164,18 @@
    "file": "anthropic-halftone-dusk-v6pas7.svg",
    "thumbs": {
     "dark": "anthropic-halftone-dusk-v6pas7-dark.jpg"
+   },
+   "posters": {
+    "dark": "anthropic-halftone-dusk-v6pas7-dark.jpg"
    }
   },
   "c70224e4f418f1b2": {
    "file": "anthropic-plotter-tide-6kofny.svg",
    "thumbs": {
+    "light": "anthropic-plotter-tide-6kofny.jpg",
+    "dark": "anthropic-plotter-tide-6kofny-dark.jpg"
+   },
+   "posters": {
     "light": "anthropic-plotter-tide-6kofny.jpg",
     "dark": "anthropic-plotter-tide-6kofny-dark.jpg"
    }
@@ -1293,11 +2185,18 @@
    "thumbs": {
     "light": "anthropic-dither-dunes-1i5fspa.jpg",
     "dark": "anthropic-dither-dunes-1i5fspa-dark.jpg"
+   },
+   "posters": {
+    "light": "anthropic-dither-dunes-1i5fspa.jpg",
+    "dark": "anthropic-dither-dunes-1i5fspa-dark.jpg"
    }
   },
   "27e133cf140150ae": {
    "file": "anthropic-paper-garden-1gzv6v5.svg",
    "thumbs": {
+    "light": "anthropic-paper-garden-1gzv6v5.jpg"
+   },
+   "posters": {
     "light": "anthropic-paper-garden-1gzv6v5.jpg"
    }
   },
@@ -1305,11 +2204,17 @@
    "file": "anthropic-paper-garden-kraft-bo6wwi.svg",
    "thumbs": {
     "dark": "anthropic-paper-garden-kraft-bo6wwi-dark.jpg"
+   },
+   "posters": {
+    "dark": "anthropic-paper-garden-kraft-bo6wwi-dark.jpg"
    }
   },
   "710e1a326b80dcaf": {
    "file": "anthropic-night-reef-1btl3bo.svg",
    "thumbs": {
+    "dark": "anthropic-night-reef-1btl3bo-dark.jpg"
+   },
+   "posters": {
     "dark": "anthropic-night-reef-1btl3bo-dark.jpg"
    }
   },
@@ -1317,11 +2222,17 @@
    "file": "anthropic-snow-pines-1jz3bz7.svg",
    "thumbs": {
     "dark": "anthropic-snow-pines-1jz3bz7-dark.jpg"
+   },
+   "posters": {
+    "dark": "anthropic-snow-pines-1jz3bz7-dark.jpg"
    }
   },
   "cc2c0a946f1e0768": {
    "file": "anthropic-braille-stars-1exkmn8.svg",
    "thumbs": {
+    "dark": "anthropic-braille-stars-1exkmn8-dark.jpg"
+   },
+   "posters": {
     "dark": "anthropic-braille-stars-1exkmn8-dark.jpg"
    }
   },
@@ -1329,11 +2240,17 @@
    "file": "anthropic-teletext-clouds-vhin41.svg",
    "thumbs": {
     "dark": "anthropic-teletext-clouds-vhin41-dark.jpg"
+   },
+   "posters": {
+    "dark": "anthropic-teletext-clouds-vhin41-dark.jpg"
    }
   },
   "c8c4f91776ce7bf5": {
    "file": "anthropic-vector-range-2p0wf4.svg",
    "thumbs": {
+    "dark": "anthropic-vector-range-2p0wf4-dark.jpg"
+   },
+   "posters": {
     "dark": "anthropic-vector-range-2p0wf4-dark.jpg"
    }
   },
@@ -1341,11 +2258,17 @@
    "file": "anthropic-departure-board-1uji293.svg",
    "thumbs": {
     "dark": "anthropic-departure-board-1uji293-dark.jpg"
+   },
+   "posters": {
+    "dark": "anthropic-departure-board-1uji293-dark.jpg"
    }
   },
   "f2481b7e19923bc7": {
    "file": "anthropic-blueprint-vmr1v8.svg",
    "thumbs": {
+    "dark": "anthropic-blueprint-vmr1v8-dark.jpg"
+   },
+   "posters": {
     "dark": "anthropic-blueprint-vmr1v8-dark.jpg"
    }
   },
@@ -1353,11 +2276,17 @@
    "file": "anthropic-deep-water-6hkc2s.svg",
    "thumbs": {
     "dark": "anthropic-deep-water-6hkc2s-dark.jpg"
+   },
+   "posters": {
+    "dark": "anthropic-deep-water-6hkc2s-dark.jpg"
    }
   },
   "b99601c6e85d6500": {
    "file": "anthropic-aurora-o247fb.svg",
    "thumbs": {
+    "dark": "anthropic-aurora-o247fb-dark.jpg"
+   },
+   "posters": {
     "dark": "anthropic-aurora-o247fb-dark.jpg"
    }
   },
@@ -1365,11 +2294,18 @@
    "file": "anthropic-ember-whoi91.svg",
    "thumbs": {
     "dark": "anthropic-ember-whoi91-dark.jpg"
+   },
+   "posters": {
+    "dark": "anthropic-ember-whoi91-dark.jpg"
    }
   },
   "84a1a860108bfdda": {
    "file": "anthropic-duck-pond-1jqpe76.svg",
    "thumbs": {
+    "light": "anthropic-duck-pond-1jqpe76.jpg",
+    "dark": "anthropic-duck-pond-1jqpe76-dark.jpg"
+   },
+   "posters": {
     "light": "anthropic-duck-pond-1jqpe76.jpg",
     "dark": "anthropic-duck-pond-1jqpe76-dark.jpg"
    }
@@ -1379,11 +2315,19 @@
    "thumbs": {
     "light": "anthropic-falling-sand-1d3k98n.jpg",
     "dark": "anthropic-falling-sand-1d3k98n-dark.jpg"
+   },
+   "posters": {
+    "light": "anthropic-falling-sand-1d3k98n.jpg",
+    "dark": "anthropic-falling-sand-1d3k98n-dark.jpg"
    }
   },
   "c8a2c84934de28e5": {
    "file": "anthropic-field-lines-a5xldw.svg",
    "thumbs": {
+    "light": "anthropic-field-lines-a5xldw.jpg",
+    "dark": "anthropic-field-lines-a5xldw-dark.jpg"
+   },
+   "posters": {
     "light": "anthropic-field-lines-a5xldw.jpg",
     "dark": "anthropic-field-lines-a5xldw-dark.jpg"
    }
@@ -1393,11 +2337,19 @@
    "thumbs": {
     "light": "anthropic-garden-beetles-5is1cp.jpg",
     "dark": "anthropic-garden-beetles-5is1cp-dark.jpg"
+   },
+   "posters": {
+    "light": "anthropic-garden-beetles-5is1cp.jpg",
+    "dark": "anthropic-garden-beetles-5is1cp-dark.jpg"
    }
   },
   "64e6a7b5a04551f4": {
    "file": "anthropic-koi-pond-sfrziw.svg",
    "thumbs": {
+    "light": "anthropic-koi-pond-sfrziw.jpg",
+    "dark": "anthropic-koi-pond-sfrziw-dark.jpg"
+   },
+   "posters": {
     "light": "anthropic-koi-pond-sfrziw.jpg",
     "dark": "anthropic-koi-pond-sfrziw-dark.jpg"
    }
@@ -1407,11 +2359,19 @@
    "thumbs": {
     "light": "anthropic-ripple-tank-1242xym.jpg",
     "dark": "anthropic-ripple-tank-1242xym-dark.jpg"
+   },
+   "posters": {
+    "light": "anthropic-ripple-tank-1242xym.jpg",
+    "dark": "anthropic-ripple-tank-1242xym-dark.jpg"
    }
   },
   "0d1ffedea49a1b71": {
    "file": "anthropic-sea-sparkle-1ras0pf.svg",
    "thumbs": {
+    "light": "anthropic-sea-sparkle-1ras0pf.jpg",
+    "dark": "anthropic-sea-sparkle-1ras0pf-dark.jpg"
+   },
+   "posters": {
     "light": "anthropic-sea-sparkle-1ras0pf.jpg",
     "dark": "anthropic-sea-sparkle-1ras0pf-dark.jpg"
    }
@@ -1421,11 +2381,19 @@
    "thumbs": {
     "light": "anthropic-semicolony-sylamz.jpg",
     "dark": "anthropic-semicolony-sylamz-dark.jpg"
+   },
+   "posters": {
+    "light": "anthropic-semicolony-sylamz.jpg",
+    "dark": "anthropic-semicolony-sylamz-dark.jpg"
    }
   },
   "5e1f6fc9bfe4c3d4": {
    "file": "anthropic-star-chart-2xpf3w.svg",
    "thumbs": {
+    "light": "anthropic-star-chart-2xpf3w.jpg",
+    "dark": "anthropic-star-chart-2xpf3w-dark.jpg"
+   },
+   "posters": {
     "light": "anthropic-star-chart-2xpf3w.jpg",
     "dark": "anthropic-star-chart-2xpf3w-dark.jpg"
    }
@@ -1435,11 +2403,19 @@
    "thumbs": {
     "light": "pixel-pines-pixel-friends-ldp75e.jpg",
     "dark": "pixel-pines-pixel-friends-ldp75e-dark.jpg"
+   },
+   "posters": {
+    "light": "pixel-pines-pixel-friends-ldp75e.jpg",
+    "dark": "pixel-pines-pixel-friends-ldp75e-dark.jpg"
    }
   },
   "1abcab08778e0ea1": {
    "file": "pixel-pines-pixel-cabin-rqf79f.svg",
    "thumbs": {
+    "light": "pixel-pines-pixel-cabin-rqf79f.jpg",
+    "dark": "pixel-pines-pixel-cabin-rqf79f-dark.jpg"
+   },
+   "posters": {
     "light": "pixel-pines-pixel-cabin-rqf79f.jpg",
     "dark": "pixel-pines-pixel-cabin-rqf79f-dark.jpg"
    }
@@ -1449,11 +2425,19 @@
    "thumbs": {
     "light": "pixel-pines-pixel-bus-17aueyi.jpg",
     "dark": "pixel-pines-pixel-bus-17aueyi-dark.jpg"
+   },
+   "posters": {
+    "light": "pixel-pines-pixel-bus-17aueyi.jpg",
+    "dark": "pixel-pines-pixel-bus-17aueyi-dark.jpg"
    }
   },
   "5f3cf2be8a350b5d": {
    "file": "pixel-pines-pixel-christmas-hum1hh.svg",
    "thumbs": {
+    "light": "pixel-pines-pixel-christmas-hum1hh.jpg",
+    "dark": "pixel-pines-pixel-christmas-hum1hh-dark.jpg"
+   },
+   "posters": {
     "light": "pixel-pines-pixel-christmas-hum1hh.jpg",
     "dark": "pixel-pines-pixel-christmas-hum1hh-dark.jpg"
    }
@@ -1463,11 +2447,19 @@
    "thumbs": {
     "light": "pixel-pines-pixel-classic-34fq61.jpg",
     "dark": "pixel-pines-pixel-classic-34fq61-dark.jpg"
+   },
+   "posters": {
+    "light": "pixel-pines-pixel-classic-34fq61.jpg",
+    "dark": "pixel-pines-pixel-classic-34fq61-dark.jpg"
    }
   },
   "41c5b48db31d2ef9": {
    "file": "ascii-pines-ascii-friends-gnr4m.svg",
    "thumbs": {
+    "light": "ascii-pines-ascii-friends-gnr4m.jpg",
+    "dark": "ascii-pines-ascii-friends-gnr4m-dark.jpg"
+   },
+   "posters": {
     "light": "ascii-pines-ascii-friends-gnr4m.jpg",
     "dark": "ascii-pines-ascii-friends-gnr4m-dark.jpg"
    }
@@ -1477,11 +2469,19 @@
    "thumbs": {
     "light": "ascii-pines-ascii-cabin-1rd16lh.jpg",
     "dark": "ascii-pines-ascii-cabin-1rd16lh-dark.jpg"
+   },
+   "posters": {
+    "light": "ascii-pines-ascii-cabin-1rd16lh.jpg",
+    "dark": "ascii-pines-ascii-cabin-1rd16lh-dark.jpg"
    }
   },
   "5e72465c82b4b92d": {
    "file": "ascii-pines-ascii-bus-1dqkb2m.svg",
    "thumbs": {
+    "light": "ascii-pines-ascii-bus-1dqkb2m.jpg",
+    "dark": "ascii-pines-ascii-bus-1dqkb2m-dark.jpg"
+   },
+   "posters": {
     "light": "ascii-pines-ascii-bus-1dqkb2m.jpg",
     "dark": "ascii-pines-ascii-bus-1dqkb2m-dark.jpg"
    }
@@ -1491,6 +2491,10 @@
    "thumbs": {
     "light": "ascii-pines-ascii-christmas-1g9j0v5.jpg",
     "dark": "ascii-pines-ascii-christmas-1g9j0v5-dark.jpg"
+   },
+   "posters": {
+    "light": "ascii-pines-ascii-christmas-1g9j0v5.jpg",
+    "dark": "ascii-pines-ascii-christmas-1g9j0v5-dark.jpg"
    }
   },
   "ff9a8c84954da4dc": {
@@ -1498,11 +2502,381 @@
    "thumbs": {
     "light": "ascii-pines-ascii-classic-1lzfi.jpg",
     "dark": "ascii-pines-ascii-classic-1lzfi-dark.jpg"
+   },
+   "posters": {
+    "light": "ascii-pines-ascii-classic-1lzfi.jpg",
+    "dark": "ascii-pines-ascii-classic-1lzfi-dark.jpg"
+   }
+  },
+  "4f7c8d13c8d4008d": {
+   "file": "automata-life-circuits-full-1em9n1u.svg",
+   "thumbs": {
+    "light": "automata-life-circuits-full-1em9n1u.jpg",
+    "dark": "automata-life-circuits-full-1em9n1u-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-circuits-full-1em9n1u.jpg",
+    "dark": "automata-life-circuits-full-1em9n1u-dark.jpg"
+   }
+  },
+  "e36904c181c97e8a": {
+   "file": "automata-life-circuits-dec2-bw7ns8.svg",
+   "thumbs": {
+    "light": "automata-life-circuits-dec2-bw7ns8.jpg",
+    "dark": "automata-life-circuits-dec2-bw7ns8-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-circuits-dec2-bw7ns8.jpg",
+    "dark": "automata-life-circuits-dec2-bw7ns8-dark.jpg"
+   }
+  },
+  "1765cb49b524a79a": {
+   "file": "automata-life-circuits-mux4-47hrax.svg",
+   "thumbs": {
+    "light": "automata-life-circuits-mux4-47hrax.jpg",
+    "dark": "automata-life-circuits-mux4-47hrax-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-circuits-mux4-47hrax.jpg",
+    "dark": "automata-life-circuits-mux4-47hrax-dark.jpg"
+   }
+  },
+  "32833d0d41ce3ae4": {
+   "file": "automata-life-circuits-sub2-1v6dqn0.svg",
+   "thumbs": {
+    "light": "automata-life-circuits-sub2-1v6dqn0.jpg",
+    "dark": "automata-life-circuits-sub2-1v6dqn0-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-circuits-sub2-1v6dqn0.jpg",
+    "dark": "automata-life-circuits-sub2-1v6dqn0-dark.jpg"
+   }
+  },
+  "f2cbfacf4613b884": {
+   "file": "automata-life-circuits-cmp2-1ul0dab.svg",
+   "thumbs": {
+    "light": "automata-life-circuits-cmp2-1ul0dab.jpg",
+    "dark": "automata-life-circuits-cmp2-1ul0dab-dark.jpg"
+   },
+   "posters": {
+    "light": "automata-life-circuits-cmp2-1ul0dab.jpg",
+    "dark": "automata-life-circuits-cmp2-1ul0dab-dark.jpg"
+   }
+  },
+  "68497c93fe24f4a0": {
+   "file": "circuits-machine-pipeline-gcd-c1gghi.svg",
+   "thumbs": {
+    "light": "circuits-machine-pipeline-gcd-c1gghi.jpg",
+    "dark": "circuits-machine-pipeline-gcd-c1gghi-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-machine-pipeline-gcd-c1gghi.jpg",
+    "dark": "circuits-machine-pipeline-gcd-c1gghi-dark.jpg"
+   }
+  },
+  "07ad97f349659a58": {
+   "file": "circuits-machine-pipeline-fibonacci-1aryimw.svg",
+   "thumbs": {
+    "light": "circuits-machine-pipeline-fibonacci-1aryimw.jpg",
+    "dark": "circuits-machine-pipeline-fibonacci-1aryimw-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-machine-pipeline-fibonacci-1aryimw.jpg",
+    "dark": "circuits-machine-pipeline-fibonacci-1aryimw-dark.jpg"
+   }
+  },
+  "b5a885a5b47a3ffe": {
+   "file": "circuits-machine-pipeline-primes-13xjrpn.svg",
+   "thumbs": {
+    "light": "circuits-machine-pipeline-primes-13xjrpn.jpg",
+    "dark": "circuits-machine-pipeline-primes-13xjrpn-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-machine-pipeline-primes-13xjrpn.jpg",
+    "dark": "circuits-machine-pipeline-primes-13xjrpn-dark.jpg"
+   }
+  },
+  "8ba9fda48ee12533": {
+   "file": "circuits-machine-pipeline-factorial-2rv6ic.svg",
+   "thumbs": {
+    "light": "circuits-machine-pipeline-factorial-2rv6ic.jpg",
+    "dark": "circuits-machine-pipeline-factorial-2rv6ic-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-machine-pipeline-factorial-2rv6ic.jpg",
+    "dark": "circuits-machine-pipeline-factorial-2rv6ic-dark.jpg"
+   }
+  },
+  "92b1fefb1ebb7ced": {
+   "file": "circuits-machine-pipeline-sort-4bevdk.svg",
+   "thumbs": {
+    "light": "circuits-machine-pipeline-sort-4bevdk.jpg",
+    "dark": "circuits-machine-pipeline-sort-4bevdk-dark.jpg"
+   },
+   "posters": {
+    "light": "circuits-machine-pipeline-sort-4bevdk.jpg",
+    "dark": "circuits-machine-pipeline-sort-4bevdk-dark.jpg"
+   }
+  },
+  "377c6793439f0151": {
+   "file": "turing-turing-machine-fibonacci-1zg790.svg",
+   "thumbs": {
+    "light": "turing-turing-machine-fibonacci-1zg790.jpg",
+    "dark": "turing-turing-machine-fibonacci-1zg790-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-machine-fibonacci-1zg790.jpg",
+    "dark": "turing-turing-machine-fibonacci-1zg790-dark.jpg"
+   }
+  },
+  "7e76634c3bdbfc2c": {
+   "file": "turing-turing-machine-primes-194skd5.svg",
+   "thumbs": {
+    "light": "turing-turing-machine-primes-194skd5.jpg",
+    "dark": "turing-turing-machine-primes-194skd5-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-machine-primes-194skd5.jpg",
+    "dark": "turing-turing-machine-primes-194skd5-dark.jpg"
+   }
+  },
+  "9a32880b9ce7b6ca": {
+   "file": "turing-turing-machine-factorial-pc5lx8.svg",
+   "thumbs": {
+    "light": "turing-turing-machine-factorial-pc5lx8.jpg",
+    "dark": "turing-turing-machine-factorial-pc5lx8-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-machine-factorial-pc5lx8.jpg",
+    "dark": "turing-turing-machine-factorial-pc5lx8-dark.jpg"
+   }
+  },
+  "07d7acafa36d44fc": {
+   "file": "turing-turing-machine-sort-1dedirz.svg",
+   "thumbs": {
+    "light": "turing-turing-machine-sort-1dedirz.jpg",
+    "dark": "turing-turing-machine-sort-1dedirz-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-machine-sort-1dedirz.jpg",
+    "dark": "turing-turing-machine-sort-1dedirz-dark.jpg"
+   }
+  },
+  "c5c4e2cb4da8e1bf": {
+   "file": "turing-turing-brainfuck-gcd-66qn9j.svg",
+   "thumbs": {
+    "light": "turing-turing-brainfuck-gcd-66qn9j.jpg",
+    "dark": "turing-turing-brainfuck-gcd-66qn9j-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-brainfuck-gcd-66qn9j.jpg",
+    "dark": "turing-turing-brainfuck-gcd-66qn9j-dark.jpg"
+   }
+  },
+  "eef98237aea2a518": {
+   "file": "turing-turing-brainfuck-fibonacci-64z6yi.svg",
+   "thumbs": {
+    "light": "turing-turing-brainfuck-fibonacci-64z6yi.jpg",
+    "dark": "turing-turing-brainfuck-fibonacci-64z6yi-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-brainfuck-fibonacci-64z6yi.jpg",
+    "dark": "turing-turing-brainfuck-fibonacci-64z6yi-dark.jpg"
+   }
+  },
+  "16637aea94ee0438": {
+   "file": "turing-turing-brainfuck-primes-8e5nnm.svg",
+   "thumbs": {
+    "light": "turing-turing-brainfuck-primes-8e5nnm.jpg",
+    "dark": "turing-turing-brainfuck-primes-8e5nnm-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-brainfuck-primes-8e5nnm.jpg",
+    "dark": "turing-turing-brainfuck-primes-8e5nnm-dark.jpg"
+   }
+  },
+  "b57878bb400b7a28": {
+   "file": "turing-turing-brainfuck-factorial-rn1ga2.svg",
+   "thumbs": {
+    "light": "turing-turing-brainfuck-factorial-rn1ga2.jpg",
+    "dark": "turing-turing-brainfuck-factorial-rn1ga2-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-brainfuck-factorial-rn1ga2.jpg",
+    "dark": "turing-turing-brainfuck-factorial-rn1ga2-dark.jpg"
+   }
+  },
+  "8a13d8773ebfd44d": {
+   "file": "turing-turing-brainfuck-sort-20v2pz.svg",
+   "thumbs": {
+    "light": "turing-turing-brainfuck-sort-20v2pz.jpg",
+    "dark": "turing-turing-brainfuck-sort-20v2pz-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-brainfuck-sort-20v2pz.jpg",
+    "dark": "turing-turing-brainfuck-sort-20v2pz-dark.jpg"
+   }
+  },
+  "5ea332071d369561": {
+   "file": "turing-turing-subleq-gcd-1vzhfqq.svg",
+   "thumbs": {
+    "light": "turing-turing-subleq-gcd-1vzhfqq.jpg",
+    "dark": "turing-turing-subleq-gcd-1vzhfqq-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-subleq-gcd-1vzhfqq.jpg",
+    "dark": "turing-turing-subleq-gcd-1vzhfqq-dark.jpg"
+   }
+  },
+  "45fb5229e97827ab": {
+   "file": "turing-turing-subleq-fibonacci-1ulaflh.svg",
+   "thumbs": {
+    "light": "turing-turing-subleq-fibonacci-1ulaflh.jpg",
+    "dark": "turing-turing-subleq-fibonacci-1ulaflh-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-subleq-fibonacci-1ulaflh.jpg",
+    "dark": "turing-turing-subleq-fibonacci-1ulaflh-dark.jpg"
+   }
+  },
+  "bd53ae9c5aed99ae": {
+   "file": "turing-turing-subleq-primes-icsrve.svg",
+   "thumbs": {
+    "light": "turing-turing-subleq-primes-icsrve.jpg",
+    "dark": "turing-turing-subleq-primes-icsrve-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-subleq-primes-icsrve.jpg",
+    "dark": "turing-turing-subleq-primes-icsrve-dark.jpg"
+   }
+  },
+  "1dcc2b3b022561fd": {
+   "file": "turing-turing-subleq-factorial-1el1564.svg",
+   "thumbs": {
+    "light": "turing-turing-subleq-factorial-1el1564.jpg",
+    "dark": "turing-turing-subleq-factorial-1el1564-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-subleq-factorial-1el1564.jpg",
+    "dark": "turing-turing-subleq-factorial-1el1564-dark.jpg"
+   }
+  },
+  "5e370dacb0156f75": {
+   "file": "turing-turing-subleq-sort-17su2bd.svg",
+   "thumbs": {
+    "light": "turing-turing-subleq-sort-17su2bd.jpg",
+    "dark": "turing-turing-subleq-sort-17su2bd-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-subleq-sort-17su2bd.jpg",
+    "dark": "turing-turing-subleq-sort-17su2bd-dark.jpg"
+   }
+  },
+  "34ad4655dad77380": {
+   "file": "turing-turing-scheme-gcd-1j9s97t.svg",
+   "thumbs": {
+    "light": "turing-turing-scheme-gcd-1j9s97t.jpg",
+    "dark": "turing-turing-scheme-gcd-1j9s97t-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-scheme-gcd-1j9s97t.jpg",
+    "dark": "turing-turing-scheme-gcd-1j9s97t-dark.jpg"
+   }
+  },
+  "0836972ccac7dd0c": {
+   "file": "turing-turing-scheme-fibonacci-1qzcgr1.svg",
+   "thumbs": {
+    "light": "turing-turing-scheme-fibonacci-1qzcgr1.jpg",
+    "dark": "turing-turing-scheme-fibonacci-1qzcgr1-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-scheme-fibonacci-1qzcgr1.jpg",
+    "dark": "turing-turing-scheme-fibonacci-1qzcgr1-dark.jpg"
+   }
+  },
+  "d1f264ec479ed9ed": {
+   "file": "turing-turing-scheme-primes-oy4utm.svg",
+   "thumbs": {
+    "light": "turing-turing-scheme-primes-oy4utm.jpg",
+    "dark": "turing-turing-scheme-primes-oy4utm-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-scheme-primes-oy4utm.jpg",
+    "dark": "turing-turing-scheme-primes-oy4utm-dark.jpg"
+   }
+  },
+  "5eec896b7207fe88": {
+   "file": "turing-turing-scheme-sort-3808ja.svg",
+   "thumbs": {
+    "light": "turing-turing-scheme-sort-3808ja.jpg",
+    "dark": "turing-turing-scheme-sort-3808ja-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-scheme-sort-3808ja.jpg",
+    "dark": "turing-turing-scheme-sort-3808ja-dark.jpg"
+   }
+  },
+  "21f37109feb1039e": {
+   "file": "turing-turing-lambda-gcd-jxcusk.svg",
+   "thumbs": {
+    "light": "turing-turing-lambda-gcd-jxcusk.jpg",
+    "dark": "turing-turing-lambda-gcd-jxcusk-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-lambda-gcd-jxcusk.jpg",
+    "dark": "turing-turing-lambda-gcd-jxcusk-dark.jpg"
+   }
+  },
+  "ac42bd85cf4c2ecb": {
+   "file": "turing-turing-lambda-fibonacci-l9gn8a.svg",
+   "thumbs": {
+    "light": "turing-turing-lambda-fibonacci-l9gn8a.jpg",
+    "dark": "turing-turing-lambda-fibonacci-l9gn8a-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-lambda-fibonacci-l9gn8a.jpg",
+    "dark": "turing-turing-lambda-fibonacci-l9gn8a-dark.jpg"
+   }
+  },
+  "ad268c52413979b2": {
+   "file": "turing-turing-lambda-primes-1d8x9r9.svg",
+   "thumbs": {
+    "light": "turing-turing-lambda-primes-1d8x9r9.jpg",
+    "dark": "turing-turing-lambda-primes-1d8x9r9-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-lambda-primes-1d8x9r9.jpg",
+    "dark": "turing-turing-lambda-primes-1d8x9r9-dark.jpg"
+   }
+  },
+  "22ea7947b01130e0": {
+   "file": "turing-turing-lambda-factorial-naoqq9.svg",
+   "thumbs": {
+    "light": "turing-turing-lambda-factorial-naoqq9.jpg",
+    "dark": "turing-turing-lambda-factorial-naoqq9-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-lambda-factorial-naoqq9.jpg",
+    "dark": "turing-turing-lambda-factorial-naoqq9-dark.jpg"
+   }
+  },
+  "394ccbb7c878982b": {
+   "file": "turing-turing-lambda-sort-12jvx5n.svg",
+   "thumbs": {
+    "light": "turing-turing-lambda-sort-12jvx5n.jpg",
+    "dark": "turing-turing-lambda-sort-12jvx5n-dark.jpg"
+   },
+   "posters": {
+    "light": "turing-turing-lambda-sort-12jvx5n.jpg",
+    "dark": "turing-turing-lambda-sort-12jvx5n-dark.jpg"
    }
   },
   "a2a1a744f97dec72": {
    "file": "grandmasters-gm-noir-magnus-fabi-engine-1lvtqn6.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-noir-magnus-fabi-engine-1lvtqn6-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-noir-magnus-fabi-engine-1lvtqn6-dark.jpg"
    }
   },
@@ -1510,11 +2884,17 @@
    "file": "grandmasters-gm-noir-magnus-hikaru-1osk6p4.svg",
    "thumbs": {
     "dark": "grandmasters-gm-noir-magnus-hikaru-1osk6p4-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-noir-magnus-hikaru-1osk6p4-dark.jpg"
    }
   },
   "fca3175b1d7cca63": {
    "file": "grandmasters-gm-noir-magnus-hikaru-engine-g4m8wx.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-noir-magnus-hikaru-engine-g4m8wx-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-noir-magnus-hikaru-engine-g4m8wx-dark.jpg"
    }
   },
@@ -1522,11 +2902,17 @@
    "file": "grandmasters-gm-noir-magnus-vishy-1cdsstp.svg",
    "thumbs": {
     "dark": "grandmasters-gm-noir-magnus-vishy-1cdsstp-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-noir-magnus-vishy-1cdsstp-dark.jpg"
    }
   },
   "30f60cf9c3262a7e": {
    "file": "grandmasters-gm-noir-magnus-vishy-engine-z10ti4.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-noir-magnus-vishy-engine-z10ti4-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-noir-magnus-vishy-engine-z10ti4-dark.jpg"
    }
   },
@@ -1534,11 +2920,17 @@
    "file": "grandmasters-gm-noir-gukesh-ding-nwwqan.svg",
    "thumbs": {
     "dark": "grandmasters-gm-noir-gukesh-ding-nwwqan-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-noir-gukesh-ding-nwwqan-dark.jpg"
    }
   },
   "d3c9da3ba0c108d8": {
    "file": "grandmasters-gm-noir-gukesh-ding-engine-dsgz5b.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-noir-gukesh-ding-engine-dsgz5b-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-noir-gukesh-ding-engine-dsgz5b-dark.jpg"
    }
   },
@@ -1546,11 +2938,17 @@
    "file": "grandmasters-gm-noir-kasparov-judit-lhkske.svg",
    "thumbs": {
     "dark": "grandmasters-gm-noir-kasparov-judit-lhkske-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-noir-kasparov-judit-lhkske-dark.jpg"
    }
   },
   "bb49c910c02f0494": {
    "file": "grandmasters-gm-noir-kasparov-judit-engine-7zks9t.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-noir-kasparov-judit-engine-7zks9t-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-noir-kasparov-judit-engine-7zks9t-dark.jpg"
    }
   },
@@ -1558,11 +2956,17 @@
    "file": "grandmasters-gm-noir-messi-ronaldo-1fei5bn.svg",
    "thumbs": {
     "dark": "grandmasters-gm-noir-messi-ronaldo-1fei5bn-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-noir-messi-ronaldo-1fei5bn-dark.jpg"
    }
   },
   "57650fecab4556df": {
    "file": "grandmasters-gm-explainer-magnus-fabi-1owrrbn.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-explainer-magnus-fabi-1owrrbn-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-explainer-magnus-fabi-1owrrbn-dark.jpg"
    }
   },
@@ -1570,11 +2974,17 @@
    "file": "grandmasters-gm-explainer-magnus-fabi-engine-tn0igg.svg",
    "thumbs": {
     "dark": "grandmasters-gm-explainer-magnus-fabi-engine-tn0igg-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-explainer-magnus-fabi-engine-tn0igg-dark.jpg"
    }
   },
   "29d0e0dc4092bea7": {
    "file": "grandmasters-gm-explainer-magnus-hikaru-1p634e4.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-explainer-magnus-hikaru-1p634e4-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-explainer-magnus-hikaru-1p634e4-dark.jpg"
    }
   },
@@ -1582,11 +2992,17 @@
    "file": "grandmasters-gm-explainer-magnus-hikaru-engine-279hwx.svg",
    "thumbs": {
     "dark": "grandmasters-gm-explainer-magnus-hikaru-engine-279hwx-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-explainer-magnus-hikaru-engine-279hwx-dark.jpg"
    }
   },
   "43d0192cadd49c72": {
    "file": "grandmasters-gm-explainer-magnus-vishy-17w8n1r.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-explainer-magnus-vishy-17w8n1r-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-explainer-magnus-vishy-17w8n1r-dark.jpg"
    }
   },
@@ -1594,11 +3010,17 @@
    "file": "grandmasters-gm-explainer-magnus-vishy-engine-lng7tj.svg",
    "thumbs": {
     "dark": "grandmasters-gm-explainer-magnus-vishy-engine-lng7tj-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-explainer-magnus-vishy-engine-lng7tj-dark.jpg"
    }
   },
   "259adffaf1a767ff": {
    "file": "grandmasters-gm-explainer-gukesh-ding-1hkj8vn.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-explainer-gukesh-ding-1hkj8vn-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-explainer-gukesh-ding-1hkj8vn-dark.jpg"
    }
   },
@@ -1606,11 +3028,17 @@
    "file": "grandmasters-gm-explainer-gukesh-ding-engine-1qbyq13.svg",
    "thumbs": {
     "dark": "grandmasters-gm-explainer-gukesh-ding-engine-1qbyq13-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-explainer-gukesh-ding-engine-1qbyq13-dark.jpg"
    }
   },
   "b60bfb7a5500c271": {
    "file": "grandmasters-gm-explainer-kasparov-judit-rpxxi9.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-explainer-kasparov-judit-rpxxi9-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-explainer-kasparov-judit-rpxxi9-dark.jpg"
    }
   },
@@ -1618,11 +3046,17 @@
    "file": "grandmasters-gm-explainer-kasparov-judit-engine-1fcc12j.svg",
    "thumbs": {
     "dark": "grandmasters-gm-explainer-kasparov-judit-engine-1fcc12j-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-explainer-kasparov-judit-engine-1fcc12j-dark.jpg"
    }
   },
   "c1f981f4a8036876": {
    "file": "grandmasters-gm-explainer-messi-ronaldo-8rcpr2.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-explainer-messi-ronaldo-8rcpr2-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-explainer-messi-ronaldo-8rcpr2-dark.jpg"
    }
   },
@@ -1630,11 +3064,17 @@
    "file": "grandmasters-gm-painted-magnus-fabi-szh0uf.svg",
    "thumbs": {
     "dark": "grandmasters-gm-painted-magnus-fabi-szh0uf-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-painted-magnus-fabi-szh0uf-dark.jpg"
    }
   },
   "01836c1516928155": {
    "file": "grandmasters-gm-painted-magnus-fabi-engine-7f1sec.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-painted-magnus-fabi-engine-7f1sec-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-painted-magnus-fabi-engine-7f1sec-dark.jpg"
    }
   },
@@ -1642,11 +3082,17 @@
    "file": "grandmasters-gm-painted-magnus-hikaru-bkr9vv.svg",
    "thumbs": {
     "dark": "grandmasters-gm-painted-magnus-hikaru-bkr9vv-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-painted-magnus-hikaru-bkr9vv-dark.jpg"
    }
   },
   "49e4a94b2ee332e1": {
    "file": "grandmasters-gm-painted-magnus-hikaru-engine-deg65a.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-painted-magnus-hikaru-engine-deg65a-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-painted-magnus-hikaru-engine-deg65a-dark.jpg"
    }
   },
@@ -1654,11 +3100,17 @@
    "file": "grandmasters-gm-painted-magnus-vishy-1g0ujdi.svg",
    "thumbs": {
     "dark": "grandmasters-gm-painted-magnus-vishy-1g0ujdi-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-painted-magnus-vishy-1g0ujdi-dark.jpg"
    }
   },
   "60c00f5ef52b5aa8": {
    "file": "grandmasters-gm-painted-magnus-vishy-engine-4dvhpq.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-painted-magnus-vishy-engine-4dvhpq-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-painted-magnus-vishy-engine-4dvhpq-dark.jpg"
    }
   },
@@ -1666,11 +3118,17 @@
    "file": "grandmasters-gm-painted-gukesh-ding-ko00tt.svg",
    "thumbs": {
     "dark": "grandmasters-gm-painted-gukesh-ding-ko00tt-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-painted-gukesh-ding-ko00tt-dark.jpg"
    }
   },
   "f179f80f07d2d409": {
    "file": "grandmasters-gm-painted-gukesh-ding-engine-19b4790.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-painted-gukesh-ding-engine-19b4790-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-painted-gukesh-ding-engine-19b4790-dark.jpg"
    }
   },
@@ -1678,11 +3136,17 @@
    "file": "grandmasters-gm-painted-kasparov-judit-gqtg2a.svg",
    "thumbs": {
     "dark": "grandmasters-gm-painted-kasparov-judit-gqtg2a-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-painted-kasparov-judit-gqtg2a-dark.jpg"
    }
   },
   "032db579e04549c8": {
    "file": "grandmasters-gm-painted-kasparov-judit-engine-kkavc5.svg",
    "thumbs": {
+    "dark": "grandmasters-gm-painted-kasparov-judit-engine-kkavc5-dark.jpg"
+   },
+   "posters": {
     "dark": "grandmasters-gm-painted-kasparov-judit-engine-kkavc5-dark.jpg"
    }
   },
@@ -1690,11 +3154,17 @@
    "file": "grandmasters-gm-painted-messi-ronaldo-4mlnri.svg",
    "thumbs": {
     "dark": "grandmasters-gm-painted-messi-ronaldo-4mlnri-dark.jpg"
+   },
+   "posters": {
+    "dark": "grandmasters-gm-painted-messi-ronaldo-4mlnri-dark.jpg"
    }
   },
   "d04b503e7966f873": {
    "file": "grandmasters-gm-cabin-magnus-fabi-1u9rcxn.svg",
    "thumbs": {
+    "light": "grandmasters-gm-cabin-magnus-fabi-1u9rcxn.jpg"
+   },
+   "posters": {
     "light": "grandmasters-gm-cabin-magnus-fabi-1u9rcxn.jpg"
    }
   },
@@ -1702,11 +3172,17 @@
    "file": "grandmasters-gm-cabin-magnus-fabi-engine-1b3fcw6.svg",
    "thumbs": {
     "light": "grandmasters-gm-cabin-magnus-fabi-engine-1b3fcw6.jpg"
+   },
+   "posters": {
+    "light": "grandmasters-gm-cabin-magnus-fabi-engine-1b3fcw6.jpg"
    }
   },
   "1964b54cf62bccd5": {
    "file": "grandmasters-gm-cabin-magnus-hikaru-86nrho.svg",
    "thumbs": {
+    "light": "grandmasters-gm-cabin-magnus-hikaru-86nrho.jpg"
+   },
+   "posters": {
     "light": "grandmasters-gm-cabin-magnus-hikaru-86nrho.jpg"
    }
   },
@@ -1714,11 +3190,17 @@
    "file": "grandmasters-gm-cabin-magnus-hikaru-engine-18dlofw.svg",
    "thumbs": {
     "light": "grandmasters-gm-cabin-magnus-hikaru-engine-18dlofw.jpg"
+   },
+   "posters": {
+    "light": "grandmasters-gm-cabin-magnus-hikaru-engine-18dlofw.jpg"
    }
   },
   "f5f31cae6de37ad7": {
    "file": "grandmasters-gm-cabin-magnus-vishy-1wo0u0y.svg",
    "thumbs": {
+    "light": "grandmasters-gm-cabin-magnus-vishy-1wo0u0y.jpg"
+   },
+   "posters": {
     "light": "grandmasters-gm-cabin-magnus-vishy-1wo0u0y.jpg"
    }
   },
@@ -1726,11 +3208,17 @@
    "file": "grandmasters-gm-cabin-magnus-vishy-engine-l33i4f.svg",
    "thumbs": {
     "light": "grandmasters-gm-cabin-magnus-vishy-engine-l33i4f.jpg"
+   },
+   "posters": {
+    "light": "grandmasters-gm-cabin-magnus-vishy-engine-l33i4f.jpg"
    }
   },
   "f6a81c77d13c260a": {
    "file": "grandmasters-gm-cabin-gukesh-ding-c73ekr.svg",
    "thumbs": {
+    "light": "grandmasters-gm-cabin-gukesh-ding-c73ekr.jpg"
+   },
+   "posters": {
     "light": "grandmasters-gm-cabin-gukesh-ding-c73ekr.jpg"
    }
   },
@@ -1738,11 +3226,17 @@
    "file": "grandmasters-gm-cabin-gukesh-ding-engine-1k07vo0.svg",
    "thumbs": {
     "light": "grandmasters-gm-cabin-gukesh-ding-engine-1k07vo0.jpg"
+   },
+   "posters": {
+    "light": "grandmasters-gm-cabin-gukesh-ding-engine-1k07vo0.jpg"
    }
   },
   "eb0980083990a427": {
    "file": "grandmasters-gm-cabin-kasparov-judit-lbgv3g.svg",
    "thumbs": {
+    "light": "grandmasters-gm-cabin-kasparov-judit-lbgv3g.jpg"
+   },
+   "posters": {
     "light": "grandmasters-gm-cabin-kasparov-judit-lbgv3g.jpg"
    }
   },
@@ -1750,11 +3244,17 @@
    "file": "grandmasters-gm-cabin-kasparov-judit-engine-mhv5z2.svg",
    "thumbs": {
     "light": "grandmasters-gm-cabin-kasparov-judit-engine-mhv5z2.jpg"
+   },
+   "posters": {
+    "light": "grandmasters-gm-cabin-kasparov-judit-engine-mhv5z2.jpg"
    }
   },
   "b001beaf0ccdabee": {
    "file": "grandmasters-gm-cabin-messi-ronaldo-1c8vznr.svg",
    "thumbs": {
+    "light": "grandmasters-gm-cabin-messi-ronaldo-1c8vznr.jpg"
+   },
+   "posters": {
     "light": "grandmasters-gm-cabin-messi-ronaldo-1c8vznr.jpg"
    }
   },
@@ -1762,11 +3262,17 @@
    "file": "anthropic-plotter-tide-1845udv.svg",
    "thumbs": {
     "light": "anthropic-plotter-tide-1845udv.jpg"
+   },
+   "posters": {
+    "light": "anthropic-plotter-tide-1845udv.jpg"
    }
   },
   "abe7df8e99b47ba4": {
    "file": "anthropic-plotter-tide-night-2jlsw4.svg",
    "thumbs": {
+    "dark": "anthropic-plotter-tide-night-2jlsw4-dark.jpg"
+   },
+   "posters": {
     "dark": "anthropic-plotter-tide-night-2jlsw4-dark.jpg"
    }
   },
@@ -1774,11 +3280,17 @@
    "file": "anthropic-dither-dunes-1wujuvw.svg",
    "thumbs": {
     "light": "anthropic-dither-dunes-1wujuvw.jpg"
+   },
+   "posters": {
+    "light": "anthropic-dither-dunes-1wujuvw.jpg"
    }
   },
   "b9b4f49af38e22a7": {
    "file": "anthropic-dither-dunes-night-1mityar.svg",
    "thumbs": {
+    "dark": "anthropic-dither-dunes-night-1mityar-dark.jpg"
+   },
+   "posters": {
     "dark": "anthropic-dither-dunes-night-1mityar-dark.jpg"
    }
   }

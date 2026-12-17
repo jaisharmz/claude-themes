@@ -81,10 +81,16 @@ sh scripts/perf.sh               # the grid scrolled in the background, frame ti
   preview, which plays in the detail pane, or on a card once the pointer and the grid have rested. It takes no input,
   and every wheel event over the grid is handed to the grid before the window delivers it, stopping a card's preview
   at once, so a scroll over a playing card always moves the grid.
-- A card's picture is the mod's own thumbnail (`scenes/thumbs`, drawn by its `src/thumbs.mjs` with headless Chrome),
-  else a still this app drew earlier, else one WebKit draws now with the animations paused at six seconds (a scene
-  newer than the thumbnails, or the sports strip at another width). Each is decoded off the main thread at card size
-  and kept in memory while the window is open, so scrolling never waits on a file.
+- A card shows the scene's poster: the two side gutters it draws its subject in (11% to 25% and 79% to 92% of the
+  window's width, 9% to 86% of its height), side by side with a hairline between, since every scene keeps the middle
+  clear for the chat. The poster is the mod's own (`scenes/posters`, named as `scenes/thumbs` is, both drawn by its
+  `src/thumbs.mjs` with headless Chrome; the geometry is its `src/poster.mjs` and ThemesKit's `Poster`), else one this
+  app drew earlier, else the mod's thumbnail with its two gutters cut out (a mod older than its posters), else one
+  WebKit draws now with the animations paused at six seconds (a scene newer than the pictures, or the sports strip at
+  another width). The detail shows the whole window, the mod's thumbnail first, under a faint chat column. Each
+  picture is decoded off the main thread and kept in memory while the window is open, so scrolling never waits on a
+  file. A hovered card's moving preview plays in the poster's layout: the scene's SVG twice, each copy clipped to its
+  gutter.
 - It reads the mod's `catalog.json` and `hooks/catalog.ts` (each scene's file) and writes `.themes-choice` and
   `.themes-settings.json` the way the mod's menus do: read, set one key, write a temporary file and rename it, every
   other key kept. Every open Claude chat follows within a second, and the app follows the other menus the same way.
@@ -99,7 +105,8 @@ sh scripts/perf.sh               # the grid scrolled in the background, frame ti
   asks nothing otherwise, so macOS's location prompt only follows that choice, and allowing it is the person's.
   `THEMES_LOCATION=0` turns this off in tests.
 - `THEMES_TEST=1` turns on a hook for tests: a distributed notification names a menu item or a window act, and
-  `Probe.swift`'s signposts, frame-time log and scroll driver. Off in normal use.
+  `Probe.swift`'s signposts, frame-time log and scroll driver. With it, `THEMES_APPEARANCE=dark` (or `light`) sets the
+  app's own appearance, so the window can be looked at both ways without changing the Mac's. Off in normal use.
 - Find My (`Sources/Themes/FindMyReader.swift`, parsing in `ThemesKit/FindMy.swift`): while the mod's "Find My: around
   you" scene is on show (it writes `.themes-findmy-wanted.json`), the app reads the Find My window through the
   accessibility tree every three minutes and writes `.themes-findmy.json` (mode 600) to the settings folder, which

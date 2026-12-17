@@ -55,6 +55,8 @@ struct ThemesApp: App {
                     NSApp.setActivationPolicy(.accessory)
                 }
         }
+        // no title strip: the sidebar, grid and detail run up under the window's buttons, as System Settings' do
+        .windowStyle(.hiddenTitleBar)
         .defaultSize(width: 1200, height: 780)
         .defaultLaunchBehavior(openAtLaunch ? .presented : .suppressed)
         .restorationBehavior(.disabled)
@@ -69,6 +71,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // A menu-bar app: no Dock icon until the browse window opens. Never activate at launch: a window that takes
         // focus at launch eats whatever the person is typing elsewhere.
         if ProcessInfo.processInfo.environment["THEMES_OPEN"] == "none" { NSApp.setActivationPolicy(.accessory) }
+        // tests only: the app's own appearance, so a run can look at the window dark or light without changing the
+        // person's own setting
+        let env = ProcessInfo.processInfo.environment
+        if env["THEMES_TEST"] != nil, let look = env["THEMES_APPEARANCE"] { NSApp.appearance = NSAppearance(named: look == "dark" ? .darkAqua : .aqua) }
         Self.model?.listenForTests()
     }
 

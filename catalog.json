@@ -741,6 +741,71 @@
       "blurb": "yours · spots split, coral grows"
     },
     {
+      "id": "life-circuits",
+      "name": "Automata: Life: 2-bit ALU",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata life 2 bit alu a of glider guns adding anding oring and xoring as its operation bits change playable full adder three sum carry read at ports to 4 decoder lighting one four lines for each select 1 mux multiplexer passing the data input name subtractor taking number from another borrow all comparator saying whether is greater equal or less",
+      "options": [
+        {
+          "key": "circuit",
+          "title": "Circuit",
+          "default": "alu2",
+          "values": [
+            {
+              "id": "alu2",
+              "name": "2-bit ALU"
+            },
+            {
+              "id": "full",
+              "name": "Full adder"
+            },
+            {
+              "id": "dec2",
+              "name": "2-to-4 decoder"
+            },
+            {
+              "id": "mux4",
+              "name": "4-to-1 mux"
+            },
+            {
+              "id": "sub2",
+              "name": "2-bit subtractor"
+            },
+            {
+              "id": "cmp2",
+              "name": "2-bit comparator"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · a 2-bit ALU of glider guns adding, ANDing, ORing and XORing as its operation bits change"
+    },
+    {
+      "id": "wireworld-computer",
+      "name": "Automata: Wireworld: computer",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata wireworld computer a built from 7 264 cells works out gcd 48 18 6 by euclid s subtraction one electron at time playable",
+      "blurb": "yours · a computer built from 7,264 Wireworld cells works out gcd(48, 18) = 6 by Euclid's subtraction, one electron at a time"
+    },
+    {
       "id": "circuits-gates",
       "name": "Circuits: Gates",
       "theme": "Circuits",
@@ -933,7 +998,40 @@
         "dark"
       ],
       "tags": [],
-      "find": "circuits pipeline a five stage risc v running loop over an array load use hazard stalling cycle values forwarded back to ex and taken branch squashing two instructions",
+      "find": "circuits pipeline a five stage risc v running loop over an array load use hazard stalling cycle values forwarded back to ex and taken branch squashing two instructions gcd the euclid s algorithm on 48 18 each remainder by repeated subtraction since rv32i cannot divide until it stores 6 ebreak halts fibonacci storing first ten numbers sum straight as adds last primes sieve of eratosthenes below 30 crossing out multiples 2 3 5 in byte listing finds factorial computing 120 four multiplications shift add has no multiply partial products sort insertion sorting 4 1 memory compare for its larger words up key drops into place",
+      "options": [
+        {
+          "key": "program",
+          "title": "Program",
+          "default": "sum",
+          "values": [
+            {
+              "id": "sum",
+              "name": "Sum an array"
+            },
+            {
+              "id": "gcd",
+              "name": "GCD"
+            },
+            {
+              "id": "fibonacci",
+              "name": "Fibonacci"
+            },
+            {
+              "id": "primes",
+              "name": "Primes"
+            },
+            {
+              "id": "factorial",
+              "name": "Factorial"
+            },
+            {
+              "id": "sort",
+              "name": "Sort"
+            }
+          ]
+        }
+      ],
       "blurb": "yours · a five-stage RISC-V pipeline running a loop over an array, a load-use hazard stalling a cycle, values forwarded back to EX and a taken branch squashing two instructions"
     },
     {
@@ -1049,6 +1147,49 @@
       "blurb": "yours · naive recursion grows the call tree of fib(6) call by call, repeats lit alike, while a bottom-up table gets the same number in seven steps"
     },
     {
+      "id": "turing-machine",
+      "name": "Turing complete: Turing machine",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete machine a s head gliding along tape of unary ones pairing them off as x and y by its rule table until euclid repeated subtraction leaves gcd 16 6 2 fibonacci adding binary numbers on two tracks the carry kept in state eight rounds that leave first ten 0 to 34 primes running sieve eratosthenes ruler p cells long slides down crossing out each multiple foot lands below 30 are marked factorial computing 5 120 with n b into once for one factor then copying back sort insertion sorting 4 1 3 digit cell key carried swapped up past larger reads",
+      "options": [
+        {
+          "key": "program",
+          "title": "Program",
+          "default": "gcd",
+          "values": [
+            {
+              "id": "gcd",
+              "name": "GCD"
+            },
+            {
+              "id": "fibonacci",
+              "name": "Fibonacci"
+            },
+            {
+              "id": "primes",
+              "name": "Primes"
+            },
+            {
+              "id": "factorial",
+              "name": "Factorial"
+            },
+            {
+              "id": "sort",
+              "name": "Sort"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · a Turing machine's head gliding along a tape of unary ones, pairing them off as x and y by its rule table until Euclid's repeated subtraction leaves gcd(16, 6) = 2"
+    },
+    {
       "id": "turing-brainfuck",
       "name": "Turing complete: Brainfuck",
       "theme": "Turing complete",
@@ -1059,7 +1200,40 @@
         "dark"
       ],
       "tags": [],
-      "find": "turing complete brainfuck a hello world in eight commands runs on its tape the pointer jumping between matched brackets and letters printing one by",
+      "find": "turing complete brainfuck a hello world in eight commands runs on its tape the pointer jumping between matched brackets and letters printing one by gcd compiled program finds 48 18 6 euclid s remainder form source line running lit above code it to fibonacci prints first ten numbers as decimal digits dividing each find them primes tests every number below 30 trial division third of million steps run fast factorial multiplies way 5 120 repeated addition digit sort an insertion with loops unrolled 2 4 1 3 swapping cells until",
+      "options": [
+        {
+          "key": "program",
+          "title": "Program",
+          "default": "hello",
+          "values": [
+            {
+              "id": "hello",
+              "name": "Hello world"
+            },
+            {
+              "id": "gcd",
+              "name": "GCD"
+            },
+            {
+              "id": "fibonacci",
+              "name": "Fibonacci"
+            },
+            {
+              "id": "primes",
+              "name": "Primes"
+            },
+            {
+              "id": "factorial",
+              "name": "Factorial"
+            },
+            {
+              "id": "sort",
+              "name": "Sort"
+            }
+          ]
+        }
+      ],
       "blurb": "yours · a hello world in eight commands runs on its tape, the pointer jumping between matched brackets and the letters printing one by one"
     },
     {
@@ -1073,7 +1247,40 @@
         "dark"
       ],
       "tags": [],
-      "find": "turing complete subleq the one instruction computer multiplies 3 by 4 subtract and jump if result is zero or less",
+      "find": "turing complete subleq the one instruction computer multiplies 3 by 4 subtract and jump if result is zero or less gcd finds 48 18 6 repeated subtraction only thing it can do fibonacci adds subtracting twice prints first ten numbers two a pass through its output port primes tests each number below 30 divisors away thousands of instructions run fast between factorial computes 5 120 multiplication loop additions addition subtractions sort insertion sorts 2 1 writing array addresses into own before running them",
+      "options": [
+        {
+          "key": "program",
+          "title": "Program",
+          "default": "multiply",
+          "values": [
+            {
+              "id": "multiply",
+              "name": "3 × 4"
+            },
+            {
+              "id": "gcd",
+              "name": "GCD"
+            },
+            {
+              "id": "fibonacci",
+              "name": "Fibonacci"
+            },
+            {
+              "id": "primes",
+              "name": "Primes"
+            },
+            {
+              "id": "factorial",
+              "name": "Factorial"
+            },
+            {
+              "id": "sort",
+              "name": "Sort"
+            }
+          ]
+        }
+      ],
       "blurb": "yours · the one-instruction computer multiplies 3 by 4: subtract, and jump if the result is zero or less"
     },
     {
@@ -1087,7 +1294,36 @@
         "dark"
       ],
       "tags": [],
-      "find": "turing complete scheme factorial 5 by the substitution model expression grows as calls expand and shrinks their values come back",
+      "find": "turing complete scheme factorial 5 by the substitution model expression grows as calls expand and shrinks their values come back gcd 48 18 an iterative process whose stays short while remainders fall to 6 fibonacci fibs 0 1 10 gathers first ten numbers in accumulator one environment frame a call primes trial division counts down from 29 consing each prime onto until list reads 2 sort insertion on 4 3 isort pile up then insert threads number into sorted",
+      "options": [
+        {
+          "key": "program",
+          "title": "Program",
+          "default": "factorial",
+          "values": [
+            {
+              "id": "factorial",
+              "name": "Factorial"
+            },
+            {
+              "id": "gcd",
+              "name": "GCD"
+            },
+            {
+              "id": "fibonacci",
+              "name": "Fibonacci"
+            },
+            {
+              "id": "primes",
+              "name": "Primes"
+            },
+            {
+              "id": "sort",
+              "name": "Sort"
+            }
+          ]
+        }
+      ],
       "blurb": "yours · (factorial 5) by the substitution model: the expression grows as calls expand and shrinks as their values come back"
     },
     {
@@ -1101,7 +1337,40 @@
         "dark"
       ],
       "tags": [],
-      "find": "turing complete lambda calculus plus 2 3 in church numerals one beta reduction at a time down to 5 its tromp diagram redrawn beside the text",
+      "find": "turing complete lambda calculus plus 2 3 in church numerals one beta reduction at a time down to 5 its tromp diagram redrawn beside the text gcd 6 4 pure pair of stepped by repeated subtraction reduced call value fibonacci first six numbers as list built stepping times through primes below 10 trial division thousands reductions shown states short enough read factorial three each step and arithmetic carried out sort insertion 1 folding insert over itself",
+      "options": [
+        {
+          "key": "program",
+          "title": "Program",
+          "default": "plus",
+          "values": [
+            {
+              "id": "plus",
+              "name": "PLUS 2 3"
+            },
+            {
+              "id": "gcd",
+              "name": "GCD"
+            },
+            {
+              "id": "fibonacci",
+              "name": "Fibonacci"
+            },
+            {
+              "id": "primes",
+              "name": "Primes"
+            },
+            {
+              "id": "factorial",
+              "name": "Factorial"
+            },
+            {
+              "id": "sort",
+              "name": "Sort"
+            }
+          ]
+        }
+      ],
       "blurb": "yours · PLUS 2 3 in Church numerals, one beta reduction at a time down to 5, its Tromp diagram redrawn beside the text"
     },
     {
@@ -1201,6 +1470,104 @@
       "tags": [],
       "find": "machine learning learns to balance a cart pole controller by the cross entropy method its first runs drop within second later ones last few seconds balances all 500 steps while episode lengths climb beside it",
       "blurb": "yours · a cart-pole controller learns by the cross-entropy method: its first runs drop the pole within a second, later ones last a few seconds, the last balances all 500 steps while the episode lengths climb beside it"
+    },
+    {
+      "id": "diffusion-average",
+      "name": "Diffusion: Flow matching",
+      "theme": "Diffusion",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diffusion flow matching noise draws travel to a three mode target along straight lines that cross hundreds of times while the same moved by velocity those average never and keep density at every moment",
+      "blurb": "yours · noise draws travel to a three-mode target along straight lines that cross hundreds of times, while the same draws moved by the velocity those lines average to never cross and keep the same density at every moment"
+    },
+    {
+      "id": "diffusion-field",
+      "name": "Diffusion: Velocity field",
+      "theme": "Diffusion",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diffusion velocity field a cloud of noise draws flows onto five clusters carried by the averaged drawn as strokes that turn time runs beside same paths in space and",
+      "blurb": "yours · a cloud of noise draws flows onto five clusters, carried by the averaged velocity field drawn as strokes that turn as time runs, beside the same paths drawn in space and time"
+    },
+    {
+      "id": "diffusion-reverse",
+      "name": "Diffusion: Reverse SDE and ODE",
+      "theme": "Diffusion",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diffusion reverse sde and ode the same noise draws are denoised two ways by whose paths jitter cross probability flow glide both land in three modes data s proportions",
+      "blurb": "yours · the same noise draws are denoised two ways, by the reverse SDE whose paths jitter and cross and by the probability-flow ODE whose paths glide, and both land in three modes in the data's proportions"
+    },
+    {
+      "id": "diffusion-steps",
+      "name": "Diffusion: Few steps",
+      "theme": "Diffusion",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diffusion few steps noise is carried to five clusters in one two four and eight euler that cut the corners of curved flow then by a map jump while second view shows where samples land how far they miss",
+      "blurb": "yours · noise is carried to five clusters in one, two, four and eight Euler steps that cut the corners of the curved flow, then by a flow map in one jump, while a second view shows where the samples land and how far they miss"
+    },
+    {
+      "id": "diffusion-guidance",
+      "name": "Diffusion: Classifier-free guidance",
+      "theme": "Diffusion",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diffusion classifier free guidance at scales 0 1 3 and 6 pulls draws headed for five clusters onto one then past its center narrowing them beside the guided velocity field that carries",
+      "blurb": "yours · classifier-free guidance at scales 0, 1, 3 and 6 pulls draws headed for five clusters onto one, then past its center, narrowing them, beside the guided velocity field that carries them"
+    },
+    {
+      "id": "diffusion-bridge",
+      "name": "Diffusion: Schrödinger bridge",
+      "theme": "Diffusion",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diffusion schrödinger bridge noise draws travel to data along brownian bridges whose pairing comes from entropic optimal transport and as the temperature falls 4 0 01 long wandering paths become short straight ones while coupling sharpens onto its diagonal",
+      "blurb": "yours · noise draws travel to data draws along Brownian bridges whose pairing comes from entropic optimal transport, and as the temperature falls from 4 to 0.01 the long wandering paths become short straight ones while the coupling sharpens onto its diagonal"
+    },
+    {
+      "id": "diffusion-reflow",
+      "name": "Diffusion: Rectified flow",
+      "theme": "Diffusion",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diffusion rectified flow the same noise flows onto five clusters twice along curved paths of learned from random pairs and nearly straight refit on first one made",
+      "blurb": "yours · the same noise flows onto five clusters twice, along the curved paths of the flow learned from random pairs and along the nearly straight paths of the flow refit on the pairs the first one made"
     },
     {
       "id": "wfc-town",
@@ -1610,6 +1977,22 @@
       "blurb": "yours · a small robot pushes word blocks to break and make rules like WALL IS STOP and ROCK IS WIN, solving three levels in the fewest moves a search finds"
     },
     {
+      "id": "puzzles-doubles",
+      "name": "Puzzles: Doubles",
+      "theme": "Puzzles",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "puzzles doubles a four by board of sliding number tiles beside the chat pairs doubling as they meet played lookahead search to 1024 or 2048 until locks playable",
+      "blurb": "yours · a four-by-four board of sliding number tiles beside the chat, pairs doubling as they meet, played by a lookahead search to 1024 or 2048 until the board locks"
+    },
+    {
       "id": "shops-pizza",
       "name": "Shops: Pizza counter",
       "theme": "Shops",
@@ -1928,20 +2311,6 @@
       "blurb": "yours · 2016: Cubs and Cleveland, extra innings"
     },
     {
-      "id": "racing-grand-prix",
-      "name": "Racing: Grand Prix at Monza",
-      "theme": "Racing",
-      "by": "you",
-      "busy": 4,
-      "looks": [
-        "light",
-        "dark"
-      ],
-      "tags": [],
-      "find": "racing grand prix at monza eight open wheel cars race three laps of from a standing start slipstreaming and passing into the chicanes then form grid again",
-      "blurb": "yours · eight open-wheel cars race three laps of Monza from a standing start, slipstreaming and passing into the chicanes, then form the grid again"
-    },
-    {
       "id": "fights-boxing",
       "name": "Fight night: Boxing",
       "theme": "Fight night",
@@ -2233,6 +2602,90 @@
       "tags": [],
       "find": "geometry delaunay triangulation points join a one at time by bowyer and watson every triangle whose circumcircle holds the new point is cut out hole fanned from it until voronoi diagram shows through as its dual",
       "blurb": "yours · points join a triangulation one at a time by Bowyer and Watson: every triangle whose circumcircle holds the new point is cut out and the hole fanned from it, until the Voronoi diagram shows through as its dual"
+    },
+    {
+      "id": "geometry-circumcircle-incircle",
+      "name": "Geometry: Circumcircle and incircle",
+      "theme": "Geometry",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "geometry circumcircle and incircle a triangle slides through acute right obtuse shapes while its perpendicular bisectors keep meeting at the circumcenter angle incenter each center as far from all three corners or sides",
+      "blurb": "yours · a triangle slides through acute, right and obtuse shapes while its perpendicular bisectors keep meeting at the circumcenter and its angle bisectors at the incenter, each center as far from all three corners or sides"
+    },
+    {
+      "id": "geometry-euler-line",
+      "name": "Geometry: Euler line",
+      "theme": "Geometry",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "geometry euler line a triangle turns acute right and obtuse while its circumcenter centroid nine point center orthocenter stay on one the always twice as far from is",
+      "blurb": "yours · a triangle turns acute, right and obtuse while its circumcenter, centroid, nine-point center and orthocenter stay on one line, the orthocenter always twice as far from the centroid as the circumcenter is"
+    },
+    {
+      "id": "geometry-nine-point-circle",
+      "name": "Geometry: Nine-point circle",
+      "theme": "Geometry",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "geometry nine point circle as a triangle changes shape one keeps passing through its three side midpoints the feet of altitudes and points halfway to orthocenter because it is circumcircle shrunk by half toward that",
+      "blurb": "yours · as a triangle changes shape, one circle keeps passing through its three side midpoints, the three feet of its altitudes and the three points halfway to its orthocenter, because it is the circumcircle shrunk by half toward that orthocenter"
+    },
+    {
+      "id": "geometry-feuerbach",
+      "name": "Geometry: Feuerbach's theorem",
+      "theme": "Geometry",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "geometry feuerbach s theorem as a triangle changes shape its nine point circle keeps touching the incircle inside it and three excircles outside at four lit points each touch held close up measured beside",
+      "blurb": "yours · as a triangle changes shape its nine-point circle keeps touching the incircle inside it and the three excircles outside it, at four lit points, each touch held close up and measured beside it"
+    },
+    {
+      "id": "geometry-compass-construction",
+      "name": "Geometry: Compass and straightedge",
+      "theme": "Geometry",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "geometry compass and straightedge a text s constructions drawn stroke by on an acute right angled obtuse triangle crossing arcs give two perpendicular bisectors the circumcircle angle dropped incircle",
+      "blurb": "yours · a geometry text's constructions drawn stroke by stroke on an acute, a right-angled and an obtuse triangle: crossing compass arcs give two perpendicular bisectors and the circumcircle, two angle bisectors and a dropped perpendicular give the incircle"
+    },
+    {
+      "id": "covers-shelf",
+      "name": "Math: Textbook covers",
+      "theme": "Math",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "math textbook covers six take turns in the gutters each drawing its own figure pascal s triangle mod 2 powers of round a circle pentagon built with compass and straightedge family parabolas conics riemann sums",
+      "blurb": "yours · six math textbook covers take turns in the gutters, each drawing its own figure: Pascal's triangle mod 2, the powers of 2 round a circle, a pentagon built with compass and straightedge, a family of parabolas, the conics, and Riemann sums"
     },
     {
       "id": "illusions-lilac-chaser",
@@ -2695,20 +3148,6 @@
       ],
       "find": "table games carrom flick pocket set up again playable",
       "blurb": "yours · flick, pocket, set up again"
-    },
-    {
-      "id": "table-ping-pong",
-      "name": "Table games: Ping pong",
-      "theme": "Table games",
-      "by": "you",
-      "busy": 4,
-      "looks": [
-        "light",
-        "dark"
-      ],
-      "tags": [],
-      "find": "table games ping pong a game of tennis to eleven side on and from above topspin loops dip pushes float serves change every two points end in miss the net or an edge",
-      "blurb": "yours · a game of table tennis to eleven, side on and from above: topspin loops dip, pushes float, serves change every two points, and points end in a miss, the net or an edge"
     },
     {
       "id": "table-beer-pong",
@@ -4113,6 +4552,610 @@
       "of": "cabin",
       "values": {
         "style": "Live weather"
+      }
+    },
+    {
+      "id": "life-circuits-full",
+      "name": "Automata: Life: full adder",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata life full adder a of glider guns adding three bits sum and carry read at its ports playable",
+      "blurb": "yours · a full adder of glider guns adding three bits, sum and carry read at its ports",
+      "of": "life-circuits",
+      "values": {
+        "circuit": "full"
+      }
+    },
+    {
+      "id": "life-circuits-dec2",
+      "name": "Automata: Life: 2-to-4 decoder",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata life 2 to 4 decoder a of glider guns lighting one four lines for each bit select playable",
+      "blurb": "yours · a decoder of glider guns lighting one of four lines for each 2-bit select",
+      "of": "life-circuits",
+      "values": {
+        "circuit": "dec2"
+      }
+    },
+    {
+      "id": "life-circuits-mux4",
+      "name": "Automata: Life: 4-to-1 mux",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata life 4 to 1 mux a multiplexer of glider guns passing the data input its select bits name playable",
+      "blurb": "yours · a multiplexer of glider guns passing the data input its select bits name",
+      "of": "life-circuits",
+      "values": {
+        "circuit": "mux4"
+      }
+    },
+    {
+      "id": "life-circuits-sub2",
+      "name": "Automata: Life: 2-bit subtractor",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata life 2 bit subtractor a of glider guns taking one number from another borrow and all playable",
+      "blurb": "yours · a subtractor of glider guns taking one 2-bit number from another, borrow and all",
+      "of": "life-circuits",
+      "values": {
+        "circuit": "sub2"
+      }
+    },
+    {
+      "id": "life-circuits-cmp2",
+      "name": "Automata: Life: 2-bit comparator",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata life 2 bit comparator a of glider guns saying whether one number is greater equal or less playable",
+      "blurb": "yours · a comparator of glider guns saying whether one 2-bit number is greater, equal or less",
+      "of": "life-circuits",
+      "values": {
+        "circuit": "cmp2"
+      }
+    },
+    {
+      "id": "machine-pipeline-gcd",
+      "name": "Circuits: Pipeline: GCD",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits pipeline gcd the five stage risc v running euclid s algorithm on 48 and 18 each remainder taken by repeated subtraction since rv32i cannot divide until it stores 6 an ebreak halts",
+      "blurb": "yours · the five-stage RISC-V pipeline running Euclid's algorithm on 48 and 18, each remainder taken by repeated subtraction since RV32I cannot divide, until it stores gcd 6 and an ebreak halts it",
+      "of": "machine-pipeline",
+      "values": {
+        "program": "gcd"
+      }
+    },
+    {
+      "id": "machine-pipeline-fibonacci",
+      "name": "Circuits: Pipeline: Fibonacci",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits pipeline fibonacci the five stage risc v storing first ten numbers each sum forwarded straight back to ex as loop adds last two until an ebreak halts it",
+      "blurb": "yours · the five-stage RISC-V pipeline storing the first ten Fibonacci numbers, each sum forwarded straight back to EX as the loop adds the last two, until an ebreak halts it",
+      "of": "machine-pipeline",
+      "values": {
+        "program": "fibonacci"
+      }
+    },
+    {
+      "id": "machine-pipeline-primes",
+      "name": "Circuits: Pipeline: Primes",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits pipeline primes the five stage risc v running sieve of eratosthenes below 30 crossing out multiples 2 3 and 5 in a byte array listing ten it finds",
+      "blurb": "yours · the five-stage RISC-V pipeline running the sieve of Eratosthenes below 30, crossing out multiples of 2, 3 and 5 in a byte array and listing the ten primes it finds",
+      "of": "machine-pipeline",
+      "values": {
+        "program": "primes"
+      }
+    },
+    {
+      "id": "machine-pipeline-factorial",
+      "name": "Circuits: Pipeline: Factorial",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits pipeline factorial the five stage risc v computing 5 120 as four multiplications each a shift and add loop since rv32i has no multiply partial products forwarded back to ex",
+      "blurb": "yours · the five-stage RISC-V pipeline computing 5! = 120 as four multiplications, each a shift-and-add loop since RV32I has no multiply, the partial products forwarded back to EX",
+      "of": "machine-pipeline",
+      "values": {
+        "program": "factorial"
+      }
+    },
+    {
+      "id": "machine-pipeline-sort",
+      "name": "Circuits: Pipeline: Sort",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits pipeline sort the five stage risc v insertion sorting 5 2 4 1 3 in memory each compare stalling a cycle for its load as larger words shift up and key drops into place",
+      "blurb": "yours · the five-stage RISC-V pipeline insertion-sorting 5 2 4 1 3 in memory, each compare stalling a cycle for its load as the larger words shift up and each key drops into place",
+      "of": "machine-pipeline",
+      "values": {
+        "program": "sort"
+      }
+    },
+    {
+      "id": "turing-machine-fibonacci",
+      "name": "Turing complete: Turing machine: Fibonacci",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete machine fibonacci a adding binary numbers on two tracks of its tape the carry kept in state eight rounds that leave first ten 0 to 34",
+      "blurb": "yours · a Turing machine adding binary numbers on two tracks of its tape, the carry kept in its state, eight rounds that leave the first ten Fibonacci numbers, 0 to 34",
+      "of": "turing-machine",
+      "values": {
+        "program": "fibonacci"
+      }
+    },
+    {
+      "id": "turing-machine-primes",
+      "name": "Turing complete: Turing machine: Primes",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete machine primes a running the sieve of eratosthenes on two tracks ruler p cells long slides down tape crossing out each multiple its foot lands until ten below 30 are marked",
+      "blurb": "yours · a Turing machine running the sieve of Eratosthenes on two tracks: a ruler p cells long slides down the tape, crossing out each multiple its foot lands on, until the ten primes below 30 are marked P",
+      "of": "turing-machine",
+      "values": {
+        "program": "primes"
+      }
+    },
+    {
+      "id": "turing-machine-factorial",
+      "name": "Turing complete: Turing machine: Factorial",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete machine factorial a computing 5 120 with n in unary and b binary on two tracks adding into once for each one of the factor then copying back",
+      "blurb": "yours · a Turing machine computing 5! = 120 with n in unary and a and b in binary on two tracks, adding a into b once for each one of the factor, then copying b back into a",
+      "of": "turing-machine",
+      "values": {
+        "program": "factorial"
+      }
+    },
+    {
+      "id": "turing-machine-sort",
+      "name": "Turing complete: Turing machine: Sort",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete machine sort a insertion sorting 5 2 4 1 3 digit to cell the key carried in its state and swapped up past each larger until tape reads",
+      "blurb": "yours · a Turing machine insertion-sorting 5 2 4 1 3 a digit to a cell, the key carried in its state and swapped up past each larger digit until the tape reads 1 2 3 4 5",
+      "of": "turing-machine",
+      "values": {
+        "program": "sort"
+      }
+    },
+    {
+      "id": "turing-brainfuck-gcd",
+      "name": "Turing complete: Brainfuck: GCD",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete brainfuck gcd a compiled program finds 48 18 6 by euclid s remainder form the source line running lit above code it to",
+      "blurb": "yours · a compiled Brainfuck program finds gcd(48, 18) = 6 by Euclid's remainder form, the source line running lit above the code it compiled to",
+      "of": "turing-brainfuck",
+      "values": {
+        "program": "gcd"
+      }
+    },
+    {
+      "id": "turing-brainfuck-fibonacci",
+      "name": "Turing complete: Brainfuck: Fibonacci",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete brainfuck fibonacci compiled prints the first ten numbers as decimal digits dividing each by on its tape to find them",
+      "blurb": "yours · compiled Brainfuck prints the first ten Fibonacci numbers as decimal digits, dividing each by ten on its tape to find them",
+      "of": "turing-brainfuck",
+      "values": {
+        "program": "fibonacci"
+      }
+    },
+    {
+      "id": "turing-brainfuck-primes",
+      "name": "Turing complete: Brainfuck: Primes",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete brainfuck primes compiled tests every number below 30 by trial division and prints the a third of million steps run fast between",
+      "blurb": "yours · compiled Brainfuck tests every number below 30 by trial division and prints the primes, a third of a million steps run fast between prints",
+      "of": "turing-brainfuck",
+      "values": {
+        "program": "primes"
+      }
+    },
+    {
+      "id": "turing-brainfuck-factorial",
+      "name": "Turing complete: Brainfuck: Factorial",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete brainfuck factorial compiled multiplies its way to 5 120 by repeated addition and prints it digit",
+      "blurb": "yours · compiled Brainfuck multiplies its way to 5! = 120 by repeated addition and prints it digit by digit",
+      "of": "turing-brainfuck",
+      "values": {
+        "program": "factorial"
+      }
+    },
+    {
+      "id": "turing-brainfuck-sort",
+      "name": "Turing complete: Brainfuck: Sort",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete brainfuck sort compiled runs an insertion with its loops unrolled on 5 2 4 1 3 swapping tape cells until it prints",
+      "blurb": "yours · compiled Brainfuck runs an insertion sort with its loops unrolled on 5 2 4 1 3, swapping tape cells until it prints 1 2 3 4 5",
+      "of": "turing-brainfuck",
+      "values": {
+        "program": "sort"
+      }
+    },
+    {
+      "id": "turing-subleq-gcd",
+      "name": "Turing complete: Subleq: GCD",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete subleq gcd the one instruction computer finds 48 18 6 by repeated subtraction only thing it can do",
+      "blurb": "yours · the one-instruction computer finds gcd(48, 18) = 6 by repeated subtraction, the only thing it can do",
+      "of": "turing-subleq",
+      "values": {
+        "program": "gcd"
+      }
+    },
+    {
+      "id": "turing-subleq-fibonacci",
+      "name": "Turing complete: Subleq: Fibonacci",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete subleq fibonacci adds by subtracting twice and prints the first ten numbers two a pass through its output port",
+      "blurb": "yours · Subleq adds by subtracting twice and prints the first ten Fibonacci numbers, two a pass, through its output port",
+      "of": "turing-subleq",
+      "values": {
+        "program": "fibonacci"
+      }
+    },
+    {
+      "id": "turing-subleq-primes",
+      "name": "Turing complete: Subleq: Primes",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete subleq primes tests each number below 30 by subtracting divisors away and prints the thousands of instructions run fast between",
+      "blurb": "yours · Subleq tests each number below 30 by subtracting divisors away and prints the primes, thousands of instructions run fast between prints",
+      "of": "turing-subleq",
+      "values": {
+        "program": "primes"
+      }
+    },
+    {
+      "id": "turing-subleq-factorial",
+      "name": "Turing complete: Subleq: Factorial",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete subleq factorial computes 5 120 each multiplication a loop of additions and addition two subtractions",
+      "blurb": "yours · Subleq computes 5! = 120, each multiplication a loop of additions and each addition two subtractions",
+      "of": "turing-subleq",
+      "values": {
+        "program": "factorial"
+      }
+    },
+    {
+      "id": "turing-subleq-sort",
+      "name": "Turing complete: Subleq: Sort",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete subleq sort insertion sorts 5 2 4 1 3 by writing array addresses into its own instructions before running them",
+      "blurb": "yours · Subleq insertion-sorts 5 2 4 1 3 by writing array addresses into its own instructions before running them",
+      "of": "turing-subleq",
+      "values": {
+        "program": "sort"
+      }
+    },
+    {
+      "id": "turing-scheme-gcd",
+      "name": "Turing complete: Scheme: GCD",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete scheme gcd 48 18 by the substitution model an iterative process whose expression stays short while remainders fall to 6",
+      "blurb": "yours · (gcd 48 18) by the substitution model: an iterative process whose expression stays short while the remainders fall to 6",
+      "of": "turing-scheme",
+      "values": {
+        "program": "gcd"
+      }
+    },
+    {
+      "id": "turing-scheme-fibonacci",
+      "name": "Turing complete: Scheme: Fibonacci",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete scheme fibonacci fibs 0 1 10 gathers the first ten numbers in an accumulator one environment frame a call",
+      "blurb": "yours · (fibs 0 1 10 '()) gathers the first ten Fibonacci numbers in an accumulator, one environment frame a call",
+      "of": "turing-scheme",
+      "values": {
+        "program": "fibonacci"
+      }
+    },
+    {
+      "id": "turing-scheme-primes",
+      "name": "Turing complete: Scheme: Primes",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete scheme primes trial division counts down from 29 consing each prime onto an accumulator until the list reads 2 to",
+      "blurb": "yours · trial division counts down from 29, consing each prime onto an accumulator until the list reads 2 to 29",
+      "of": "turing-scheme",
+      "values": {
+        "program": "primes"
+      }
+    },
+    {
+      "id": "turing-scheme-sort",
+      "name": "Turing complete: Scheme: Sort",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete scheme sort insertion on 5 2 4 1 3 the calls to isort pile up then each insert threads a number into sorted list",
+      "blurb": "yours · insertion sort on '(5 2 4 1 3): the calls to isort pile up, then each insert threads a number into the sorted list",
+      "of": "turing-scheme",
+      "values": {
+        "program": "sort"
+      }
+    },
+    {
+      "id": "turing-lambda-gcd",
+      "name": "Turing complete: Lambda calculus: GCD",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete lambda calculus gcd 6 4 2 in pure a pair of church numerals stepped by repeated subtraction reduced call value",
+      "blurb": "yours · GCD 6 4 = 2 in pure lambda calculus: a pair of Church numerals stepped by repeated subtraction, reduced by call by value",
+      "of": "turing-lambda",
+      "values": {
+        "program": "gcd"
+      }
+    },
+    {
+      "id": "turing-lambda-fibonacci",
+      "name": "Turing complete: Lambda calculus: Fibonacci",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete lambda calculus fibonacci the first six numbers as a church list built by stepping pair times through beta reduction",
+      "blurb": "yours · the first six Fibonacci numbers as a Church list, built by stepping a pair six times through beta reduction",
+      "of": "turing-lambda",
+      "values": {
+        "program": "fibonacci"
+      }
+    },
+    {
+      "id": "turing-lambda-primes",
+      "name": "Turing complete: Lambda calculus: Primes",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete lambda calculus primes the below 10 by trial division in pure thousands of beta reductions shown at states short enough to read",
+      "blurb": "yours · the primes below 10 by trial division in pure lambda calculus, thousands of beta reductions shown at the states short enough to read",
+      "of": "turing-lambda",
+      "values": {
+        "program": "primes"
+      }
+    },
+    {
+      "id": "turing-lambda-factorial",
+      "name": "Turing complete: Lambda calculus: Factorial",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete lambda calculus factorial 3 6 in church numerals a pair stepped three times each step and its arithmetic carried out by beta reduction",
+      "blurb": "yours · 3! = 6 in Church numerals: a pair stepped three times, each STEP and its arithmetic carried out by beta reduction",
+      "of": "turing-lambda",
+      "values": {
+        "program": "factorial"
+      }
+    },
+    {
+      "id": "turing-lambda-sort",
+      "name": "Turing complete: Lambda calculus: Sort",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete lambda calculus sort insertion of 3 1 2 in pure the church list folding insert over itself down to",
+      "blurb": "yours · insertion sort of [3, 1, 2] in pure lambda calculus, the Church list folding INSERT over itself down to [1, 2, 3]",
+      "of": "turing-lambda",
+      "values": {
+        "program": "sort"
       }
     },
     {

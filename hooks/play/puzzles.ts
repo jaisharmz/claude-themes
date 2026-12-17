@@ -22,8 +22,9 @@ export function freshSeed(): number {
   return ((mixed ^ (mixed >>> 16)) >>> 0) % 2 ** 31
 }
 
-// The two puzzles of the puzzles backdrop (src/themes/puzzles.ts), played by
-// hand, in its palette, light or dark with the window.
+// The three puzzles of the puzzles backdrops (src/themes/puzzles.ts and
+// src/themes/doubles.ts), played by hand, in their palette, light or dark with
+// the window.
 //
 // Wells: falling four-square blocks in the backdrop's tall well, eight across.
 // It scores the way the backdrop's rounds are won: lines, more for several at
@@ -34,11 +35,19 @@ export function freshSeed(): number {
 // backdrop's fields do. A click opens a square, a right click or `f` flags one,
 // and opening a number whose flags are all down opens its other neighbours.
 //
+// Doubles: sliding number tiles on a board four by four, in the backdrop's
+// glazed clay. An arrow (or WASD, or a click toward a side) slides every tile
+// that way; two equal tiles that meet become one of twice the value, each tile
+// merging at most once a move, and the merged value is added to the score. A
+// new 2, or one time in ten a 4, lands in an empty cell after every move that
+// changes the board. Making a 2048 is cheered and the game goes on; it ends
+// when no move changes the board. `n` or `r` deals a new board.
+//
 // Drawn in text cells: a top row (the game, its score, its best), the board,
 // and a hint row of keys. A clock runs only while something moves.
 
-type GameId = "wells" | "mines"
-const GAMES: readonly GameId[] = ["wells", "mines"]
+type GameId = "wells" | "mines" | "doubles"
+const GAMES: readonly GameId[] = ["wells", "mines", "doubles"]
 
 const MIN_COLUMNS = 24
 const MIN_ROWS = 10
@@ -54,10 +63,12 @@ type State = {
   w: number
   h: number
   paused: boolean
-  // The best score in the well, and the best time on each size of field.
-  best: { wells: number; mines: number[] }
+  // The best score in the well, the best time on each size of field, and the
+  // best score at doubles (absent in a state kept from before doubles).
+  best: { wells: number; mines: number[]; doubles?: number }
   wells?: Wells
   mines?: Mines
+  doubles?: Doubles
   // The field size mines starts on next: 0 small, 1 medium, 2 large.
   size: number
   // Counts redraws, so every setState hands over a new object.
@@ -392,6 +403,11 @@ type Palette = {
   gold: string
   onGold: string
   digits: readonly string[]
+  // Doubles: an empty cell, then each tile 2 to 8192 and the number on it,
+  // the glazes of src/themes/doubles.ts.
+  socket: string
+  tiles: readonly string[]
+  numbers: readonly string[]
 }
 
 const LIGHT: Palette = {
@@ -412,6 +428,9 @@ const LIGHT: Palette = {
   gold: "#d9a441",
   onGold: "#4a4339",
   digits: ["", "#5d8f68", "#4f78a6", "#bf6a4c", "#8a63a0", "#a5753a", "#3d8c87", "#5d5850", "#8c857a"],
+  socket: "#e2d9c8",
+  tiles: ["#dfe6d5", "#d0e3df", "#93b580", "#5e9f98", "#5a78a8", "#8f6f9f", "#c57a8c", "#c4694e", "#d3a13f", "#2f7468", "#3a332d", "#5b3f6b", "#22344d"],
+  numbers: ["#5c7650", "#3e736e", "#fbf8f1", "#fbf8f1", "#fbf8f1", "#fbf8f1", "#fbf8f1", "#fbf8f1", "#fffaf0", "#f3dc9e", "#e9bf5f", "#f0d48a", "#f0d48a"],
 }
 
 const DARK: Palette = {
@@ -432,6 +451,9 @@ const DARK: Palette = {
   gold: "#e9bf5f",
   onGold: "#16181d",
   digits: ["", "#8fc29a", "#86a8d8", "#e88f70", "#b796cc", "#d6a565", "#6cc0b9", "#c9c2b5", "#9a948a"],
+  socket: "#252932",
+  tiles: ["#2c3a2b", "#243a3b", "#9cc088", "#6dbdb5", "#839fd2", "#b597c4", "#e39bad", "#e0896b", "#e9bf5f", "#5fb89f", "#f1e6cc", "#d9c2e6", "#c4d4ee"],
+  numbers: ["#b7d2a9", "#a6d5cf", "#17191e", "#17191e", "#17191e", "#17191e", "#17191e", "#17191e", "#17191e", "#10221d", "#7a5413", "#3c2747", "#1c2a40"],
 }
 
 // A line across the board's middle, for "a key starts" and "game over".
@@ -865,6 +887,160 @@ function minesKey(st: State, m: Mines, key: string, rnd: () => number): boolean 
   return true
 }
 
+// ---------- Doubles ----------
+
+// Sixteen exponents row by row from the top left (0 an empty cell, n a tile
+// of 2^n), the score, and the last move as it is drawn: the board before it,
+// where each tile went, and the new tile, for a few frames of sliding.
+type Glide = { before: number[]; steps: Step[]; spawn: number; frame: number }
+type Step = { from: number; to: number; absorbed: boolean }
+type Doubles = {
+  board: number[]
+  score: number
+  moves: number
+  phase: "ready" | "play" | "over"
+  // A 2048 made: cheered until the next move, then the game goes on.
+  won: boolean
+  cheer: boolean
+  glide?: Glide
+}
+
+const UP = 0
+const RIGHT = 1
+const DOWN = 2
+const LEFT = 3
+const WIN = 11
+const GLIDE_MS = 40
+// Frames of sliding, then of the new tile growing in.
+const SLIDE_FRAMES = 3
+const GROW_FRAMES = 1
+
+// The cells of each line in a direction, from the side the tiles slide toward.
+function lineCells(direction: number, line: number): number[] {
+  return [0, 1, 2, 3].map(place => {
+    if (direction === UP) return place * 4 + line
+    if (direction === DOWN) return (3 - place) * 4 + line
+    if (direction === LEFT) return line * 4 + place
+    return line * 4 + 3 - place
+  })
+}
+
+// One move: where each tile goes and the board after. A tile merges with the
+// one ahead of it if they match and that one has not merged this move.
+function slideTiles(board: readonly number[], direction: number): { board: number[]; gained: number; steps: Step[] } {
+  const next = new Array<number>(16).fill(0)
+  const steps: Step[] = []
+  let gained = 0
+  for (let line = 0; line < 4; line++) {
+    const cells = lineCells(direction, line)
+    let place = 0
+    let open = -1
+    for (const cell of cells) {
+      const rank = board[cell] ?? 0
+      if (rank === 0) continue
+      const openCell = open >= 0 ? (cells[open] ?? -1) : -1
+      if (openCell >= 0 && next[openCell] === rank) {
+        next[openCell] = rank + 1
+        gained += 2 ** (rank + 1)
+        steps.push({ from: cell, to: openCell, absorbed: true })
+        open = -1
+      } else {
+        const target = cells[place] ?? 0
+        next[target] = rank
+        steps.push({ from: cell, to: target, absorbed: false })
+        open = place
+        place++
+      }
+    }
+  }
+  return { board: next, gained, steps }
+}
+
+const canSlide = (board: readonly number[]) => [UP, RIGHT, DOWN, LEFT].some(direction => slideTiles(board, direction).steps.some(each => each.from !== each.to))
+
+// A new tile in an empty cell: a 2, or one time in ten a 4. Its cell, or -1.
+function dropTile(board: number[], rnd: () => number): number {
+  const empty: number[] = []
+  board.forEach((rank, cell) => (rank === 0 ? empty.push(cell) : undefined))
+  if (empty.length === 0) return -1
+  const cell = empty[Math.floor(rnd() * empty.length)] ?? 0
+  board[cell] = rnd() < 0.9 ? 1 : 2
+  return cell
+}
+
+// A board to start from, as `props.start` may hand it: sixteen tile values
+// (0 empty, else 2, 4, 8 ...) row by row, and the score so far.
+type DoublesStart = { board: number[]; score: number }
+
+function doublesStart(start: JsonValue | undefined): DoublesStart | undefined {
+  if (start === null || typeof start !== "object" || Array.isArray(start)) return undefined
+  const board = (start as { board?: unknown }).board
+  if (!Array.isArray(board) || board.length !== 16) return undefined
+  const ranks = board.map(value => (typeof value === "number" && value >= 2 ? clamp(Math.round(Math.log2(value)), 1, 17) : 0))
+  const score = (start as { score?: unknown }).score
+  return { board: ranks, score: typeof score === "number" && score >= 0 ? Math.floor(score) : 0 }
+}
+
+function newDoubles(rnd: () => number, start?: DoublesStart): Doubles {
+  const board = start ? [...start.board] : new Array<number>(16).fill(0)
+  if (!start) {
+    dropTile(board, rnd)
+    dropTile(board, rnd)
+  }
+  const d: Doubles = { board, score: start?.score ?? 0, moves: 0, phase: "ready", won: board.some(rank => rank >= WIN), cheer: false }
+  if (!canSlide(board)) d.phase = "over"
+  return d
+}
+
+// Slides every tile one way. A move that changes nothing is no move: no new
+// tile, no count. True when the board changed.
+function slideDoubles(d: Doubles, direction: number, rnd: () => number): boolean {
+  if (d.phase === "over") return false
+  const played = slideTiles(d.board, direction)
+  if (!played.steps.some(each => each.from !== each.to)) return false
+  const before = d.board
+  const board = played.board
+  const spawn = dropTile(board, rnd)
+  d.board = board
+  d.score += played.gained
+  d.moves++
+  d.phase = canSlide(board) ? "play" : "over"
+  d.cheer = !d.won && board.some(rank => rank >= WIN)
+  if (d.cheer) d.won = true
+  d.glide = { before, steps: played.steps, spawn, frame: 0 }
+  return true
+}
+
+const DIRECTION_KEYS: readonly [Set<string>, number][] = [
+  [new Set(["up", "w", "k"]), UP],
+  [new Set(["right", "d", "l"]), RIGHT],
+  [new Set(["down", "s", "j"]), DOWN],
+  [new Set(["left", "a", "h"]), LEFT],
+]
+
+function doublesKey(st: State, d: Doubles, key: string, rnd: () => number): boolean {
+  // A new board: n or r any time; space or return once the board is locked
+  // (an arrow held from the last move never deals one).
+  if (key === "n" || key === "r" || (d.phase === "over" && PRESS_KEYS.has(key))) {
+    st.doubles = newDoubles(rnd)
+    return true
+  }
+  const direction = DIRECTION_KEYS.find(([keys]) => keys.has(key))?.[1]
+  if (direction === undefined) return false
+  // A key during the slide finishes it first.
+  const hadGlide = d.glide !== undefined
+  d.glide = undefined
+  return slideDoubles(d, direction, rnd) || hadGlide
+}
+
+// One frame of the slide; true while it is still drawing.
+function stepDoubles(d: Doubles): boolean {
+  if (!d.glide) return false
+  d.glide.frame++
+  if (d.glide.frame >= SLIDE_FRAMES + GROW_FRAMES) d.glide = undefined
+  return true
+}
+
 // ---------- Layout ----------
 
 const PANEL = 14
@@ -882,6 +1058,27 @@ function wellPlace(s: State, w: Wells): { left: number; top: number; panel: bool
 // The field's first square.
 function fieldPlace(s: State, m: Mines): { left: number; top: number } {
   return { left: Math.max(0, Math.floor((s.w - 2 * m.cols) / 2)), top: 1 + Math.max(1, Math.floor((s.h - 2 - m.rows) / 2)) }
+}
+
+// The doubles board: each tile's size in cells (a cell is about twice as
+// tall as it is wide, so twice as many across), the gaps between, the frame
+// round it (a gap wide at the sides, and a row above and below where there
+// is room) and its first cell.
+type DoublesPlace = { left: number; top: number; tileW: number; tileH: number; gapW: number; marginY: number; width: number; height: number }
+
+function doublesPlace(s: State): DoublesPlace {
+  const rows = s.h - 2
+  const gapW = s.w >= 44 ? 2 : 1
+  for (let tileH = 5; tileH >= 1; tileH--) {
+    for (const marginY of [1, 0]) {
+      const height = 4 * tileH + 3 + 2 * marginY
+      const tileW = Math.min(2 * tileH + 2, Math.floor((s.w - 5 * gapW) / 4))
+      if (height > rows || tileW < 4) continue
+      const width = 4 * tileW + 5 * gapW
+      return { left: Math.floor((s.w - width) / 2), top: 1 + Math.floor((rows - height) / 2), tileW, tileH, gapW, marginY, width, height }
+    }
+  }
+  return { left: 0, top: 1, tileW: 4, tileH: 1, gapW, marginY: 0, width: 16 + 5 * gapW, height: 7 }
 }
 
 function regionOf(props: JsonValue, surface: Surface): P2 {
@@ -1000,12 +1197,64 @@ function drawMines(c: Canvas, s: State, m: Mines, look: Palette): void {
   else if (m.phase === "won") banner(c, middle, `cleared in ${m.time} s${best > 0 ? ` · best ${best} s` : ""} · r for another`, look)
 }
 
+function drawDoubles(c: Canvas, s: State, d: Doubles, look: Palette): void {
+  const { left, top, tileW, tileH, gapW, marginY, width, height } = doublesPlace(s)
+  // The frame, the well inside it, and a socket for each cell.
+  for (let y = top; y < top + height; y++) {
+    for (let x = left; x < left + width; x++) {
+      const isRim = x < left + gapW || x >= left + width - gapW || y < top + marginY || y >= top + height - marginY
+      put(c, x, y, " ", "", isRim ? look.frame : look.well)
+    }
+  }
+  const cellX = (cell: number) => left + gapW + (cell % 4) * (tileW + gapW)
+  const cellY = (cell: number) => top + marginY + Math.floor(cell / 4) * (tileH + 1)
+  const block = (x: number, y: number, w: number, h: number, bg: string) => {
+    for (let dy = 0; dy < h; dy++) for (let dx = 0; dx < w; dx++) put(c, x + dx, y + dy, " ", "", bg)
+  }
+  // A tile, its value centred on its middle row; `inset` draws it a cell
+  // smaller all round, as it grows in.
+  const tile = (x: number, y: number, rank: number, inset: number) => {
+    const bg = look.tiles[rank - 1] ?? look.strong
+    const shrinkY = tileH >= 3 ? inset : 0
+    block(x + inset, y + shrinkY, tileW - 2 * inset, tileH - 2 * shrinkY, bg)
+    const value = String(2 ** rank)
+    const label = value.length <= tileW - 2 * inset ? value : `2^${rank}`
+    write(c, x + Math.floor((tileW - label.length) / 2), y + Math.floor((tileH - 1) / 2), label.slice(0, tileW), look.numbers[rank - 1] ?? look.ground, bg, true)
+  }
+  for (let cell = 0; cell < 16; cell++) block(cellX(cell), cellY(cell), tileW, tileH, look.socket)
+  const glide = d.glide
+  if (glide && glide.frame < SLIDE_FRAMES) {
+    // Part way: each tile between its cell and where it is going, the ones
+    // being taken in drawn first, under the tiles they slide into.
+    const share = (glide.frame + 1) / (SLIDE_FRAMES + 1)
+    const order = [...glide.steps].sort((a, b) => Number(b.absorbed) - Number(a.absorbed))
+    for (const each of order) {
+      const x = Math.round(cellX(each.from) + (cellX(each.to) - cellX(each.from)) * share)
+      const y = Math.round(cellY(each.from) + (cellY(each.to) - cellY(each.from)) * share)
+      tile(x, y, glide.before[each.from] ?? 1, 0)
+    }
+  } else {
+    for (let cell = 0; cell < 16; cell++) {
+      const rank = d.board[cell] ?? 0
+      if (rank > 0) tile(cellX(cell), cellY(cell), rank, glide !== undefined && cell === glide.spawn ? 1 : 0)
+    }
+  }
+  const middle = top + Math.floor(height / 2)
+  if (d.phase === "over") banner(c, middle, `no moves · ${d.score} points · n deals again`, look)
+  else if (d.cheer) banner(c, middle, `${2 ** WIN} · keep going`, look)
+  else if (d.phase === "ready" && top + height < s.h - 1) {
+    const line = ["an arrow slides every tile · equal tiles double", "arrows slide · equal tiles double", "arrows slide"].find(each => each.length <= s.w)
+    if (line !== undefined) write(c, Math.floor((s.w - line.length) / 2), top + height, line, look.ink)
+  }
+}
+
 const HINTS: Record<GameId, string> = {
   wells: "←→ or mouse · ↑ z turn · ↓ soft · space or click drops · r",
   mines: "click or space opens · right-click or f flags · 1 2 3 size · r",
+  doubles: "arrows or WASD slide · or click toward a side · n new board",
 }
 
-const NAMES: Record<GameId, string> = { wells: " Wells ", mines: " Mines " }
+const NAMES: Record<GameId, string> = { wells: " Wells ", mines: " Mines ", doubles: " Doubles " }
 
 function sizeItems(): { size: number; text: string; x: number }[] {
   let x = NAMES.mines.length + 1
@@ -1028,6 +1277,11 @@ function status(s: State): string[] {
     const left = m.count - flagsDown(m)
     const best = s.best.mines[m.size] ?? 0
     return [`mines ${left}  time ${m.time}${best > 0 ? `  best ${best}` : ""}`, `mines ${left}  time ${m.time}`, `${left}  ${m.time}`]
+  }
+  if (s.game === "doubles" && s.doubles) {
+    const d = s.doubles
+    const best = s.best.doubles ?? 0
+    return [`score ${d.score}  best ${best}  moves ${d.moves}`, `score ${d.score}  best ${best}`, `${d.score}  ${best}`, `${d.score}`]
   }
   return []
 }
@@ -1062,6 +1316,7 @@ function draw(surface: Surface, s: State, dark: boolean): RenderElement {
   topRow(c, s, look)
   if (s.game === "wells" && s.wells) drawWells(c, s, s.wells, look)
   if (s.game === "mines" && s.mines) drawMines(c, s, s.mines, look)
+  if (s.game === "doubles" && s.doubles) drawDoubles(c, s, s.doubles, look)
   write(c, 0, s.h - 1, HINTS[s.game].slice(0, s.w), look.ink, look.frame)
   return render(surface, c, look.ground)
 }
@@ -1073,6 +1328,7 @@ function cadence(s: State, surface: Surface): number {
   if (!surface.isWindowFocused || s.paused || s.w < MIN_COLUMNS || s.h < MIN_ROWS) return 0
   if (s.game === "wells") return s.wells?.phase === "fall" || s.wells?.phase === "clear" ? WELL_TICK : 0
   if (s.game === "mines") return s.mines?.phase === "play" && s.mines.time < 999 ? 1000 : 0
+  if (s.game === "doubles") return s.doubles?.glide ? GLIDE_MS : 0
   return 0
 }
 
@@ -1095,11 +1351,13 @@ function tick(s: State, surface: Surface): boolean {
     s.mines.time = Math.min(999, s.mines.time + 1)
     return true
   }
+  if (s.game === "doubles" && s.doubles) return stepDoubles(s.doubles)
   return false
 }
 
 function keepBest(s: State): void {
   if (s.wells) s.best.wells = Math.max(s.best.wells, s.wells.score)
+  if (s.doubles) s.best.doubles = Math.max(s.best.doubles ?? 0, s.doubles.score)
   const m = s.mines
   if (m?.phase === "won") {
     const best = s.best.mines[m.size] ?? 0
@@ -1126,6 +1384,7 @@ function ensure(s: State, start?: JsonValue): void {
   const rnd = random(s)
   if (s.game === "wells") s.wells ??= newWells(wellRows(s.h), rnd, wellsStart(start))
   if (s.game === "mines") s.mines ??= newMines(s.size, s.w, s.h)
+  if (s.game === "doubles") s.doubles ??= newDoubles(rnd, doublesStart(start))
 }
 
 function onKey(s: State, e: ClientKeyEvent): boolean {
@@ -1144,6 +1403,7 @@ function onKey(s: State, e: ClientKeyEvent): boolean {
   const rnd = random(s)
   if (s.game === "wells" && s.wells) return wellsKey(s, s.wells, e.key, rnd)
   if (s.game === "mines" && s.mines) return minesKey(s, s.mines, e.key, rnd)
+  if (s.game === "doubles" && s.doubles) return doublesKey(s, s.doubles, e.key, rnd)
   return false
 }
 
@@ -1200,12 +1460,31 @@ function minesPointer(s: State, m: Mines, e: ClientPointerEvent, rnd: () => numb
   return press(m, cell, rnd) || moved
 }
 
+// A press on the pane slides the tiles toward its side of the board; on a
+// locked board it deals a new one.
+function doublesPointer(s: State, d: Doubles, e: ClientPointerEvent, rnd: () => number): boolean {
+  if (e.type !== "down") return false
+  if (d.phase === "over") {
+    s.doubles = newDoubles(rnd)
+    return true
+  }
+  const { left, top, width, height } = doublesPlace(s)
+  const x = (e.fine?.x ?? e.x + 0.5) - (left + width / 2)
+  const y = (e.fine?.y ?? e.y + 0.5) - (top + height / 2)
+  // a cell is about twice as tall as it is wide
+  const direction = Math.abs(x) > 2 * Math.abs(y) ? (x > 0 ? RIGHT : LEFT) : y > 0 ? DOWN : UP
+  const hadGlide = d.glide !== undefined
+  d.glide = undefined
+  return slideDoubles(d, direction, rnd) || hadGlide
+}
+
 function onPointer(s: State, e: ClientPointerEvent): boolean {
   if (s.w < MIN_COLUMNS || s.h < MIN_ROWS || s.paused) return false
   ensure(s)
   const rnd = random(s)
   if (s.game === "wells" && s.wells) return wellsPointer(s, s.wells, e, rnd)
   if (s.game === "mines" && s.mines) return minesPointer(s, s.mines, e, rnd)
+  if (s.game === "doubles" && s.doubles) return doublesPointer(s, s.doubles, e, rnd)
   return false
 }
 
@@ -1238,7 +1517,7 @@ const Puzzles: ClientModule<JsonValue, State> = (props, surface) => {
   const [w, h] = regionOf(props, surface)
   let s = surface.state
   if (s === undefined) {
-    s = { game: asked.game, ask: asked.ask, seed: asked.seed ?? freshSeed(), w, h, paused: false, best: { wells: 0, mines: [0, 0, 0] }, size: 0, n: 0 }
+    s = { game: asked.game, ask: asked.ask, seed: asked.seed ?? freshSeed(), w, h, paused: false, best: { wells: 0, mines: [0, 0, 0], doubles: 0 }, size: 0, n: 0 }
     if (w >= MIN_COLUMNS && h >= MIN_ROWS) ensure(s, asked.start)
     surface.onKey(e => act(surface, st => onKey(st, e)))
     surface.onPointer(e => act(surface, st => onPointer(st, e)))
@@ -1253,6 +1532,7 @@ const Puzzles: ClientModule<JsonValue, State> = (props, surface) => {
       next.paused = false
       next.wells = undefined
       next.mines = undefined
+      next.doubles = undefined
       if (w >= MIN_COLUMNS && h >= MIN_ROWS) ensure(next, asked.start)
     }
     next.n++

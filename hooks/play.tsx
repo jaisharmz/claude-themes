@@ -80,6 +80,7 @@ const HOW: Readonly<Record<string, string>> = {
   volley: "aim with the mouse or left and right, click or space fires, down calls the balls back",
   wells: "left and right or the mouse move, up or z turns, down drops a row, space or a click drops it",
   mines: "click opens, right-click or f flags, 1 2 3 pick the size",
+  doubles: "arrows or WASD slide every tile, a click slides toward that side, n deals a new board",
   pizza: "number keys or a click add dough, sauce, cheese and toppings, space bakes and takes it out, c cuts, Enter serves",
   icecream: "1 or 2 picks a cone or a cup, a flavour key starts a scoop and space lifts it, 8 9 0 add toppings, Enter serves",
   liquids: "click a tube, then another, to pour; arrows and Enter work too, u undoes, h hints, n deals the next level",

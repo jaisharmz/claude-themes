@@ -28,12 +28,14 @@ export function freshSeed(): number {
 // - life: Conway's Life on a board of its own size, up to 1,024 cells a side,
 //   seen through a view that zooms (z out, x in) and pans (the arrows, or a
 //   drag once the cells are smaller than a pixel). It opens on the backdrop's
-//   own pieces; g walks the number keys through the stamps and three groups
+//   own pieces; g walks the number keys through the stamps and four groups
 //   of presets: Evolving (methuselahs, a switch engine, soups and crashes),
-//   Shooters (guns, puffers and a gun duel) and Logic (gates, a half adder,
-//   a 2-bit adder and a 2-by-2 multiplier built from glider guns, eaters and
-//   the vanishing crossing, with inputs that switch guns on and off and
-//   outputs read as glider or no glider at labelled ports).
+//   Shooters (guns, puffers and a gun duel), Logic (gates, a half and a full
+//   adder, a 2-bit adder, a 2-by-2 multiplier, a 2-to-4 decoder and a 4-to-1
+//   multiplexer) and Circuits (a 2-bit subtractor, a 2-bit comparator and a
+//   2-bit ALU with four operations), all built from glider guns,
+//   eaters and the vanishing crossing, with inputs that switch guns on and
+//   off and outputs read as glider or no glider at labelled ports.
 // - rule: an elementary automaton of any rule number, grown a row at a time.
 // - wireworld: wire, electron heads and tails, painted, stamped and run.
 // - brain: Brian's Brain, three states that fire, tire and rest.
@@ -748,7 +750,7 @@ type Stroke = { mode: number; x: number; y: number } | { pan: true; from: P2; vi
 
 // What the number keys do now: stamp, load a preset of a group, or switch
 // the inputs of the circuit on the board.
-type KeySet = "stamps" | "evolving" | "shooters" | "logic" | "inputs" | "brushes" | "presets"
+type KeySet = "stamps" | "evolving" | "shooters" | "logic" | "circuits" | "inputs" | "brushes" | "presets"
 
 type Common = {
   // The board in cells; a fitted board is the pane's own size and follows it.
@@ -784,7 +786,7 @@ function common(w: number, h: number, seed: number): Common {
 type Gun = { at: (p: P2) => P2; lead: number; isOn: boolean; isLeaving: boolean }
 type DeviceInput = { label: string; value: number; guns: Gun[]; key: P2; switches?: P2[] }
 type DeviceOutput = { label: string; at: P2; seen: number }
-type Device = { name: string; kind: "gate" | "add" | "mul"; inputs: DeviceInput[]; outputs: DeviceOutput[]; born: number; table: (values: readonly number[]) => Record<string, number> }
+type Device = { name: string; kind: "gate" | "add" | "mul" | "sub" | "cmp" | "mux" | "alu"; inputs: DeviceInput[]; outputs: DeviceOutput[]; born: number; table: (values: readonly number[]) => Record<string, number> }
 
 // The Gosper gun's thirty phases, from generation 120 of its canonical
 // placement (turn 0, firing down and right), each cut to the gun's own cells:
@@ -848,9 +850,14 @@ const GUN_CLEAR_TO = 23
 //
 // Each wire: [0 a column or 1 a row, lane, first index it may cross, the index
 // where its eater stands, the input it carries or -1 for a gun always on].
-// Each port: [label, wire, index where it is read]. Laid out by a search for
-// lane orders that cross exactly the wanted lanes, and checked in Life for
-// every input (tests/play-life.test.ts). An input is a set of guns switched
+// Each port: [label, wire, index where it is read]. The first seven were laid
+// out by a search for lane orders that cross exactly the wanted lanes. The
+// full adder, decoder, multiplexer, subtractor, comparator and ALU were
+// compiled from formulas: each wire is a gun or an input crossed in turn by
+// the wires that switch it off (a AND NOT b AND NOT c), each of those built
+// the same way, packed as a staircase of lanes whose guns, streams and
+// eaters keep three cells apart. All are checked in Life for every input
+// (tests/play-life-*.test.ts). An input is a set of guns switched
 // on and off together: the vanishing crossing cannot copy a signal, so each
 // place an input is used has a gun of its own, as a chip's input pins feed
 // several gates.
@@ -864,6 +871,12 @@ const CIRCUITS: Record<string, CircuitData> = {
   HALF: { size: [302, 252], offset: [36, 85], inputs: ["A", "B"], wires: [[1, 0, -3, 8, 0], [1, 36, -3, 108, 1], [0, 0, -3, 116, -1], [0, 36, 69, 80, 0], [0, 72, 69, 116, 1], [1, 72, 33, 80, -1], [1, 108, -3, 108, -1]], ports: [["S", 6, 86], ["C", 1, 14]] },
   ADD2: { size: [816, 693], offset: [36, 418], inputs: ["A0", "A1", "B0", "B1"], wires: [[1, 144, 177, 260, 1], [0, 180, 141, 152, 3], [1, 216, 105, 260, 3], [0, 108, 213, 224, 1], [0, 252, 141, 260, -1], [0, 0, -3, 116, 1], [1, 0, -3, 8, 3], [0, 72, 69, 116, 3], [1, 72, 69, 80, 1], [1, 108, -3, 296, -1], [1, 36, 141, 224, -1], [0, 144, 33, 44, 0], [0, 216, 33, 116, 2], [0, 36, 177, 260, -1], [1, 180, 33, 44, 0], [1, 252, 33, 296, 2], [0, 288, 105, 288, -1], [1, 138, 373, 384, 0], [1, 174, 373, 456, 2], [0, 376, 135, 182, -1], [1, 30, 409, 420, 1], [1, 102, 409, 420, 3], [0, 412, 27, 182, -1], [1, 66, 337, 348, 1], [1, 210, 337, 456, 3], [0, 340, 63, 218, -1], [0, 448, 171, 254, -1], [1, 246, 445, 484, -1], [1, -160, 157, 168, 0], [1, -124, 157, 168, 2], [0, 160, -163, -44, -1], [0, 196, -91, -80, 0], [0, 232, -91, -44, 2], [1, -88, 193, 240, -1], [1, -52, 157, 268, -1]], ports: [["S1", 16, 266], ["C1", 27, 462], ["S0", 34, 246]] },
   MUL2: { size: [674, 573], offset: [156, 298], inputs: ["A0", "A1", "B0", "B1"], wires: [[1, 0, -3, 8, 1], [1, 72, -3, 224, 2], [0, 0, -3, 80, -1], [0, 72, 33, 44, 0], [0, 144, 33, 80, 3], [1, 36, 69, 152, -1], [1, 108, 33, 44, 0], [1, 180, 33, 224, 3], [0, 36, 105, 188, -1], [0, 108, 141, 152, 1], [0, 180, 141, 188, 2], [1, 144, 105, 188, -1], [0, 216, 69, 224, -1], [1, 216, 213, 252, -1], [1, -84, 67, 78, 1], [1, -48, 67, 178, 3], [0, 70, -87, -40, -1], [0, 106, -123, -112, 0], [0, 142, -123, -40, 2], [1, -120, 103, 150, -1], [1, 30, -153, -142, 0], [1, 66, -153, -106, 1], [0, -150, 27, 74, -1], [1, 102, -117, -70, 2], [0, -114, 63, 110, -1], [1, 138, -81, -42, 3], [0, -78, 99, 146, -1], [1, -90, -33, -22, 0], [1, -54, -33, 6, 2], [0, -30, -93, -46, -1]], ports: [["P1", 13, 230], ["P2", 15, 156], ["P3", 25, -64], ["P0", 28, -16]] },
+  FULL: { size: [421, 352], offset: [206, 108], inputs: ["A", "B", "Cin"], wires: [[1, 0, -31, 8, -1], [0, -14, -83, 8, -1], [1, -14, -31, -6, 2], [0, -28, -45, -6, -1], [1, -28, -85, -20, -1], [0, -42, -45, -20, 1], [1, -42, -45, -34, 0], [0, -82, -45, -20, 0], [1, -42, -85, -74, 1], [1, -80, -59, -6, -1], [0, -28, -83, -72, 2], [0, -42, -137, -72, -1], [1, -94, -59, -34, 1], [0, -56, -97, -86, 0], [1, -134, -59, -34, 0], [0, -56, -137, -126, 1], [1, 176, -31, 8, -1], [0, -14, 37, 184, -1], [1, 162, -31, -6, 1], [0, -28, 145, 170, -1], [1, 148, -31, -20, 2], [1, 108, -31, -6, 0], [0, -28, 91, 116, -1], [1, 94, -31, -20, 2], [1, 54, -31, -6, 0], [0, -28, 37, 62, -1], [1, 40, -31, -20, 1]], ports: [["S", 0, 0], ["Cout", 16, 0]] }, 
+  DEC2: { size: [215, 188], offset: [44, 2], inputs: ["S0", "S1"], wires: [[1, 0, -31, 8, -1], [0, -14, -3, 8, 1], [0, -28, -3, 8, 0], [1, 38, -17, 8, 0], [0, -14, 35, 46, 1], [1, 78, -17, 8, 1], [0, -14, 75, 86, 0], [1, 132, -17, 8, 1], [0, -14, 115, 140, -1], [1, 118, -17, -6, 0]], ports: [["D0", 0, 0], ["D1", 3, 0], ["D2", 5, 0], ["D3", 7, 0]] }, 
+  MUX4: { size: [269, 268], offset: [230, 174], inputs: ["D0", "D1", "D2", "D3", "S0", "S1"], wires: [[1, 0, -17, 8, -1], [0, -14, -175, 8, -1], [1, -14, -71, -6, 3], [0, -28, -31, -6, -1], [1, -28, -31, -20, 4], [0, -68, -31, -6, -1], [1, -28, -71, -60, 5], [1, -69, -67, -6, 2], [0, -28, -86, -61, -1], [1, -83, -31, -20, 5], [0, -64, -72, -61, 4], [1, -120, -67, -6, 1], [0, -28, -137, -112, -1], [1, -134, -31, -20, 4], [0, -64, -123, -112, 5], [1, -172, -45, -6, 0], [0, -28, -175, -164, 4], [0, -42, -175, -164, 5]], ports: [["Y", 0, 0]] }, 
+  SUB2: { size: [433, 420], offset: [98, 56], inputs: ["A0", "A1", "B0", "B1"], wires: [[1, 0, -31, 8, -1], [0, -14, -57, 8, -1], [1, -14, -31, -6, 2], [0, -28, -17, -6, 0], [1, -54, -31, -6, 0], [0, -28, -57, -46, 2], [1, 150, -45, 8, -1], [0, -14, 50, 158, -1], [1, 136, -45, -6, 2], [0, -28, 133, 144, 0], [0, -42, 105, 144, -1], [1, 122, -99, -34, -1], [0, -56, 105, 130, 3], [1, 108, -59, -48, 1], [0, -96, 105, 130, 1], [1, 108, -99, -88, 3], [1, 67, -82, -6, -1], [0, -28, 50, 75, 2], [1, 53, -31, -20, 0], [0, -65, 10, 75, -1], [1, 53, -82, -57, 3], [0, -79, 50, 61, 1], [1, 13, -82, -57, 1], [0, -79, 10, 21, 3], [1, 296, -31, 8, -1], [0, -14, 200, 304, -1], [1, 282, -31, -6, 3], [0, -28, 279, 290, 1], [1, 244, -45, -6, 2], [0, -28, 241, 252, 0], [0, -42, 241, 252, 1], [1, 203, -54, -6, 3], [0, -28, 200, 211, 0], [0, -51, 186, 211, -1], [1, 189, -54, -43, 2]], ports: [["D0", 0, 0], ["D1", 6, 0], ["Bo", 24, 0]] }, 
+  CMP2: { size: [420, 370], offset: [174, 95], inputs: ["A0", "A1", "B0", "B1"], wires: [[1, 0, -31, 8, -1], [0, -14, -96, 8, -1], [1, -14, -31, -6, 1], [0, -28, -17, -6, 3], [1, -52, -45, -6, 0], [0, -28, -55, -44, 2], [0, -42, -55, -44, 3], [1, -93, -54, -6, 1], [0, -28, -96, -85, 2], [0, -51, -110, -85, -1], [1, -107, -54, -43, 0], [1, 68, -111, 8, -1], [0, -14, 37, 76, -1], [1, 54, -71, -6, -1], [0, -28, 37, 62, 2], [1, 40, -31, -20, 0], [0, -68, 37, 62, 0], [1, 40, -71, -60, 2], [0, -108, 37, 76, -1], [1, 54, -165, -100, -1], [0, -122, 37, 62, 3], [1, 40, -125, -114, 1], [0, -162, 37, 62, 1], [1, 40, -165, -154, 3], [1, 207, -31, 8, -1], [0, -14, 111, 215, -1], [1, 193, -31, -6, 3], [0, -28, 190, 201, 1], [1, 155, -45, -6, 2], [0, -28, 152, 163, 0], [0, -42, 152, 163, 1], [1, 114, -54, -6, 3], [0, -28, 111, 122, 0], [0, -51, 97, 122, -1], [1, 100, -54, -43, 2]], ports: [["GT", 0, 0], ["EQ", 11, 0], ["LT", 24, 0]] }, 
+  ALU2: { size: [751, 710], offset: [375, 256], inputs: ["A0", "A1", "B0", "B1", "F0", "F1"], wires: [[1, 0, -45, 8, -1], [0, -14, -257, 8, -1], [1, -14, -45, -6, 2], [0, -28, -17, -6, 4], [0, -42, -17, -6, 0], [1, -54, -45, -6, 0], [0, -28, -57, -46, 4], [0, -42, -57, -46, 2], [1, -95, -54, -6, 2], [0, -28, -98, -87, 0], [0, -51, -112, -87, -1], [1, -109, -54, -43, 5], [1, -149, -54, -6, 0], [0, -28, -152, -141, 2], [0, -51, -166, -141, -1], [1, -163, -54, -43, 5], [1, -200, -94, -6, 0], [0, -28, -203, -192, 4], [0, -51, -217, -192, -1], [1, -214, -54, -43, 5], [0, -91, -217, -192, -1], [1, -214, -94, -83, 2], [1, -254, -94, -6, 0], [0, -28, -257, -246, 5], [0, -51, -271, -246, -1], [1, -268, -54, -43, 4], [0, -91, -271, -246, -1], [1, -268, -94, -83, 2], [1, 337, -17, 8, -1], [0, -14, 127, 345, -1], [1, 323, -94, -6, 1], [0, -28, 320, 331, 5], [0, -51, 306, 331, -1], [1, 309, -54, -43, 4], [0, -91, 306, 331, -1], [1, 309, -94, -83, 3], [1, 268, -92, -6, -1], [0, -28, 265, 276, 4], [0, -51, 251, 276, -1], [1, 254, -54, -43, 5], [0, -89, 237, 276, -1], [1, 254, -92, -81, 3], [1, 240, -92, -81, 1], [1, 208, -122, -6, -1], [0, -28, 191, 216, -1], [1, 194, -31, -20, 4], [0, -68, 191, 216, -1], [1, 194, -71, -60, 5], [0, -105, 151, 216, -1], [1, 194, -122, -97, 3], [0, -119, 191, 202, 1], [1, 154, -122, -97, 1], [0, -119, 151, 162, 3], [1, 130, -59, -6, -1], [0, -28, 127, 138, 4], [0, -42, 127, 138, 5], [0, -56, 33, 138, -1], [1, 116, -110, -48, 0], [0, -70, 99, 124, -1], [1, 102, -73, -62, 2], [0, -107, 85, 124, -1], [1, 102, -164, -99, -1], [0, -121, 85, 110, 3], [1, 88, -124, -113, 1], [0, -161, 85, 110, 1], [1, 88, -164, -153, 3], [1, 50, -138, -48, -1], [0, -70, 33, 58, 0], [1, 36, -87, -62, -1], [0, -84, 33, 44, 2], [0, -121, -7, 58, -1], [1, 36, -138, -113, 3], [0, -135, 33, 44, 1], [1, -4, -138, -113, 1], [0, -135, -7, 4, 3]], ports: [["Y0", 0, 0], ["Y1", 28, 0]] }, 
 }
 
 const LANE_R0 = 32.5
@@ -880,18 +893,21 @@ function wireFrame(wire: readonly number[], ox: number, oy: number): { at: (p: P
   return { at: ([x, y]) => [x + s + ox, 23 - y + 2 * lane - s + oy], lead: (((4 - 4 * s) % 30) + 30) % 30 }
 }
 
-type LogicKind = { key: string; name: string; kind: Device["kind"]; data: string; table: (v: readonly number[]) => Record<string, number> }
+// Each circuit sits in the Logic or the Circuits group of presets.
+type LogicKind = { key: string; name: string; kind: Device["kind"]; group: "logic" | "circuits"; data: string; table: (v: readonly number[]) => Record<string, number> }
 
 const LOGIC: readonly LogicKind[] = [
-  { key: "not", name: "NOT", kind: "gate", data: "NOT", table: ([a = 0]) => ({ NOT: 1 - a }) },
-  { key: "and", name: "AND", kind: "gate", data: "AND", table: ([a = 0, b = 0]) => ({ AND: a & b, NOR: 1 - (a | b) }) },
-  { key: "or", name: "OR", kind: "gate", data: "OR", table: ([a = 0, b = 0]) => ({ OR: a | b }) },
-  { key: "xor", name: "XOR", kind: "gate", data: "XOR", table: ([a = 0, b = 0]) => ({ XOR: a ^ b }) },
-  { key: "half", name: "Half adder", kind: "gate", data: "HALF", table: ([a = 0, b = 0]) => ({ S: a ^ b, C: a & b }) },
+  { key: "not", name: "NOT", kind: "gate", group: "logic", data: "NOT", table: ([a = 0]) => ({ NOT: 1 - a }) },
+  { key: "and", name: "AND", kind: "gate", group: "logic", data: "AND", table: ([a = 0, b = 0]) => ({ AND: a & b, NOR: 1 - (a | b) }) },
+  { key: "or", name: "OR", kind: "gate", group: "logic", data: "OR", table: ([a = 0, b = 0]) => ({ OR: a | b }) },
+  { key: "xor", name: "XOR", kind: "gate", group: "logic", data: "XOR", table: ([a = 0, b = 0]) => ({ XOR: a ^ b }) },
+  { key: "half", name: "Half adder", kind: "gate", group: "logic", data: "HALF", table: ([a = 0, b = 0]) => ({ S: a ^ b, C: a & b }) },
+  { key: "full", name: "Full adder", kind: "gate", group: "logic", data: "FULL", table: ([a = 0, b = 0, c = 0]) => ({ S: a ^ b ^ c, Cout: (a + b + c) >> 1 }) },
   {
     key: "add2",
     name: "2-bit adder",
     kind: "add",
+    group: "logic",
     data: "ADD2",
     table: ([a0 = 0, a1 = 0, b0 = 0, b1 = 0]) => {
       const sum = a0 + 2 * a1 + b0 + 2 * b1
@@ -902,13 +918,75 @@ const LOGIC: readonly LogicKind[] = [
     key: "mul2",
     name: "2x2 multiplier",
     kind: "mul",
+    group: "logic",
     data: "MUL2",
     table: ([a0 = 0, a1 = 0, b0 = 0, b1 = 0]) => {
       const product = (a0 + 2 * a1) * (b0 + 2 * b1)
       return { P0: product & 1, P1: (product >> 1) & 1, P2: (product >> 2) & 1, P3: product >> 3 }
     },
   },
+  {
+    key: "dec2",
+    name: "2-to-4 decoder",
+    kind: "gate",
+    group: "logic",
+    data: "DEC2",
+    table: ([s0 = 0, s1 = 0]) => {
+      const n = s0 + 2 * s1
+      return { D0: n === 0 ? 1 : 0, D1: n === 1 ? 1 : 0, D2: n === 2 ? 1 : 0, D3: n === 3 ? 1 : 0 }
+    },
+  },
+  {
+    key: "mux4",
+    name: "4-to-1 mux",
+    kind: "mux",
+    group: "logic",
+    data: "MUX4",
+    // Y is the data input the select bits name.
+    table: values => ({ Y: values[(values[4] ?? 0) + 2 * (values[5] ?? 0)] ?? 0 }),
+  },
+  {
+    key: "sub2",
+    name: "2-bit subtractor",
+    kind: "sub",
+    group: "circuits",
+    data: "SUB2",
+    // D is A - B in two bits; Bo, the borrow, says it went below zero.
+    table: ([a0 = 0, a1 = 0, b0 = 0, b1 = 0]) => {
+      const difference = a0 + 2 * a1 - (b0 + 2 * b1)
+      return { D0: difference & 1, D1: (difference >> 1) & 1, Bo: difference < 0 ? 1 : 0 }
+    },
+  },
+  {
+    key: "cmp2",
+    name: "2-bit comparator",
+    kind: "cmp",
+    group: "circuits",
+    data: "CMP2",
+    table: ([a0 = 0, a1 = 0, b0 = 0, b1 = 0]) => {
+      const [a, b] = [a0 + 2 * a1, b0 + 2 * b1]
+      return { GT: a > b ? 1 : 0, EQ: a === b ? 1 : 0, LT: a < b ? 1 : 0 }
+    },
+  },
+  {
+    key: "alu2",
+    name: "2-bit ALU",
+    kind: "alu",
+    group: "circuits",
+    data: "ALU2",
+    // F picks the operation: 0 add (the sum's low two bits), 1 AND, 2 OR, 3 XOR.
+    table: ([a0 = 0, a1 = 0, b0 = 0, b1 = 0, f0 = 0, f1 = 0]) => {
+      const y = aluResult(a0 + 2 * a1, b0 + 2 * b1, f0 + 2 * f1)
+      return { Y0: y & 1, Y1: y >> 1 }
+    },
+  },
 ]
+
+// The ALU's four operations, named as its panel shows them.
+const ALU_OPS = ["+", "AND", "OR", "XOR"]
+function aluResult(a: number, b: number, op: number): number {
+  return [(a + b) & 3, a & b, a | b, a ^ b][op] ?? 0
+}
 
 export function logicNames(): string[] {
   return LOGIC.filter(each => CIRCUITS[each.data] !== undefined).map(each => each.key)
@@ -1186,26 +1264,29 @@ const SHOOTERS: readonly Preset[] = [
 ]
 
 // The logic presets load a circuit on a board of its size.
-const LOGIC_PRESETS: readonly Preset[] = LOGIC.filter(each => CIRCUITS[each.data] !== undefined).map(each => {
-  const data = CIRCUITS[each.data] ?? { size: [64, 64] as P2 }
-  return {
-    key: each.key,
-    name: each.name,
-    note: `${data.size[0]}x${data.size[1]}`,
-    size: [Math.min(MAX_BOARD, data.size[0]), Math.min(MAX_BOARD, data.size[1])] as P2,
-    zoom: FIT,
-    speed: 5,
-    put: (world: Life) => {
-      const device = placeCircuit(world.plane, each, 0, 0, world.generation)
-      if (device) world.devices.push(device)
-    },
-  }
-})
+function circuitPresets(group: LogicKind["group"]): readonly Preset[] {
+  return LOGIC.filter(each => each.group === group && CIRCUITS[each.data] !== undefined).map(each => {
+    const data = CIRCUITS[each.data] ?? { size: [64, 64] as P2 }
+    return {
+      key: each.key,
+      name: each.name,
+      note: `${data.size[0]}x${data.size[1]}`,
+      size: [Math.min(MAX_BOARD, data.size[0]), Math.min(MAX_BOARD, data.size[1])] as P2,
+      zoom: FIT,
+      speed: 5,
+      put: (world: Life) => {
+        const device = placeCircuit(world.plane, each, 0, 0, world.generation)
+        if (device) world.devices.push(device)
+      },
+    }
+  })
+}
 
 const GROUPS: Readonly<Record<string, { title: string; presets: readonly Preset[] }>> = {
   evolving: { title: "Evolving", presets: EVOLVING },
   shooters: { title: "Shooters", presets: SHOOTERS },
-  logic: { title: "Logic", presets: LOGIC_PRESETS },
+  logic: { title: "Logic", presets: circuitPresets("logic") },
+  circuits: { title: "Circuits", presets: circuitPresets("circuits") },
 }
 
 export function presetsOf(group: string): readonly { key: string; name: string; note: string }[] {
@@ -1736,7 +1817,7 @@ function electronsOf(cells: Uint8Array): number {
   return count
 }
 
-type Wire = Common & { kind: "wire"; scene: string; cells: Uint8Array; spare: Uint8Array; tick: number; brush: number; pick: number; devices: Device[]; counter: P2[][]; count: number }
+type Wire = Common & { kind: "wire"; scene: string; cells: Uint8Array; spare: Uint8Array; tick: number; brush: number; pick: number; devices: Device[]; counter: P2[][]; count: number; computer?: Computer }
 
 // Two gates found by trying every small pattern between two input wires and
 // an output wire (src/themes/circuits.ts): inputs come in from the left on the
@@ -2013,6 +2094,262 @@ function seedNand(world: Wire): void {
   world.devices.push({ name: "NAND", kind: "gate", inputs, outputs: [{ label: "NAND", at: [out[0] + 10, out[1]], seen: -Infinity }], born: world.tick, table: ([p = 0, q = 0]) => ({ NAND: 1 - (p & q) }) })
 }
 
+// ---------- The GCD computer ----------
+
+// A machine built in Wireworld that works out a greatest common divisor by
+// Euclid's subtraction: a ring holds A and B, a subtractor finds A - B and
+// whether A >= B, and then A takes the difference or the ring swaps A and B,
+// once every 1,080 ticks, until B is 0 and A is the answer. Its design and the
+// checks behind it are in the backdrop's source (wireworld-computer.ts). Here
+// it is the wire as a bitmap and its electrons just after each pair was loaded.
+const COMPUTER = {
+  size: [232, 185] as P2,
+  // the wire, row by row, a bit a cell, in base64
+  wire: [
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////////PwAAAPD///",
+    "////8DAAAAAAAAAAAAAAABAAAAAAAgAAAAEAAAAAAAAAIAAAAAAAAAAAAAAP3//////z8AAADQ////////AwAAAAAAAAAAAAAABQAAAAAAAAAA",
+    "AFAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAA0P///////wMAAAAAAAAAAAAAAAEAAAAAACAAAAAQAAAAAAAAAgAAAAAAAAAAAAAA/f////",
+    "//PwAAAND///////8DAAAAAAAAAAAAAAAFAAAAAAAAAAAAUAAAAAAAAAAAAAAAAAAAAAAAAP3//////z8AAADQ////////AwAAAAAAAAAAAAAA",
+    "AQAAAAAAIAAAABAAAAAAAAACAAAAAAAAAAAAAAD9//////8/AAAA0P///////wMAAAAAAAAAAAAAAAUAAAAAAAAAAABQAAAAAAAAAAAAAAAAAA",
+    "AAAAAA/f//////PwAAAND///////8DAAAAAAAAAAAAAAABAAAAAAAgAAAAEAAAAAAAAAIAAAAAAAAAAAAAAP3//////z8AAADQ////////AwAA",
+    "AAAAAAAAAAAABQAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAA0P///////wMAAAAAAAAAAAAAAAEAAAAAACAAAAAQAAAAAA",
+    "AAAgAAAAAAAAAAAAAA/f//////PwAAAND///////8DAAAAAAAAAAAAAAAFAAAAAAAAAAAAUAAAAAAAAAAAAAAAAAAAAAAAAP3//////z8AAADQ",
+    "////////AwAAAAAAAAAAAAAAAQAAAAAAIAAAABAAAAAAAAACAAAAAAAAAAAAAAD9//////8/AAAA0P///////wMAAAAAAAAAAAAAAAUAAAAAAA",
+    "AAAABQAAAAAAAAAAAAAAAAAAAAAAAA/f//////PwAAAND///////8DAAAAAAAAAAAAAAABAAAAAAAgAAAAEAAAAAAAAAIAAAAAAAAAAAAAAP3/",
+    "/////z8AAADQ////////AwAAAAAAAAAAAAAABQAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAA0P///////wMAAAAAAAAAAA",
+    "AAAAEAAAAAACAAAAAQAAAAAAAAAgAAAAAAAAAAAAAA/f//////PwAAAND///////8DAAAAAAAAAAAAAAAFAAAAAAAAAAAAUAAAAAAAAAAAAAAA",
+    "AAAAAAAAAP3//////z8AAADQ////////AwAAAAAAAAAAAAAAAQAAAAAAIAAAABAAAAAAAAACAAAAAAAAAAAA8P/9//////8/AAD/3////////w",
+    "MAAAAAAAAAAAAQAAQAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAPD//f//////PwAA/9////////8DAAAAAAAAAAAAAAABAAAAAAAgAAAAEAAA",
+    "AAAAAAIAAAAAAAAAAAAAAP///////z8AAADw////////AwAAAAAAAAAAAAAAAAAABAAAAAAAABAAAAAAAAAAAMD///////8PAAAAAAAEAAAAAA",
+    "AAEAAAAAAAAAAAQAAAAAAAAAgAAAAAAAQAAAAAAAAQAAAAAAAAAABA////////DwAAAAAABAAAAAAAABAAAAAAAAAAAEABAAAAAAAAAAAAAAAE",
+    "AAAAAAAAEAAAAAAAAAAAQP///////w8AAAAAAAQAAAAAAAAQAAAAAAAAAABAAAAAAAAACAAAAAAABAAAAAAAABAAAAAAAAAAAED///////8PAA",
+    "AAAAAEAAAAAAAAEAAAAAAAAAAAQAEAAAAAAAAAAAAAAAQAAAAAAAAQAAAAAAAAAABA////////DwAAAAAABAAAAAAAABAAAAAAAAAAAEAAAAAA",
+    "AAAIAAAAAAAEAAAAAAAAEAAAAAAAAAAAQP///////w8AAAAAAAQAAAAAAAAQAAAAAAAAAABAAQAAAAAAAAAAAAAABAAAAAAAABAAAAAAAAAAAE",
+    "D///////8PAAAAAAAEAAAAAAAAEAAAAAAAAAAAQAAAAAAAAAgAAAAAAAQAAAAAAAAQAAAAAAAAAABA////////DwAAAAAABAAAAAAAABAAAAAA",
+    "AAAAAEABAAAAAAAAAAAAAAAEAAAAAAAAEAAAAAAAAAAAQP///////w8AAAAAAAQAAAAAAAAQAAAAAAAAAABAAAAAAAAACAAAAAAABAAAAAAAAB",
+    "AAAAAAAAAAAED///////8PAAAAADgEAAAAAAAAEAAAAAAA/wAAQAEAAAAAAAAAAAAAKAQAAAAAAAAQAABwAACBAABA////////DwAAAAAoBAAA",
+    "AAAAABAAAFAAAIEAAEAAAAAAAAAIAAAAACgEAAAAAAAAEAAAUAAAgQAAQP///////w8AAAAAKA4AAAAAAAAQAABQAACBAABAAQAAAAAAAAAAAA",
+    "AoBAAAAAAAABAAAFAAAIEAAED///////8PAAAA8O/7AAAAAAAAEAAAUP//gQAAQAAAAAAAAAgAAAAQAIAAAAAAAPAfAABQAQCAAABA////////",
+    "DwAAABAAgAAAAAAAEAAAAFD//4EAAEABAAAAAAAAAAAAEACA/////wcQAAAOUAAAgQAAQP///////w8AAAAQAIAAAAAABBAAAArcAwCBAABAAA",
+    "AAAAAACAAAABAAgAAAAAAEEAAACgQCAIEAAED///////8PAAAA8P/L/wcAAAQQAAAKBAIAgQAAQAEAAAAAAAAAAAAAACwABAAABBAAAAoEAgCB",
+    "AABA////////DwAAAAAAHgAEAAAEOMABCgQCAME/AEAAAAAAAAAIAAAAAAAKAAQAAAQQQIF7BAIAgSD8f////////w8AAAAAAB8ADgAA/O9DgU",
+    "AE//9/IAQAAQAAAAAAAAAAAAAABAAEAAAEAEKBQAQCAgAg/H////////8PAAAAAAD84fsAAATwc4/g/wEC/z8AQAAAAAAAAAgAAAAAAAQhgAAA",
+    "BBAQiEAAAAIBAADA////////////AQAABCGAAAAEOBD8PwAAAgEAAAAAAAAAAAAAAAABAAAEIYAAAAQQEAgAAAACAgAAAAAAAAAAAAAAAAEAAD",
+    "4hgAAAvO//BwAAAAIEAAAAAAAAAAAAAAAAAQAAJRG4AACkAAAAAAAAAggAAMD///////8PAAABAAAhD6QAAKQAAAAAAAACEAAAQAAAAAAAAAgA",
+    "AAEAACEAogAApAAAAAAAAAIgAABA////////DwAAAQAA4f/hAACkAAAAAAAAAkAAAEABAAAAAAAAAAABAAABAAAAAOQAAPD///8DgAAAQP////",
+    "///w8AAAEAgAAAAAAABAAAEAAAAAAAAQBAAAAAAAAACAAAAQBQAAAAAAAEAADw//9/AAACAED///////8PAAABAPABAAAAAPz//wEAAEAAAAQA",
+    "QAEAAAAAAAAAAP//3wAAAAAAAAAA8f//fwAACABA////////DwAAAABwAQAAAAD8AMARAAAAAAAQAEAAAAAAAAAIAAAAABABAAAAAAQBQPD//3",
+    "8AACAAQP///////w8AAAAAAAH4////BwJAAAAAQAAAIABAAQAAAAAAAAAAAAAAAQgAAAAEBEDw//9/AAAgAED///////8PAAAAAAABCAAAAAQI",
+    "QBAAAAAAACAAQAAAAAAAAAgAAAAAQAEIAAAABBBA8P//fwAAIABA////////DwAAAAD/AAgAAAAEIEAAAABAAAAgAEABAAAAAAAAAAAAAEEBCA",
+    "AAAARAQPD//38AACAAQP///////w8AAAAAAQEoAAAABIBAEAAAAAAAIABAAAAAAAAACAAAAAABAfD///cHAEHw//8HAAAgAED///////8fAAAA",
+    "QAEBKAAACAAAQgAAAAQAACAAQAEAAAAAAOD/////AAEIAAAcAABEAAAABAAAIABA////////DwAAAEAB/wsAAAgAAEgAAAAEAAAgAEAAAAAAAA",
+    "AIAAAAAAEACgAACAAAcAAAAAQAACAAQP///////w8AAAAAAf8L/H////8HAOD/BwAAIABAAQAAAAAAAAAAAAABAQgEQAEAAAgAIAAAAAAgAED/",
+    "//////8PAAAAAAEBCARAAQAAEAAgAAAAACAAQAAAAAAAAAgAAAD+//8fDkABAAAgACAAAAAAIABA////////DwAAAAIAAAgEQAEAAEAAIAAAAA",
+    "AgAEABAAAAAAAAAAAAAoAD8PvBAQAAgAAgAAAAACAAQP///////w8AAAACgAIAAAEAAAAAASAAAAAAIABAAAAAAAAACAAAAAKAAgAAAQAAAAAC",
+    "IAAAAAAgAED///////8PAAAAAoACAAABAAAAAAQgAAAAACAAQAEAAAAAAAAAAAAC4B7/AQEAAAAACCAAAAAAIABA////////DwAAAAIgEAEBAQ",
+    "AAAAAQIAAAAAAgAEAAAAAAAAAIAAAAAiAQAQEBAAAAACAgAAAAACD8f////////w8AAAACIBABAQEAAAAAQCAAAAAAIAQAAQAAAAAAAAAAAMIh",
+    "EAEBAQAAAACAIAAAAAAg/H////////8PAAAAQqEQAQEBAAAAAAAhAAAAACAAQAAAAAAAAAgAAABCwfcBAQEAAAAAACIAAAAAIADA////////Dw",
+    "AAAEKhBAABAQAAAAAAJAAAAAAgAAAAAAAAAAAAAAAAQiEE/wEBAAAAAAA4AAAAACAAAAAAAAAAAAAAAABCIQQBAAEAAAAAAAAAAAAAIAAAAAAA",
+    "AAAAAAAAAEIhBAEAAQAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAcj+E//8BAAAAAAAAAAAAACAAAAAAAAAAAAAAAAASAAQBAAAAAAAAAAAAAAAAIA",
+    "AAAAAAAAAAAAAAAP6//wAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA",
+    "AAAAIAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+    "AAAAAAAAAAIAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAEABAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAgP//",
+    "////////////////PwAAAAAAAAAAAAAAAABAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP///////z8AAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAAQAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAAAAAAA/f//////PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP3//////z8AAAAAAA",
+    "AAAAAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAACAA",
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAA/f//////PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP3///",
+    "///z8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/f//////PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAgAAAAAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAP3//////z8AAAAAAAAAAAAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAAAAAEAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/f//////PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAAAAAAAAAAP3//////z8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9//////8/AAAA",
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/f//////PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA",
+    "AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP3//////z8AAAAAAAAAAAAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9",
+    "//////8/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAPD//f//////PwAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAEAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADw//3//////z8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAIAAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAD///////8/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAAA==",
+  ].join(""),
+  // the electrons just after A and B were loaded, as base-36 cell numbers
+  starts: [
+    { pair: [48, 18], heads: "2oh 2ux 6wb 6wh 6wn 6wt 739 78v 791 797 79d 79j 7yq dap dmd dmj dmp dmv dn1 dn7 dnd dz4 dz5 hk1 hk7 hkd hkj hkp hkv hl1 hx1 hxd hxj hxp hxv hy1 hy7 i5s iaz ib5 ihp ihv ipg jl5 jrl mnk mnq mzl mzm pvm q76 q7i q7o q7u q80 q86 q8c q8i qdm qk8 qke qkk qkq qkw ql2 ql8", tails: "2og 6wa 6wg 6wm 6ws 78w 792 798 79e 79k 7sa dao dm8 dme dmk dmq dmw dn2 dn8 dne dso hk2 hk8 hke hkk hkq hkw hl2 hx0 hxc hxi hxo hxu hy0 hy6 ib0 ib6 ib7 ib8 ic6 ic8 ihu iim ip2 iph jl6 mnj mnp mt5 pvl q77 q7j q7p q7v q81 q87 q8d q8j qk7 qkd qkj qkp qkv ql1 ql7" },
+    { pair: [55, 34], heads: "2oh 2ux 6wb 6wh 6wn 6wt 739 78v 791 797 79d 79j 7yq dap dmd dmj dmp dmv dn1 dn7 dnd dz4 dz5 hk1 hk7 hkd hkj hkp hkv hl1 hx1 hxd hxj hxp hxv hy1 hy7 iaz ib5 ihp ihv j2g j8g jlb jyv jz1 kow mnk mnq mzl mzm pvm q76 q7i q7o q7u q80 q86 q8c q8i qdm qk8 qke qkk qkq qkw ql2 ql8", tails: "2og 6wa 6wg 6wm 6ws 78w 792 798 79e 79k 7sa dao dm8 dme dmk dmq dmw dn2 dn8 dne dso hk2 hk8 hke hkk hkq hkw hl2 hx0 hxc hxi hxo hxu hy0 hy6 ib0 ib6 ib7 ib8 ihu j2f jew jlc jyw jz2 kvc mnj mnp mt5 pvl q77 q7j q7p q7v q81 q87 q8d q8j qk7 qkd qkj qkp qkv ql1 ql7" },
+    { pair: [91, 35], heads: "2oh 2ux 6wb 6wh 6wn 6wt 739 78v 791 797 79d 79j 7yq dap dmd dmj dmp dmv dn1 dn7 dnd dz4 dz5 hk1 hk7 hkd hkj hkp hkv hl1 hx1 hxd hxj hxp hxv hy1 hy7 iaz ib5 ihp ihv j2g j8g jlb jyv jz1 lkf lqv lrk lx9 lxb m3i mne mnq mzl mzm mzs pvm q76 q7i q7o q7u q80 q86 q8c q8i qdm qk8 qke qkk qkq qkw ql2 ql8", tails: "2og 6wa 6wg 6wm 6ws 78w 792 798 79e 79k 7sa dao dm8 dme dmk dmq dmw dn2 dn8 dne dso hk2 hk8 hke hkk hkq hkw hl2 hx0 hxc hxi hxo hxu hy0 hy6 ib0 ib6 ib7 ib8 ihu j2f jew jlc jyw jz2 lqw ly0 m3p m9y mnb mnc mnd mnp mt5 mzr pvl q77 q7j q7p q7v q81 q87 q8d q8j qk7 qkd qkj qkp qkv ql1 ql7" },
+  ] as { pair: P2; heads: string; tails: string }[],
+  // A and B pass this cell, bit s of word w at phase + 54 w + 6 s (mod 108)
+  read: { at: [116, 109] as P2, phase: 59 },
+  // the starts above stand at this tick of the machine; a step is 1,080 ticks
+  start: -60,
+}
+const COMPUTER_WORD = 54
+const COMPUTER_SLOT = 6
+const COMPUTER_RING = 108
+const COMPUTER_STEP = 1080
+// Fast enough to watch a step every two seconds or so.
+const COMPUTER_SPEED = 7
+
+type Computer = {
+  origin: P2
+  pair: number
+  lap: number[]
+  words: P2
+  steps: P2[]
+  restAt: number
+  // the electrons' heads and tails, so a tick visits only the cells beside them
+  heads: number[]
+  tails: number[]
+  scanned: number
+}
+
+const modulo = (value: number, by: number) => ((value % by) + by) % by
+
+// Base64 to bytes by hand, so nothing is imported.
+function bytesOf(text: string): Uint8Array {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+  const clean = text.replace(/=+$/, "")
+  const out = new Uint8Array(Math.floor((clean.length * 3) / 4))
+  let bits = 0
+  let count = 0
+  let at = 0
+  for (const character of clean) {
+    bits = (bits << 6) | alphabet.indexOf(character)
+    count += 6
+    if (count >= 8) {
+      count -= 8
+      out[at++] = (bits >> count) & 255
+    }
+  }
+  return out
+}
+
+// The machine in the middle of the board, loaded with one of its pairs.
+function seedComputer(world: Wire, pair = 0): void {
+  const start = COMPUTER.starts[modulo(pair, COMPUTER.starts.length)]
+  if (start === undefined) return
+  const [width, height] = COMPUTER.size
+  const origin: P2 = [Math.max(0, Math.floor((world.w - width) / 2)), Math.max(0, Math.floor((world.h - height) / 2))]
+  world.cells.fill(EMPTY)
+  world.spare.fill(0)
+  const bytes = bytesOf(COMPUTER.wire)
+  for (let i = 0; i < width * height; i++) if (((bytes[i >> 3] ?? 0) >> (i & 7)) & 1) setWire(world, origin[0] + (i % width), origin[1] + Math.floor(i / width), WIRE)
+  const place = (list: string, value: number) => {
+    for (const text of list.split(" ")) {
+      const i = parseInt(text, 36)
+      setWire(world, origin[0] + (i % width), origin[1] + Math.floor(i / width), value)
+    }
+  }
+  place(start.heads, HEAD)
+  place(start.tails, TAIL)
+  world.tick = 0
+  world.speed = Math.max(world.speed, COMPUTER_SPEED)
+  world.computer = { origin, pair: modulo(pair, COMPUTER.starts.length), lap: [0, 0], words: [0, 0], steps: [], restAt: -1, heads: [], tails: [], scanned: Number.NEGATIVE_INFINITY }
+}
+
+// The machine's board is large and mostly quiet wire, so a tick visits only
+// the cells beside its electrons. The lists are rebuilt from the board every
+// 64 ticks, and at once if they no longer match it, so a cell drawn by hand
+// joins in. `spare` counts each wire cell's head neighbours and is left zero.
+function computerStep(world: Wire, computer: Computer): boolean {
+  const { w, h, cells } = world
+  const count = world.spare
+  if (world.tick - computer.scanned >= 64 || computer.heads.some(i => cells[i] !== HEAD) || computer.tails.some(i => cells[i] !== TAIL)) {
+    computer.heads = []
+    computer.tails = []
+    for (let i = 0; i < cells.length; i++) {
+      if (cells[i] === HEAD) computer.heads.push(i)
+      else if (cells[i] === TAIL) computer.tails.push(i)
+    }
+    computer.scanned = world.tick
+  }
+  const touched: number[] = []
+  for (const i of computer.heads) {
+    const x = i % w
+    const y = (i - x) / w
+    for (let dy = -1; dy <= 1; dy++) {
+      const ny = y + dy
+      if (ny < 0 || ny >= h) continue
+      for (let dx = -1; dx <= 1; dx++) {
+        const nx = x + dx
+        if ((dx === 0 && dy === 0) || nx < 0 || nx >= w) continue
+        const j = ny * w + nx
+        if (cells[j] !== WIRE) continue
+        if (count[j] === 0) touched.push(j)
+        count[j] = (count[j] ?? 0) + 1
+      }
+    }
+  }
+  for (const i of computer.tails) cells[i] = WIRE
+  for (const i of computer.heads) cells[i] = TAIL
+  const heads: number[] = []
+  for (const j of touched) {
+    if ((count[j] ?? 0) <= 2) {
+      cells[j] = HEAD
+      heads.push(j)
+    }
+    count[j] = 0
+  }
+  const changed = computer.heads.length + computer.tails.length > 0
+  computer.tails = computer.heads
+  computer.heads = heads
+  world.tick++
+  return changed
+}
+
+// A and B pass the ring's read cell a bit every six ticks, A then B, so they
+// are read off the board a lap at a time, the way the machine reads them. Two
+// steps after B reaches 0 the machine is loaded with its next pair.
+function readComputer(world: Wire, computer: Computer): void {
+  const tick = world.tick + COMPUTER.start
+  const k = modulo(tick - COMPUTER.read.phase, COMPUTER_RING)
+  if (k % COMPUTER_SLOT !== 0) return
+  const word = Math.floor(k / COMPUTER_WORD)
+  const bit = (k % COMPUTER_WORD) / COMPUTER_SLOT
+  const x = computer.origin[0] + COMPUTER.read.at[0]
+  const y = computer.origin[1] + COMPUTER.read.at[1]
+  if (bit < 8 && world.cells[y * world.w + x] === HEAD) computer.lap[word] = (computer.lap[word] ?? 0) | (1 << bit)
+  if (k !== COMPUTER_RING - COMPUTER_SLOT) return
+  computer.words = [computer.lap[0] ?? 0, computer.lap[1] ?? 0]
+  computer.lap = [0, 0]
+  if (tick < 0 || modulo(tick, COMPUTER_STEP) >= COMPUTER_RING) return
+  computer.steps.push(computer.words)
+  if (computer.words[1] === 0 && computer.restAt < 0) computer.restAt = tick
+  if (computer.restAt >= 0 && tick - computer.restAt >= 2 * COMPUTER_STEP) seedComputer(world, computer.pair + 1)
+}
+
+// The panel: the pair, A and B as read off the ring, the step and the rule it took.
+function computerLines(computer: Computer): Piece[][] {
+  const pair = COMPUTER.starts[computer.pair]?.pair ?? [0, 0]
+  const [a, b] = computer.steps[computer.steps.length - 1] ?? pair
+  const before = computer.steps[computer.steps.length - 2]
+  const bits = (value: number) => value.toString(2).padStart(8, "0")
+  const last: Piece[] =
+    before === undefined
+      ? [{ text: "loaded" }]
+      : before[1] === 0
+        ? [{ text: "at rest: " }, { text: `gcd = ${a}`, tone: "bright" }]
+        : before[0] >= before[1]
+          ? [{ text: `${before[0]} - ${before[1]} = ${a}` }]
+          : [{ text: `${before[0]} < ${before[1]}: swap` }]
+  return [
+    [{ text: "GCD computer", tone: "bright" }],
+    [],
+    [{ text: `gcd(${pair[0]}, ${pair[1]})`, tone: "bright" }],
+    [{ text: "Euclid by subtraction" }],
+    [],
+    [{ text: "A " }, { text: `${a}`.padStart(3), tone: "bright" }, { text: `  ${bits(a)}` }],
+    [{ text: "B " }, { text: `${b}`.padStart(3), tone: "bright" }, { text: `  ${bits(b)}` }],
+    [],
+    [{ text: `step ${Math.max(0, computer.steps.length - 1)}  ` }, ...last],
+    [],
+    [{ text: "A >= B: A := A - B" }],
+    [{ text: "A < B: swap A, B" }],
+    [{ text: "A, B read off the ring" }],
+  ]
+}
+
 type WirePreset = { name: string; short: string; note: string; size?: P2; seed: (world: Wire) => void }
 
 const WIRE_PRESETS: readonly WirePreset[] = [
@@ -2024,6 +2361,7 @@ const WIRE_PRESETS: readonly WirePreset[] = [
   { name: "Counter", short: "counter", note: "4 bits, 0 to 15", size: [232, 120], seed: world => seedCounter(world) },
   { name: "NOR", short: "NOR", note: "XOR(OR, clock)", size: [130, 64], seed: world => seedNor(world) },
   { name: "NAND", short: "NAND", note: "OR of two NOTs", size: [130, 80], seed: world => seedNand(world) },
+  { name: "GCD computer", short: "GCD", note: "Euclid, 7,264 cells", size: [236, 189], seed: world => seedComputer(world) },
 ]
 
 function loadWirePreset(world: Wire, index: number): boolean {
@@ -2043,6 +2381,7 @@ function loadWirePreset(world: Wire, index: number): boolean {
   world.devices = []
   world.counter = []
   world.count = 0
+  world.computer = undefined
   world.tick = 0
   preset.seed(world)
   if (world.devices.length > 0) world.keys = "inputs"
@@ -2052,7 +2391,8 @@ function loadWirePreset(world: Wire, index: number): boolean {
 
 // A tick of Wireworld, with the devices' ports read.
 function wireTick(world: Wire): boolean {
-  const changed = wireStep(world)
+  const changed = world.computer !== undefined ? computerStep(world, world.computer) : wireStep(world)
+  if (world.computer !== undefined) readComputer(world, world.computer)
   // The count is read once a step, after the carries have rippled.
   if (world.counter.length > 0 && world.tick % COUNTER_PERIOD === 27) world.count = counterValue(world)
   for (const device of world.devices) for (const port of device.outputs) if (world.cells[port.at[1] * world.w + port.at[0]] === HEAD) port.seen = world.tick
@@ -3291,16 +3631,30 @@ function deviceLines(device: Device, generation: number, readOut: (port: DeviceO
       const isNow = row.every((value, k) => value === values[k])
       lines.push([{ text: `${row.map((value, k) => `${value}`.padEnd((names[k] ?? "").length)).join(" ")} | ${outNames.map(name => `${result[name] ?? 0}`.padEnd(name.length)).join(" ")}`, tone: isNow ? "on" : "ink" }])
     }
+  } else if (device.kind === "mux") {
+    // The select bits as a number, and the data input they pass through.
+    const select = (values[4] ?? 0) + 2 * (values[5] ?? 0)
+    lines.push([{ text: `S = ${select}: Y = D${select} = ${values[select] ?? 0}`, tone: "bright" }])
+    for (let k = 0; k < 4; k++) lines.push([{ text: ` D${k} ${values[k] ?? 0}`, tone: k === select ? "on" : "ink" }])
   } else {
-    // A and B as numbers, the table as a grid of sums or products.
+    // A and B as numbers, the table as a grid of what the circuit makes of them.
     const a = (values[0] ?? 0) + 2 * (values[1] ?? 0)
     const b = (values[2] ?? 0) + 2 * (values[3] ?? 0)
-    const op = device.kind === "add" ? "+" : "x"
-    lines.push([{ text: `${a} ${op} ${b} = ${device.kind === "add" ? a + b : a * b}`, tone: "bright" }])
-    lines.push([{ text: `A${op}B  0  1  2  3` }])
+    const op = (values[4] ?? 0) + 2 * (values[5] ?? 0)
+    const sign = device.kind === "add" ? "+" : device.kind === "sub" ? "-" : device.kind === "mul" ? "x" : device.kind === "cmp" ? "?" : (ALU_OPS[op] ?? "+")
+    const cell = (x: number, y: number): string => {
+      if (device.kind === "add") return `${x + y}`
+      if (device.kind === "sub") return `${x - y}`
+      if (device.kind === "mul") return `${x * y}`
+      if (device.kind === "cmp") return x > y ? ">" : x === y ? "=" : "<"
+      return `${aluResult(x, y, op)}`
+    }
+    lines.push([{ text: device.kind === "cmp" ? `${a} ${cell(a, b)} ${b}` : `${a} ${sign} ${b} = ${cell(a, b)}`, tone: "bright" }])
+    const head = device.kind === "alu" ? (sign === "+" ? "A+B" : sign.padEnd(3)) : `A${sign}B`
+    lines.push([{ text: `${head}  0  1  2  3` }])
     for (let row = 0; row < 4; row++) {
       const pieces: Piece[] = [{ text: ` ${row}  ` }]
-      for (let col = 0; col < 4; col++) pieces.push({ text: `${device.kind === "add" ? row + col : row * col}`.padStart(2), tone: row === a && col === b ? "on" : "ink" }, { text: " " })
+      for (let col = 0; col < 4; col++) pieces.push({ text: cell(row, col).padStart(2), tone: row === a && col === b ? "on" : "ink" }, { text: " " })
       lines.push(pieces)
     }
   }
@@ -3320,7 +3674,7 @@ function panelLines(inst: Instance): Piece[][] {
   const width = PANEL - 2
   if (world.kind === "life") {
     const device = world.devices[world.devices.length - 1]
-    if (device !== undefined && (world.keys === "inputs" || world.keys === "logic")) return deviceLines(device, world.generation, port => portValue(port, world.generation), width)
+    if (device !== undefined && (world.keys === "inputs" || world.keys === "logic" || world.keys === "circuits")) return deviceLines(device, world.generation, port => portValue(port, world.generation), width)
     const group = GROUPS[world.keys]
     if (group === undefined) return []
     const [onGroup, onKey] = world.preset.split(":")
@@ -3337,6 +3691,7 @@ function panelLines(inst: Instance): Piece[][] {
     return lines
   }
   if (world.kind === "wire") {
+    if (world.computer !== undefined) return computerLines(world.computer)
     if (world.counter.length > 0) {
       // The counter: its count, its bits, and what each loop laps in.
       const bits = world.count.toString(2).padStart(world.counter.length, "0")
@@ -3515,6 +3870,11 @@ function topOf(inst: Instance): { left: Piece[][]; right: Piece[][] } {
   if (world.kind === "wire") {
     const count = electronsOf(world.cells)
     const name = world.pick > 2 ? ` · ${WIRE_PRESETS[world.pick]?.name ?? ""}` : ""
+    if (world.computer !== undefined) {
+      const [a, b] = world.computer.steps[world.computer.steps.length - 1] ?? COMPUTER.starts[world.computer.pair]?.pair ?? [0, 0]
+      const step = Math.max(0, world.computer.steps.length - 1)
+      return { left: [[{ text: ` Wireworld${name}`, tone: "bright" }, { text: `  A ` }, { text: `${a}`, tone: "mark" }, { text: `  B ` }, { text: `${b}`, tone: "mark" }, { text: `  step ${step}  tick ${world.tick}${view}` }], [{ text: " GCD computer", tone: "bright" }, { text: `  A ${a}  B ${b}` }]], right: runKeys(world) }
+    }
     if (world.counter.length > 0) {
       const bits = world.count.toString(2).padStart(world.counter.length, "0")
       return { left: [[{ text: ` Wireworld${name}`, tone: "bright" }, { text: `  count ` }, { text: `${world.count}`, tone: "mark" }, { text: ` = ${bits}  tick ${world.tick}${view}` }], [{ text: " Counter", tone: "bright" }, { text: `  ${world.count} = ${bits}` }]], right: runKeys(world) }
@@ -3548,8 +3908,8 @@ function topOf(inst: Instance): { left: Piece[][]; right: Piece[][] } {
   }
 }
 
-const NEXT_KEYS: Readonly<Record<string, string>> = { stamps: "evolving", evolving: "shooters", shooters: "logic", logic: "stamps", inputs: "stamps" }
-const KEY_NAMES: Readonly<Record<string, string>> = { stamps: "stamps", evolving: "Evolving", shooters: "Shooters", logic: "Logic", inputs: "inputs", brushes: "brushes", presets: "presets" }
+const NEXT_KEYS: Readonly<Record<string, string>> = { stamps: "evolving", evolving: "shooters", shooters: "logic", logic: "circuits", circuits: "stamps", inputs: "stamps" }
+const KEY_NAMES: Readonly<Record<string, string>> = { stamps: "stamps", evolving: "Evolving", shooters: "Shooters", logic: "Logic", circuits: "Circuits", inputs: "inputs", brushes: "brushes", presets: "presets" }
 
 function hintOf(inst: Instance): Piece[][] {
   const { world } = inst
@@ -4045,7 +4405,7 @@ function onKey(inst: Instance, e: ClientKeyEvent): boolean {
 
 function lifeKey(inst: Instance, world: Life, key: string): boolean {
   if (key === "g") {
-    world.keys = (world.keys === "logic" && world.devices.length > 0 ? "inputs" : NEXT_KEYS[world.keys] ?? "stamps") as KeySet
+    world.keys = ((world.keys === "logic" || world.keys === "circuits") && world.devices.length > 0 ? "inputs" : NEXT_KEYS[world.keys] ?? "stamps") as KeySet
     return true
   }
   if (key === "t") {
@@ -4143,6 +4503,8 @@ function refit(world: World, w: number, h: number): World {
       }
       for (const port of device.outputs) port.at = shift(port.at)
     }
+    // The computer moves with its cells, and finds its electrons again.
+    if (world.computer !== undefined) world.computer = { ...world.computer, origin: shift(world.computer.origin), heads: [], tails: [], scanned: Number.NEGATIVE_INFINITY }
     return Object.assign(world, keep, { cells: refitGrid(world.cells, world.w, world.h, w, h, false), spare: new Uint8Array(w * h) })
   }
   if (world.kind === "brain") return Object.assign(world, keep, { cells: refitGrid(world.cells, world.w, world.h, w, h, false), spare: new Uint8Array(w * h) })
@@ -4213,6 +4575,8 @@ function worldOf(p: Props, columns: number, rows: number, seed: number): World {
     const world = newWire(w, h, p.scene, seed)
     // The counter's backdrop opens on the counter, its whole board in view.
     if (p.scene === "wireworld-counter") loadWirePreset(world, WIRE_PRESETS.findIndex(each => each.short === "counter"))
+    // The computer's backdrop opens on the computer.
+    if (p.scene === "wireworld-computer") loadWirePreset(world, WIRE_PRESETS.findIndex(each => each.short === "GCD"))
     return world
   }
   if (game === "sand") return newSand(w, h, p.scene, seed)
@@ -4300,6 +4664,40 @@ export function runCircuit(key: string, values: readonly number[], generations: 
   for (let i = 0; i < before.length; i++) if (before[i] !== world.plane.cells[i]) isPeriodic = false
   const out = Object.fromEntries(device.outputs.map(port => [port.label, portValue(port, world.generation)]))
   return { out, want: expected(device), isPeriodic }
+}
+
+// The circuits as the backdrops draw them (src/themes/life-computing.ts):
+// lanes, ports and inputs as hooks/play/life.ts places them.
+export function circuitOf(key: string): ({ name: string } & CircuitData) | undefined {
+  const kind = LOGIC.find(each => each.key === key)
+  const data = kind === undefined ? undefined : CIRCUITS[kind.data]
+  return kind === undefined || data === undefined ? undefined : { name: kind.name, ...data }
+}
+
+// A circuit running in Life on a board of its size, inputs switched as the
+// player switches them, its ports read as the player reads them: a backdrop
+// takes every value it shows from here.
+export type CircuitRun = { generation: () => number; cell: (x: number, y: number) => number; flip: (input: number) => void; step: () => void; read: () => Record<string, number> }
+
+export function circuitRun(key: string, values: readonly number[]): CircuitRun | undefined {
+  const kind = LOGIC.find(each => each.key === key)
+  const data = kind === undefined ? undefined : CIRCUITS[kind.data]
+  if (kind === undefined || data === undefined) return undefined
+  const world = newLifeWorld(data.size[0], data.size[1], "", 1)
+  const device = placeCircuit(world.plane, kind, 0, 0, 0, values)
+  if (device === undefined) return undefined
+  world.devices.push(device)
+  return {
+    generation: () => world.generation,
+    cell: (x, y) => cellAt(world.plane, x, y),
+    flip: input => {
+      switchInput(world.plane, device, input, world.generation)
+    },
+    step: () => {
+      lifeStep(world)
+    },
+    read: () => Object.fromEntries(device.outputs.map(port => [port.label, portValue(port, world.generation)])),
+  }
 }
 
 // A Wireworld preset on a board of its own, stepped by `wireworldTick`.
