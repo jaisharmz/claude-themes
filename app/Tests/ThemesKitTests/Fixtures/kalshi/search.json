@@ -1,0 +1,34 @@
+{
+  "current_page": [
+    {
+      "event_ticker": "EXELECT-28",
+      "event_title": "Who will win the example election?",
+      "event_subtitle": "In 2028",
+      "category": "Elections",
+      "series_ticker": "EXELECT",
+      "total_volume": 120000,
+      "markets": [
+        { "ticker": "EXELECT-28-A", "yes_sub_title": "Candidate A", "yes_bid_dollars": "0.30", "yes_ask_dollars": "0.32", "last_price_dollars": "0.31", "status": "active" },
+        { "ticker": "EXELECT-28-B", "yes_sub_title": "Candidate B", "yes_bid_dollars": "0.60", "yes_ask_dollars": "0.64", "last_price_dollars": "0.62", "status": "active" },
+        { "ticker": "EXELECT-28-C", "yes_sub_title": "Candidate C", "result": "no", "status": "finalized" }
+      ]
+    },
+    {
+      "event_ticker": "EXGAME-26DEC15AB",
+      "event_title": "Example City at Sample Town",
+      "category": "Sports",
+      "milestone_id": "m-1",
+      "markets": [
+        { "ticker": "EXGAME-26DEC15AB-A", "yes_sub_title": "Example City", "last_price_dollars": 0.55 },
+        { "ticker": "EXGAME-26DEC15AB-B", "yes_sub_title": "Sample Town", "last_price_dollars": 0.45 }
+      ]
+    },
+    {
+      "event_ticker": "EXRATE-26",
+      "event_title": "Will the example rate rise?",
+      "category": "Elections",
+      "markets": [ { "ticker": "EXRATE-26-Y", "title": "Will the example rate rise?", "yes_bid_dollars": "0.10", "yes_ask_dollars": "0.12" } ]
+    },
+    { "event_title": "no ticker, left out" }
+  ]
+}

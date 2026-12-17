@@ -1,0 +1,6 @@
+{
+  "env": {
+    "CLAUDE_CODE_PLUGIN_DIRS": "~/code/claude-mods/themes"
+  },
+  "enabledPlugins": {}
+}

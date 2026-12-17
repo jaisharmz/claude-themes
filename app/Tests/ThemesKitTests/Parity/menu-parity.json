@@ -1,0 +1,4934 @@
+[
+ {
+  "name": "Dark: every kind, and every type with a scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "All"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "All 227"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 227",
+     "Christmas 5",
+     "New Year's Eve 2",
+     "Lunar New Year 2",
+     "Halloween 6",
+     "Diwali 3",
+     "Thanksgiving 3",
+     "Hanukkah 2",
+     "Automata 17",
+     "Circuits 16",
+     "Systems 4",
+     "Algorithms 2",
+     "Turing complete 8",
+     "Machine learning 3",
+     "Tile worlds 3",
+     "Arcade 9",
+     "Runners 5",
+     "Heroes 3",
+     "Platformer 3",
+     "Puzzles 4",
+     "Shops 2",
+     "Dungeon 1",
+     "Worlds 4",
+     "Satisfying 5",
+     "Sports 8",
+     "Racing 1",
+     "Fight night 2",
+     "Fractals 4",
+     "Curves 4",
+     "Fields 9",
+     "Geometry 2",
+     "Illusions 5",
+     "Outer billiards 4",
+     "Sand 3",
+     "Tinkering 2",
+     "Flight 2",
+     "Night shift 2",
+     "Board games 4",
+     "Grandmasters 1",
+     "Table games 4",
+     "Game Night 4",
+     "Space 5",
+     "Screensavers 6",
+     "Sky 5",
+     "Kalshi 1",
+     "Network 1",
+     "Air traffic 6",
+     "Live Earth 6",
+     "Find My 1",
+     "Anthropic 23",
+     "Random"
+    ],
+    "current": "All types 227"
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   },
+   {
+    "title": "Style",
+    "rows": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Live: the types with a live scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "Live"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "Live 31"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 31",
+     "Christmas 3",
+     "New Year's Eve 1",
+     "Hanukkah 1",
+     "Sports 4",
+     "Board games 1",
+     "Space 1",
+     "Sky 5",
+     "Kalshi 1",
+     "Network 1",
+     "Air traffic 6",
+     "Live Earth 6",
+     "Find My 1",
+     "Random"
+    ],
+    "current": "All types 31"
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Events: sports and chess",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "Events"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "Events 12"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 12",
+     "Sports 8",
+     "Board games 3",
+     "Grandmasters 1",
+     "Random"
+    ],
+    "current": "All types 12"
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Replays: real games played again",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "Replays"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "Replays 6"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 6",
+     "Sports 4",
+     "Board games 1",
+     "Grandmasters 1",
+     "Random"
+    ],
+    "current": "All types 6"
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Playable: the games",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "Playable"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "Playable 62"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 62",
+     "Automata 17",
+     "Tile worlds 1",
+     "Arcade 5",
+     "Runners 3",
+     "Platformer 3",
+     "Puzzles 3",
+     "Shops 2",
+     "Dungeon 1",
+     "Satisfying 1",
+     "Sports 8",
+     "Sand 3",
+     "Flight 2",
+     "Board games 4",
+     "Grandmasters 1",
+     "Table games 2",
+     "Game Night 4",
+     "Screensavers 1",
+     "Anthropic 1",
+     "Random"
+    ],
+    "current": "All types 62"
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   }
+  ]
+ },
+ {
+  "name": "System: the types drawn one way only are listed dimmed",
+  "settings": {
+   "look": "system"
+  },
+  "applied": "friends",
+  "path": [
+   "All"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 198",
+     "Events 9",
+     "Live 30",
+     "Replays 4",
+     "Playable 55",
+     "Random",
+     "Look: System",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "All 198"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 198",
+     "Christmas 5",
+     "New Year's Eve 2",
+     "Lunar New Year 2",
+     "Halloween 6",
+     "Diwali 3",
+     "Thanksgiving 3",
+     "Hanukkah 2",
+     "Automata 17",
+     "Circuits 16",
+     "Systems 4",
+     "Algorithms 2",
+     "Turing complete 8",
+     "Machine learning 3",
+     "Tile worlds 3",
+     "Arcade 9",
+     "Runners 5",
+     "Heroes 2",
+     "Platformer 3",
+     "Puzzles 4",
+     "Shops 2",
+     "Dungeon 1",
+     "Worlds 4",
+     "Satisfying 5",
+     "Sports 6",
+     "Racing 1",
+     "Fight night 2",
+     "Fractals 3",
+     "Curves 4",
+     "Fields 9",
+     "Geometry 2",
+     "Illusions 5",
+     "Outer billiards 4",
+     "Sand 1",
+     "Tinkering 2",
+     "Flight 0",
+     "Night shift 0",
+     "Board games 4",
+     "Grandmasters 0",
+     "Table games 4",
+     "Game Night 4",
+     "Space 1",
+     "Screensavers 4",
+     "Sky 5",
+     "Kalshi 1",
+     "Network 1",
+     "Air traffic 6",
+     "Live Earth 6",
+     "Find My 1",
+     "Anthropic 11",
+     "Random"
+    ],
+    "current": "All types 198",
+    "dim": [
+     "Flight 0",
+     "Night shift 0",
+     "Grandmasters 0"
+    ]
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   },
+   {
+    "title": "Style",
+    "rows": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Fractals: Busy after the type, then the scenes",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Fractals"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "All 227"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 227",
+     "Christmas 5",
+     "New Year's Eve 2",
+     "Lunar New Year 2",
+     "Halloween 6",
+     "Diwali 3",
+     "Thanksgiving 3",
+     "Hanukkah 2",
+     "Automata 17",
+     "Circuits 16",
+     "Systems 4",
+     "Algorithms 2",
+     "Turing complete 8",
+     "Machine learning 3",
+     "Tile worlds 3",
+     "Arcade 9",
+     "Runners 5",
+     "Heroes 3",
+     "Platformer 3",
+     "Puzzles 4",
+     "Shops 2",
+     "Dungeon 1",
+     "Worlds 4",
+     "Satisfying 5",
+     "Sports 8",
+     "Racing 1",
+     "Fight night 2",
+     "Fractals 4",
+     "Curves 4",
+     "Fields 9",
+     "Geometry 2",
+     "Illusions 5",
+     "Outer billiards 4",
+     "Sand 3",
+     "Tinkering 2",
+     "Flight 2",
+     "Night shift 2",
+     "Board games 4",
+     "Grandmasters 1",
+     "Table games 4",
+     "Game Night 4",
+     "Space 5",
+     "Screensavers 6",
+     "Sky 5",
+     "Kalshi 1",
+     "Network 1",
+     "Air traffic 6",
+     "Live Earth 6",
+     "Find My 1",
+     "Anthropic 23",
+     "Random"
+    ],
+    "current": "Fractals 4"
+   },
+   {
+    "title": "Busy",
+    "rows": [
+     "Any 4",
+     "▪▪▫▫▫ 3",
+     "▪▪▪▫▫ 1",
+     "Random"
+    ],
+    "current": "Any 4"
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "All, in turn",
+     "Mandelbrot",
+     "Dragon",
+     "Tree",
+     "Hilbert",
+     "Random"
+    ],
+    "current": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Replays, Sports: the replays as scenes",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "Replays",
+   "Sports"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "Replays 6"
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 6",
+     "Sports 4",
+     "Board games 1",
+     "Grandmasters 1",
+     "Random"
+    ],
+    "current": "Sports 4"
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "All, in turn",
+     "Super Bowl LI",
+     "World Cup final",
+     "Finals Game 7",
+     "World Series Game 7",
+     "Random"
+    ],
+    "current": null,
+    "dim": []
+   }
+  ]
+ },
+ {
+  "name": "Dark, Busy 2 saved, opened on Dungeon crawl: a level the type lacks is never applied",
+  "settings": {
+   "look": "dark",
+   "type": "Dungeon",
+   "busy": 2
+  },
+  "applied": "dungeon-crawl",
+  "path": [],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 227",
+     "Christmas 5",
+     "New Year's Eve 2",
+     "Lunar New Year 2",
+     "Halloween 6",
+     "Diwali 3",
+     "Thanksgiving 3",
+     "Hanukkah 2",
+     "Automata 17",
+     "Circuits 16",
+     "Systems 4",
+     "Algorithms 2",
+     "Turing complete 8",
+     "Machine learning 3",
+     "Tile worlds 3",
+     "Arcade 9",
+     "Runners 5",
+     "Heroes 3",
+     "Platformer 3",
+     "Puzzles 4",
+     "Shops 2",
+     "Dungeon 1",
+     "Worlds 4",
+     "Satisfying 5",
+     "Sports 8",
+     "Racing 1",
+     "Fight night 2",
+     "Fractals 4",
+     "Curves 4",
+     "Fields 9",
+     "Geometry 2",
+     "Illusions 5",
+     "Outer billiards 4",
+     "Sand 3",
+     "Tinkering 2",
+     "Flight 2",
+     "Night shift 2",
+     "Board games 4",
+     "Grandmasters 1",
+     "Table games 4",
+     "Game Night 4",
+     "Space 5",
+     "Screensavers 6",
+     "Sky 5",
+     "Kalshi 1",
+     "Network 1",
+     "Air traffic 6",
+     "Live Earth 6",
+     "Find My 1",
+     "Anthropic 23",
+     "Random"
+    ],
+    "current": "Dungeon 1"
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "Dungeon crawl",
+     "Random"
+    ],
+    "current": "Dungeon crawl"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Football simulated: the Game column right after Sport",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "football",
+  "path": [
+   "All",
+   "Sports",
+   "Football"
+  ],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 227",
+     "Christmas 5",
+     "New Year's Eve 2",
+     "Lunar New Year 2",
+     "Halloween 6",
+     "Diwali 3",
+     "Thanksgiving 3",
+     "Hanukkah 2",
+     "Automata 17",
+     "Circuits 16",
+     "Systems 4",
+     "Algorithms 2",
+     "Turing complete 8",
+     "Machine learning 3",
+     "Tile worlds 3",
+     "Arcade 9",
+     "Runners 5",
+     "Heroes 3",
+     "Platformer 3",
+     "Puzzles 4",
+     "Shops 2",
+     "Dungeon 1",
+     "Worlds 4",
+     "Satisfying 5",
+     "Sports 8",
+     "Racing 1",
+     "Fight night 2",
+     "Fractals 4",
+     "Curves 4",
+     "Fields 9",
+     "Geometry 2",
+     "Illusions 5",
+     "Outer billiards 4",
+     "Sand 3",
+     "Tinkering 2",
+     "Flight 2",
+     "Night shift 2",
+     "Board games 4",
+     "Grandmasters 1",
+     "Table games 4",
+     "Game Night 4",
+     "Space 5",
+     "Screensavers 6",
+     "Sky 5",
+     "Kalshi 1",
+     "Network 1",
+     "Air traffic 6",
+     "Live Earth 6",
+     "Find My 1",
+     "Anthropic 23",
+     "Random"
+    ],
+    "current": "All types 227"
+   },
+   {
+    "title": "Sport",
+    "rows": [
+     "All sports 8",
+     "Football 2",
+     "Soccer 2",
+     "Basketball 2",
+     "Baseball 2",
+     "Random"
+    ],
+    "current": "Football 2",
+    "dim": []
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "Simulated",
+     "Follow SF",
+     "Follow CHI",
+     "Replay: Super Bowl LI",
+     "Home: SF",
+     "Away: CHI",
+     "Length: Full game",
+     "Callouts: on",
+     "Strip width: Narrow",
+     "Random"
+    ],
+    "current": "Simulated"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Football following SF",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   },
+   "live": {
+    "football": "SF"
+   }
+  },
+  "applied": "football",
+  "path": [
+   "All",
+   "Sports",
+   "Football"
+  ],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "Simulated",
+     "Follow SF",
+     "Follow CHI",
+     "Replay: Super Bowl LI",
+     "Home: SF",
+     "Away: CHI",
+     "Length: Full game",
+     "Callouts: on",
+     "Strip width: Narrow",
+     "Random"
+    ],
+    "current": "Follow SF"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Football's replay on show: Length is Highlights",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "football-classic",
+  "path": [
+   "All",
+   "Sports",
+   "Football"
+  ],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "Simulated",
+     "Follow SF",
+     "Follow CHI",
+     "Replay: Super Bowl LI",
+     "Home: SF",
+     "Away: CHI",
+     "Length: Highlights",
+     "Callouts: on",
+     "Strip width: Narrow",
+     "Random"
+    ],
+    "current": "Replay: Super Bowl LI"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Live, Sports, Football: only the real games",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "friends",
+  "path": [
+   "Live",
+   "Sports",
+   "Football"
+  ],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 31",
+     "Christmas 3",
+     "New Year's Eve 1",
+     "Hanukkah 1",
+     "Sports 4",
+     "Board games 1",
+     "Space 1",
+     "Sky 5",
+     "Kalshi 1",
+     "Network 1",
+     "Air traffic 6",
+     "Live Earth 6",
+     "Find My 1",
+     "Random"
+    ],
+    "current": "Sports 4"
+   },
+   {
+    "title": "Sport",
+    "rows": [
+     "All sports 4",
+     "Football 1",
+     "Soccer 1",
+     "Basketball 1",
+     "Baseball 1",
+     "Random"
+    ],
+    "current": null,
+    "dim": []
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "Follow SF",
+     "Follow CHI",
+     "Home: SF",
+     "Away: CHI",
+     "Callouts: on",
+     "Strip width: Narrow",
+     "Random"
+    ],
+    "current": null
+   }
+  ]
+ },
+ {
+  "name": "Light, Sports: Baseball, drawn dark only, dimmed",
+  "settings": {
+   "look": "light"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Sports"
+  ],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": [
+     "All sports 6",
+     "Football 2",
+     "Soccer 2",
+     "Basketball 2",
+     "Baseball 0",
+     "Random"
+    ],
+    "current": null,
+    "dim": [
+     "Baseball 0"
+    ]
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Grandmasters: one scene, its Style, Players and Game options, each starting with All, in turn",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Grandmasters",
+   "Noir",
+   "Carlsen v Caruana"
+  ],
+  "step": 5,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Style",
+    "rows": [
+     "All, in turn",
+     "Noir",
+     "Explainer",
+     "Painted",
+     "Cabin",
+     "Random"
+    ],
+    "current": "All, in turn",
+    "dim": [
+     "Cabin"
+    ]
+   },
+   {
+    "title": "Players",
+    "rows": [
+     "All, in turn",
+     "Carlsen v Caruana",
+     "Carlsen v Nakamura",
+     "Carlsen v Anand",
+     "Gukesh v Ding",
+     "Kasparov v Polgár",
+     "Messi v Ronaldo",
+     "Random"
+    ],
+    "current": "All, in turn"
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "All, in turn",
+     "Engine",
+     "Random"
+    ],
+    "current": "All, in turn"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Replays, Grandmasters: Players lists the pairs with real games, and Game has no Engine",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "Replays",
+   "Grandmasters",
+   "Noir",
+   "Carlsen v Caruana"
+  ],
+  "step": 5,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": [
+     "All types 6",
+     "Sports 4",
+     "Board games 1",
+     "Grandmasters 1",
+     "Random"
+    ],
+    "current": "Grandmasters 1"
+   },
+   {
+    "title": "Style",
+    "rows": [
+     "All, in turn",
+     "Noir",
+     "Explainer",
+     "Painted",
+     "Cabin",
+     "Random"
+    ],
+    "current": "All, in turn",
+    "dim": [
+     "Cabin"
+    ]
+   },
+   {
+    "title": "Players",
+    "rows": [
+     "All, in turn",
+     "Carlsen v Caruana",
+     "Carlsen v Nakamura",
+     "Carlsen v Anand",
+     "Gukesh v Ding",
+     "Kasparov v Polgár",
+     "Random"
+    ],
+    "current": "All, in turn"
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "All, in turn",
+     "Random"
+    ],
+    "current": "All, in turn"
+   }
+  ]
+ },
+ {
+  "name": "Light, Grandmasters: Cabin, the one style drawn light, comes first, and the styles drawn dark follow it dimmed",
+  "settings": {
+   "look": "light"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Grandmasters"
+  ],
+  "step": 5,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": "Grandmasters 1"
+   },
+   {
+    "title": "Style",
+    "rows": [
+     "All, in turn",
+     "Cabin",
+     "Noir",
+     "Explainer",
+     "Painted",
+     "Random"
+    ],
+    "current": "All, in turn",
+    "dim": [
+     "Noir",
+     "Explainer",
+     "Painted"
+    ]
+   },
+   {
+    "title": "Players",
+    "rows": null,
+    "current": "All, in turn"
+   }
+  ]
+ },
+ {
+  "name": "System, Grandmasters: each style keeps its own window, so the type is listed dimmed, and inside it the styles list as under All",
+  "settings": {
+   "look": "system"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Grandmasters"
+  ],
+  "step": 5,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": "Grandmasters 0"
+   },
+   {
+    "title": "Style",
+    "rows": [
+     "All, in turn",
+     "Noir",
+     "Explainer",
+     "Painted",
+     "Cabin",
+     "Random"
+    ],
+    "current": "All, in turn",
+    "dim": []
+   },
+   {
+    "title": "Players",
+    "rows": null,
+    "current": "All, in turn"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Anthropic, Plotter tide: its Window, Follow by default, then Dark, then Light dimmed",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Anthropic",
+   "Any",
+   "Plotter tide"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   },
+   {
+    "title": "Window",
+    "rows": [
+     "All, in turn",
+     "Follow",
+     "Dark",
+     "Light",
+     "Random"
+    ],
+    "current": "Follow",
+    "dim": [
+     "Light"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Light, Anthropic, Duck pond at Window Dark: Light comes before Dark, which is dimmed and still chosen",
+  "settings": {
+   "look": "light",
+   "windows": {
+    "duck-pond": "dark"
+   }
+  },
+  "applied": "duck-pond",
+  "path": [
+   "All",
+   "Anthropic",
+   "Any",
+   "Duck pond"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null,
+    "current": "Duck pond"
+   },
+   {
+    "title": "Window",
+    "rows": [
+     "All, in turn",
+     "Follow",
+     "Light",
+     "Dark",
+     "Random"
+    ],
+    "current": "Dark",
+    "dim": [
+     "Dark"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "System, Anthropic, Plotter tide: Follow is the one Window that follows the computer, Light and Dark dimmed",
+  "settings": {
+   "look": "system"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Anthropic",
+   "Any",
+   "Plotter tide"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null
+   },
+   {
+    "title": "Window",
+    "rows": [
+     "All, in turn",
+     "Follow",
+     "Light",
+     "Dark",
+     "Random"
+    ],
+    "current": "Follow",
+    "dim": [
+     "Light",
+     "Dark"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Dark, Live, Air traffic: View, then the airport and the plane, the flight path's first",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "Live",
+   "Air traffic"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "Flight path",
+     "Follow on the map",
+     "Cockpit",
+     "Tower",
+     "Spotter",
+     "Area",
+     "Random"
+    ],
+    "current": null
+   },
+   {
+    "title": "Airport",
+    "rows": [
+     "Auto: JFK",
+     "EWR Newark Liberty International Airport",
+     "LGA LaGuardia Airport",
+     "JFK John F. Kennedy International Airport",
+     "Code…"
+    ],
+    "current": "Auto: JFK"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…"
+    ],
+    "current": "Auto"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the map following BAW117: Plane lists it, current, between Auto and Callsign…",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "plane": "BAW117"
+   }
+  },
+  "applied": "air-map",
+  "path": [],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "Flight path",
+     "Follow on the map",
+     "Cockpit",
+     "Tower",
+     "Spotter",
+     "Area",
+     "Random"
+    ],
+    "current": "Follow on the map"
+   },
+   {
+    "title": "Airport",
+    "rows": null,
+    "current": "Auto: JFK"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "BAW117",
+     "Callsign…"
+    ],
+    "current": "BAW117"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the tower at Auto: the large airports within 150 km of the place, nearest first",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "air-tower",
+  "path": [],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "Flight path",
+     "Follow on the map",
+     "Cockpit",
+     "Tower",
+     "Spotter",
+     "Area",
+     "Random"
+    ],
+    "current": "Tower"
+   },
+   {
+    "title": "Airport",
+    "rows": [
+     "Auto: JFK",
+     "EWR Newark Liberty International Airport",
+     "LGA LaGuardia Airport",
+     "JFK John F. Kennedy International Airport",
+     "Code…"
+    ],
+    "current": "Auto: JFK"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…"
+    ],
+    "current": "Auto"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the tower over LHR, saved by its IATA code and far from the place: a row of its own after the near ones",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "tower": "LHR"
+   }
+  },
+  "applied": "air-tower",
+  "path": [],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "Flight path",
+     "Follow on the map",
+     "Cockpit",
+     "Tower",
+     "Spotter",
+     "Area",
+     "Random"
+    ],
+    "current": "Tower"
+   },
+   {
+    "title": "Airport",
+    "rows": [
+     "Auto: JFK",
+     "EWR Newark Liberty International Airport",
+     "LGA LaGuardia Airport",
+     "JFK John F. Kennedy International Airport",
+     "LHR London Heathrow Airport",
+     "Code…"
+    ],
+    "current": "LHR London Heathrow Airport"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…"
+    ],
+    "current": "Auto"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Spotter at Auto: an Airport column of the tower's airports, the large ones within 150 km of the place, nearest first",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "air-spotter",
+  "path": [],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "Flight path",
+     "Follow on the map",
+     "Cockpit",
+     "Tower",
+     "Spotter",
+     "Area",
+     "Random"
+    ],
+    "current": "Spotter"
+   },
+   {
+    "title": "Airport",
+    "rows": [
+     "Auto: JFK",
+     "EWR Newark Liberty International Airport",
+     "LGA LaGuardia Airport",
+     "JFK John F. Kennedy International Airport",
+     "Code…"
+    ],
+    "current": "Auto: JFK"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…"
+    ],
+    "current": "Auto"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Spotter with the area view over Heathrow and no tower chosen: Auto is the area's airport",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "area": "EGLL"
+   }
+  },
+  "applied": "air-spotter",
+  "path": [],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "Flight path",
+     "Follow on the map",
+     "Cockpit",
+     "Tower",
+     "Spotter",
+     "Area",
+     "Random"
+    ],
+    "current": "Spotter"
+   },
+   {
+    "title": "Airport",
+    "rows": [
+     "Auto: LHR",
+     "EWR Newark Liberty International Airport",
+     "LGA LaGuardia Airport",
+     "JFK John F. Kennedy International Airport",
+     "Code…"
+    ],
+    "current": "Auto: LHR"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…"
+    ],
+    "current": "Auto"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Football following CHI, its home team random",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "random",
+     "away": "CHI"
+    }
+   },
+   "live": {
+    "football": "CHI"
+   }
+  },
+  "applied": "football",
+  "path": [
+   "All",
+   "Sports",
+   "Football"
+  ],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "Simulated",
+     "Follow CHI",
+     "Replay: Super Bowl LI",
+     "Home: a new team each game",
+     "Away: CHI",
+     "Length: Full game",
+     "Callouts: on",
+     "Strip width: Narrow",
+     "Random"
+    ],
+    "current": "Follow CHI"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Kalshi on show with Politics in turn as a board: Market and Format mark them",
+  "settings": {
+   "look": "dark",
+   "kalshi": {
+    "turn": {
+     "category": "Politics"
+    },
+    "format": "board"
+   }
+  },
+  "applied": "kalshi",
+  "path": [],
+  "step": 3,
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Market",
+    "rows": null,
+    "current": "Politics"
+   },
+   {
+    "title": "Format",
+    "rows": null,
+    "current": "Board"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Kalshi in turn, with what it shows: the turn's markets end the Market column, the one on show ●, then the chart's lines",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "kalshi",
+  "path": [],
+  "step": 3,
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "kalshi",
+   "label": "Kalshi: Markets",
+   "sections": [
+    {
+     "id": "shown",
+     "title": "On show",
+     "items": [
+      {
+       "id": "shown:KXPRESNOMD-28",
+       "label": "2028 Democratic presidential nominee",
+       "note": "Gavin Newsom 31% · 2 of 3, in turn",
+       "isShown": true,
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": null,
+         "turn": null
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "outcome",
+     "title": "Lines on the chart",
+     "items": [
+      {
+       "id": "outcome:KXPRESNOMD-28-GN",
+       "label": "Gavin Newsom",
+       "note": "31%",
+       "isShown": true,
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": "KXPRESNOMD-28-GN",
+         "turn": null
+        }
+       }
+      },
+      {
+       "id": "outcome:KXPRESNOMD-28-JO",
+       "label": "Jon Ossoff",
+       "note": "22%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": "KXPRESNOMD-28-JO",
+         "turn": null
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "also",
+     "title": "Also trading",
+     "items": [
+      {
+       "id": "also:KXBTCD-26DEC1219",
+       "label": "BTC price today at 7pm EST?",
+       "note": "$92,000 or above 52%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXBTCD-26DEC1219",
+         "market": null,
+         "turn": null
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "queue",
+     "title": "In turn",
+     "note": "2 of 3",
+     "nextAt": "2026-12-12T22:06:00.000Z",
+     "items": [
+      {
+       "id": "queue:KXSB-27",
+       "label": "Pro Football Champion?",
+       "note": "Kansas City 18%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXSB-27",
+         "market": null,
+         "turn": null
+        }
+       }
+      },
+      {
+       "id": "queue:KXPRESNOMD-28",
+       "label": "2028 Democratic presidential nominee",
+       "note": "Gavin Newsom 31%",
+       "isShown": true,
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": null,
+         "turn": null
+        }
+       }
+      },
+      {
+       "id": "queue:KXBTCD-26DEC1219",
+       "label": "BTC price today at 7pm EST?",
+       "note": "$92,000 or above 52%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXBTCD-26DEC1219",
+         "market": null,
+         "turn": null
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Market",
+    "rows": null,
+    "current": "All markets, in turn",
+    "now": [
+     "Pro Football Champion?",
+     "2028 Democratic presidential nominee",
+     "BTC price today at 7pm EST?",
+     "Gavin Newsom",
+     "Jon Ossoff"
+    ],
+    "nowShown": "2028 Democratic presidential nominee"
+   },
+   {
+    "title": "Format",
+    "rows": null,
+    "current": "Chart"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the map at Auto, with what it shows: the plane followed ●, then the flights at the airport and every other plane heard nearby",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "air-map",
+  "path": [],
+  "step": 3,
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "air-map",
+   "label": "Air traffic: Follow on the map",
+   "sections": [
+    {
+     "id": "plane",
+     "title": "Now following",
+     "items": [
+      {
+       "id": "plane:BEL52B",
+       "label": "BEL52B",
+       "note": "JFK → BRU · 10,400 ft",
+       "isShown": true,
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "BEL52B"
+        }
+       },
+       "find": "bel52b bel brussels airlines kjfk jfk new york ebbr bru brussels"
+      }
+     ]
+    },
+    {
+     "id": "field",
+     "title": "At JFK",
+     "items": [
+      {
+       "id": "field:DAL668",
+       "label": "DAL668",
+       "note": "B739 · ATL → JFK · landing 22L in 2 min",
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "DAL668"
+        }
+       },
+       "find": "dal668 dal delta air lines katl atl atlanta kjfk jfk new york"
+      },
+      {
+       "id": "field:ICE614",
+       "label": "ICE614",
+       "note": "B763 · JFK → KEF · departing · 3,900 ft",
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "ICE614"
+        }
+       },
+       "find": "ice614 ice icelandair kjfk jfk new york bikf kef reykjavik"
+      }
+     ]
+    },
+    {
+     "id": "near",
+     "title": "Nearby",
+     "items": [
+      {
+       "id": "near:JBU1173",
+       "label": "JBU1173",
+       "note": "FL180 · 11 nm",
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "JBU1173"
+        }
+       },
+       "find": "jbu1173 jbu"
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": null,
+    "current": "Follow on the map"
+   },
+   {
+    "title": "Airport",
+    "rows": null,
+    "current": "Auto: JFK"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…",
+     "BEL52B",
+     "DAL668",
+     "ICE614",
+     "JBU1173"
+    ],
+    "current": "Auto",
+    "now": [
+     "BEL52B",
+     "DAL668",
+     "ICE614",
+     "JBU1173"
+    ],
+    "nowShown": "BEL52B"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the tower, with what it shows: the Plane column lists its field's flights, each to watch there",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "air-tower",
+  "path": [],
+  "step": 3,
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "air-tower",
+   "label": "Air traffic: Tower",
+   "sections": [
+    {
+     "id": "field",
+     "title": "At JFK",
+     "items": [
+      {
+       "id": "field:DAL668",
+       "label": "DAL668",
+       "note": "B739 · ATL → JFK · landing 22L in 2 min",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "plane": "DAL668"
+        }
+       },
+       "find": "dal668 dal delta air lines katl atl atlanta kjfk jfk new york"
+      },
+      {
+       "id": "field:ICE614",
+       "label": "ICE614",
+       "note": "B763 · JFK → KEF · departing · 3,900 ft",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "plane": "ICE614"
+        }
+       },
+       "find": "ice614 ice icelandair kjfk jfk new york bikf kef reykjavik"
+      }
+     ]
+    },
+    {
+     "id": "near",
+     "title": "Nearby",
+     "items": [
+      {
+       "id": "near:JBU1173",
+       "label": "JBU1173",
+       "note": "FL180 · 11 nm",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "plane": "JBU1173"
+        }
+       },
+       "find": "jbu1173 jbu"
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": null,
+    "current": "Tower"
+   },
+   {
+    "title": "Airport",
+    "rows": null,
+    "current": "Auto: JFK"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…",
+     "DAL668",
+     "ICE614",
+     "JBU1173"
+    ],
+    "current": "Auto",
+    "now": [
+     "DAL668",
+     "ICE614",
+     "JBU1173"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Lichess TV on show: a Channel column after the scene, the top-rated game in force",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "lichess-tv",
+  "path": [],
+  "step": 3,
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "lichess-tv",
+   "label": "Board games: Lichess TV",
+   "sections": [
+    {
+     "id": "channel",
+     "title": "Channels",
+     "items": [
+      {
+       "id": "channel:best",
+       "label": "All channels",
+       "note": "GM Meridian1610 2766",
+       "applies": "lichess-tv",
+       "writes": {},
+       "isShown": true
+      },
+      {
+       "id": "channel:bullet",
+       "label": "Bullet",
+       "note": "NM Juniper_Fox97 2974",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "bullet"
+        }
+       }
+      },
+      {
+       "id": "channel:blitz",
+       "label": "Blitz",
+       "note": "GM Player9 2571",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "blitz"
+        }
+       }
+      },
+      {
+       "id": "channel:rapid",
+       "label": "Rapid",
+       "note": "Player14 2489",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "rapid"
+        }
+       }
+      },
+      {
+       "id": "channel:classical",
+       "label": "Classical",
+       "note": "Player13 1853",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "classical"
+        }
+       }
+      },
+      {
+       "id": "channel:ultraBullet",
+       "label": "UltraBullet",
+       "note": "CM Player8 2207",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "ultraBullet"
+        }
+       }
+      },
+      {
+       "id": "channel:bot",
+       "label": "Bot",
+       "note": "BOT Player6 2964",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "bot"
+        }
+       }
+      },
+      {
+       "id": "channel:computer",
+       "label": "Computer",
+       "note": "Player3 2026",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "computer"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null,
+    "current": "Lichess TV"
+   },
+   {
+    "title": "Channel",
+    "rows": [
+     "All channels",
+     "Bullet",
+     "Blitz",
+     "Rapid",
+     "Classical",
+     "UltraBullet",
+     "Bot",
+     "Computer"
+    ],
+    "current": "All channels"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Football following SF, with what it shows: the teams of its next game and of the day's others end the Game column, those it lacks",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   },
+   "live": {
+    "football": "SF"
+   }
+  },
+  "applied": "football",
+  "path": [],
+  "step": 3,
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "football",
+   "label": "Sports: Football",
+   "sections": [
+    {
+     "id": "board",
+     "title": "Next game",
+     "note": "LAR @ SF · SUN 1:25 PM",
+     "items": [
+      {
+       "id": "board:401873120:LAR",
+       "label": "Follow LAR",
+       "note": "LAR @ SF · SUN 1:25 PM",
+       "applies": "football",
+       "writes": {
+        "live": {
+         "football": "LAR"
+        }
+       },
+       "group": "401873120"
+      },
+      {
+       "id": "board:401873120:SF",
+       "label": "Follow SF",
+       "note": "LAR @ SF · SUN 1:25 PM",
+       "applies": "football",
+       "writes": {},
+       "group": "401873120",
+       "isShown": true
+      }
+     ]
+    },
+    {
+     "id": "today",
+     "title": "Today in the NFL",
+     "items": [
+      {
+       "id": "today:401873119:KC",
+       "label": "Follow KC",
+       "note": "KC @ CIN · SUN 10:00 AM",
+       "applies": "football",
+       "writes": {
+        "live": {
+         "football": "KC"
+        }
+       },
+       "group": "401873119"
+      },
+      {
+       "id": "today:401873119:CIN",
+       "label": "Follow CIN",
+       "note": "KC @ CIN · SUN 10:00 AM",
+       "applies": "football",
+       "writes": {
+        "live": {
+         "football": "CIN"
+        }
+       },
+       "group": "401873119"
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "Simulated",
+     "Follow SF",
+     "Follow CHI",
+     "Replay: Super Bowl LI",
+     "Home: SF",
+     "Away: CHI",
+     "Length: Full game",
+     "Callouts: on",
+     "Strip width: Narrow",
+     "Random",
+     "Follow LAR",
+     "Follow KC",
+     "Follow CIN"
+    ],
+    "current": "Follow SF",
+    "now": [
+     "Follow LAR",
+     "Follow KC",
+     "Follow CIN"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Grandmasters Noir Carlsen v Caruana saved before the merge: Grandmasters is on show in Noir with Carlsen v Caruana, every game between them ends the Game column, the one on show ●",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "gm-noir-magnus-fabi",
+  "path": [],
+  "step": 5,
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "gm-noir-magnus-fabi",
+   "label": "Grandmasters: Noir: Carlsen v Caruana",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Carlsen v Caruana games",
+     "note": "219 games",
+     "items": [
+      {
+       "id": "game:turn",
+       "label": "Every game in turn",
+       "note": "game 2 of 219 now",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {},
+       "find": "every game in turn all"
+      },
+      {
+       "id": "game:lichess-oLo7q12t",
+       "label": "World Championship 2018, game 12",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-oLo7q12t"
+        }
+       },
+       "find": "world championship 2018 game 12 2018.11.26 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:20181121-w6wtw",
+       "label": "World Championship 2018, game 9",
+       "note": "½-½ · Carlsen White · English Opening",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181121-w6wtw"
+        }
+       },
+       "find": "world championship 2018 game 9 2018.11.21 london eng english opening a29 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:lichess-gnCbmvaX",
+       "label": "World Championship 2018, game 8",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-gnCbmvaX"
+        }
+       },
+       "find": "world championship 2018 game 8 2018.11.19 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real",
+       "isShown": true
+      },
+      {
+       "id": "game:20181109-d5gac",
+       "label": "World Championship 2018, game 1",
+       "note": "½-½ · Caruana White · Sicilian, Rossolimo",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181109-d5gac"
+        }
+       },
+       "find": "world championship 2018 game 1 2018.11.09 london eng sicilian rossolimo b31 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:engine-magnus-fabi-1",
+       "label": "Engine game 1",
+       "note": "½-½ · Carlsen White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-magnus-fabi-1"
+        }
+       },
+       "find": "engine game 1 2026 magnus carlsen fabiano caruana"
+      },
+      {
+       "id": "game:engine-fabi-magnus-2",
+       "label": "Engine game 2",
+       "note": "0-1 · Caruana White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-fabi-magnus-2"
+        }
+       },
+       "find": "engine game 2 2026 magnus carlsen fabiano caruana"
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Style",
+    "rows": null,
+    "current": "Noir"
+   },
+   {
+    "title": "Players",
+    "rows": null,
+    "current": "Carlsen v Caruana"
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "All, in turn",
+     "Engine",
+     "Random",
+     "World Championship 2018, game 12",
+     "World Championship 2018, game 9",
+     "World Championship 2018, game 8",
+     "World Championship 2018, game 1",
+     "Engine game 1",
+     "Engine game 2"
+    ],
+    "current": "All, in turn",
+    "now": [
+     "World Championship 2018, game 12",
+     "World Championship 2018, game 9",
+     "World Championship 2018, game 8",
+     "World Championship 2018, game 1",
+     "Engine game 1",
+     "Engine game 2"
+    ],
+    "nowShown": "World Championship 2018, game 8"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Grandmasters Noir Carlsen v Caruana on show, \"2018 game 8\" typed in the Game column: only the games every word begins",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "gm-noir-magnus-fabi",
+  "path": [],
+  "typed": {
+   "column": 4,
+   "text": "2018 game 8"
+  },
+  "step": 5,
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "gm-noir-magnus-fabi",
+   "label": "Grandmasters: Noir: Carlsen v Caruana",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Carlsen v Caruana games",
+     "note": "219 games",
+     "items": [
+      {
+       "id": "game:turn",
+       "label": "Every game in turn",
+       "note": "game 2 of 219 now",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {},
+       "find": "every game in turn all"
+      },
+      {
+       "id": "game:lichess-oLo7q12t",
+       "label": "World Championship 2018, game 12",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-oLo7q12t"
+        }
+       },
+       "find": "world championship 2018 game 12 2018.11.26 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:20181121-w6wtw",
+       "label": "World Championship 2018, game 9",
+       "note": "½-½ · Carlsen White · English Opening",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181121-w6wtw"
+        }
+       },
+       "find": "world championship 2018 game 9 2018.11.21 london eng english opening a29 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:lichess-gnCbmvaX",
+       "label": "World Championship 2018, game 8",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-gnCbmvaX"
+        }
+       },
+       "find": "world championship 2018 game 8 2018.11.19 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real",
+       "isShown": true
+      },
+      {
+       "id": "game:20181109-d5gac",
+       "label": "World Championship 2018, game 1",
+       "note": "½-½ · Caruana White · Sicilian, Rossolimo",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181109-d5gac"
+        }
+       },
+       "find": "world championship 2018 game 1 2018.11.09 london eng sicilian rossolimo b31 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:engine-magnus-fabi-1",
+       "label": "Engine game 1",
+       "note": "½-½ · Carlsen White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-magnus-fabi-1"
+        }
+       },
+       "find": "engine game 1 2026 magnus carlsen fabiano caruana"
+      },
+      {
+       "id": "game:engine-fabi-magnus-2",
+       "label": "Engine game 2",
+       "note": "0-1 · Caruana White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-fabi-magnus-2"
+        }
+       },
+       "find": "engine game 2 2026 magnus carlsen fabiano caruana"
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Style",
+    "rows": null
+   },
+   {
+    "title": "Players",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "All, in turn",
+     "Engine",
+     "Random",
+     "World Championship 2018, game 8"
+    ],
+    "current": "All, in turn",
+    "now": [
+     "World Championship 2018, game 8"
+    ],
+    "nowShown": "World Championship 2018, game 8"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Christmas: each pines scene is one, its Style a column after it, Painted by default",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": "Christmas 5"
+   },
+   {
+    "title": "Busy",
+    "rows": [
+     "Any 5",
+     "▪▫▫▫▫ 1",
+     "▪▪▫▫▫ 3",
+     "▪▪▪▫▫ 1",
+     "Random"
+    ],
+    "current": "Any 5"
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "All, in turn",
+     "Friends",
+     "Cabin",
+     "Night bus",
+     "Sleigh",
+     "Classic",
+     "Random"
+    ],
+    "current": "Friends"
+   },
+   {
+    "title": "Style",
+    "rows": [
+     "All, in turn",
+     "Painted",
+     "Pixel",
+     "ASCII",
+     "Random"
+    ],
+    "current": "Painted"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Christmas, Classic: its Style adds Live weather, the snow outside",
+  "settings": {
+   "look": "dark",
+   "styles": {
+    "classic": "Live weather"
+   }
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Christmas",
+   "Any",
+   "Classic"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null,
+    "current": "Friends"
+   },
+   {
+    "title": "Style",
+    "rows": [
+     "All, in turn",
+     "Painted",
+     "Pixel",
+     "ASCII",
+     "Live weather",
+     "Random"
+    ],
+    "current": "Live weather"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Christmas saved as Snow pines, its old name: the type reads as Christmas; pixel-cabin, saved before the merge, is Cabin in Pixel",
+  "settings": {
+   "look": "dark",
+   "type": "Snow pines"
+  },
+  "applied": "pixel-cabin",
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": "Christmas 5"
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null,
+    "current": "Cabin"
+   },
+   {
+    "title": "Style",
+    "rows": [
+     "All, in turn",
+     "Painted",
+     "Pixel",
+     "ASCII",
+     "Live weather",
+     "Random"
+    ],
+    "current": "Pixel"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Holidays: a row of the Show column, off by default, In season once chosen",
+  "settings": {
+   "look": "dark",
+   "holidays": "in-season"
+  },
+  "applied": "friends",
+  "path": [
+   "Holidays: in season"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: in season",
+     "Place: not set",
+     "Off"
+    ],
+    "current": "All 227"
+   },
+   {
+    "title": "Holidays",
+    "rows": [
+     "Off",
+     "In season"
+    ],
+    "current": "In season"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the Satellites chart following the ISS: Follow lists Stop following, then the satellites overhead, the ISS ●",
+  "settings": {
+   "look": "dark",
+   "sky": {
+    "follow": 25544
+   }
+  },
+  "applied": "sky-satellites",
+  "path": [],
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "sky-satellites",
+   "label": "Sky: Satellites",
+   "sections": [
+    {
+     "id": "overhead",
+     "title": "Overhead now",
+     "items": [
+      {
+       "id": "overhead:unfollow",
+       "label": "Stop following",
+       "note": "ISS (ZARYA)",
+       "applies": "sky-satellites",
+       "writes": {
+        "sky": {
+         "follow": null
+        }
+       }
+      },
+      {
+       "id": "overhead:25544",
+       "label": "ISS (ZARYA)",
+       "note": "SW 58° · 418 km · sunlit",
+       "isShown": true,
+       "applies": "sky-satellites",
+       "writes": {},
+       "find": "iss (zarya) station 25544"
+      },
+      {
+       "id": "overhead:20580",
+       "label": "HST",
+       "note": "E 31° · 535 km · sunlit",
+       "applies": "sky-satellites",
+       "writes": {
+        "sky": {
+         "follow": 20580
+        }
+       },
+       "find": "hst telescope 20580"
+      },
+      {
+       "id": "overhead:44235",
+       "label": "STARLINK-1007",
+       "note": "rising in the NW",
+       "applies": "sky-satellites",
+       "writes": {
+        "sky": {
+         "follow": 44235
+        }
+       },
+       "find": "starlink-1007 starlink 44235"
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": "Sky 5"
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "Constellations",
+     "Planets",
+     "South",
+     "Daylight",
+     "Satellites",
+     "Random"
+    ],
+    "current": "Satellites"
+   },
+   {
+    "title": "Follow",
+    "rows": [
+     "Stop following",
+     "ISS (ZARYA)",
+     "HST",
+     "STARLINK-1007"
+    ],
+    "current": "ISS (ZARYA)",
+    "now": [
+     "ISS (ZARYA)",
+     "HST",
+     "STARLINK-1007"
+    ],
+    "nowShown": "ISS (ZARYA)"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Constellations: a Satellites column, Off by default",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Sky",
+   "Constellations"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": null
+   },
+   {
+    "title": "Satellites",
+    "rows": [
+     "Off",
+     "Notable",
+     "All"
+    ],
+    "current": "Off"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Live Earth: View, then Wikipedia's twelve languages, English by default",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Live Earth",
+   "Wikipedia edits"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "GitHub",
+     "Earthquakes",
+     "Wikipedia edits",
+     "Ships",
+     "Trains",
+     "Rocket launches",
+     "Random"
+    ]
+   },
+   {
+    "title": "Wiki",
+    "rows": [
+     "English Wikipedia",
+     "German Wikipedia",
+     "French Wikipedia",
+     "Spanish Wikipedia",
+     "Italian Wikipedia",
+     "Japanese Wikipedia",
+     "Russian Wikipedia",
+     "Portuguese Wikipedia",
+     "Chinese Wikipedia",
+     "Polish Wikipedia",
+     "Dutch Wikipedia",
+     "Swedish Wikipedia"
+    ],
+    "current": "English Wikipedia"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the area view over a city chosen lately: Area lists Auto, the area, the recent ones; Plane follows",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "area": "city:San Francisco, US",
+    "recent": [
+     "city:San Francisco, US",
+     "country:JP",
+     "KJFK"
+    ]
+   }
+  },
+  "applied": "air-area",
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": null,
+    "current": "Area"
+   },
+   {
+    "title": "Area",
+    "rows": [
+     "Auto",
+     "San Francisco, US",
+     "JP",
+     "KJFK",
+     "Airport, city or country…"
+    ],
+    "current": "San Francisco, US"
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…"
+    ],
+    "current": "Auto"
+   }
+  ]
+ },
+ {
+  "name": "Dark, the area view over JFK, with what it shows: Area ends with its tower, Plane with the planes on its map",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "area": "KJFK"
+   }
+  },
+  "applied": "air-area",
+  "path": [],
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "air-area",
+   "label": "Air traffic: Area",
+   "sections": [
+    {
+     "id": "area",
+     "title": "Area",
+     "items": [
+      {
+       "id": "area:KJFK",
+       "label": "JFK",
+       "note": "New York · 41 planes",
+       "isShown": true,
+       "applies": "air-area",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "screen",
+     "title": "On screen",
+     "note": "2 of 41",
+     "items": [
+      {
+       "id": "screen:DAL668",
+       "label": "DAL668",
+       "note": "ATL → JFK · final 22l · 3 nm",
+       "applies": "air-area",
+       "writes": {
+        "air": {
+         "plane": "DAL668"
+        }
+       },
+       "find": "dal668 delta air lines atl jfk atlanta new york"
+      },
+      {
+       "id": "screen:ICE614",
+       "label": "ICE614",
+       "note": "JFK → KEF · climbing · 14 nm",
+       "applies": "air-area",
+       "writes": {
+        "air": {
+         "plane": "ICE614"
+        }
+       },
+       "find": "ice614 icelandair jfk kef new york reykjavik"
+      }
+     ]
+    },
+    {
+     "id": "airport",
+     "title": "Tower",
+     "items": [
+      {
+       "id": "airport:KJFK",
+       "label": "Tower at JFK",
+       "note": "John F. Kennedy International Airport",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "tower": "KJFK"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": null,
+    "current": "Area"
+   },
+   {
+    "title": "Area",
+    "rows": [
+     "Auto",
+     "KJFK",
+     "Airport, city or country…",
+     "Tower at JFK"
+    ],
+    "current": "KJFK",
+    "now": [
+     "Tower at JFK"
+    ],
+    "nowShown": null
+   },
+   {
+    "title": "Plane",
+    "rows": [
+     "Auto",
+     "Callsign…",
+     "DAL668",
+     "ICE614"
+    ],
+    "current": "Auto",
+    "now": [
+     "DAL668",
+     "ICE614"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Find My on show: Around you, its settings, then the people; View opens the views it offers",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "findmy",
+  "path": [
+   "All",
+   "Find My",
+   "View: Nearby"
+  ],
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "findmy",
+   "label": "Find My: Around you",
+   "sections": [
+    {
+     "id": "view",
+     "title": "View",
+     "items": [
+      {
+       "id": "view:nearby",
+       "label": "Nearby",
+       "note": "everyone within 50 mi",
+       "isShown": true,
+       "applies": "findmy",
+       "writes": {}
+      },
+      {
+       "id": "view:around",
+       "label": "Around you",
+       "note": "rings round you",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "around"
+        }
+       }
+      },
+      {
+       "id": "view:everyone",
+       "label": "Everyone",
+       "note": "fits every person",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "everyone"
+        }
+       }
+      },
+      {
+       "id": "view:city:springfield",
+       "label": "Springfield",
+       "note": "20 mi across",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "city:springfield"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "around",
+     "title": "Centred on",
+     "items": [
+      {
+       "id": "around:you",
+       "label": "You",
+       "note": "Springfield",
+       "isShown": true,
+       "applies": "findmy",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "people",
+     "title": "People",
+     "items": [
+      {
+       "id": "people:Avery Example",
+       "label": "Avery Example",
+       "note": "2 mi NE · 5 min ago",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "focus": "Avery Example"
+        }
+       }
+      },
+      {
+       "id": "people:Blake Example",
+       "label": "Blake Example",
+       "note": "with you",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "focus": "Blake Example"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": "Find My 1"
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "Around you",
+     "People: Shown",
+     "While sharing: Hide",
+     "Things: Off",
+     "View: Nearby",
+     "Everyone",
+     "You",
+     "Avery Example",
+     "Blake Example"
+    ],
+    "current": "Around you",
+    "now": [
+     "You",
+     "Avery Example",
+     "Blake Example"
+    ],
+    "nowShown": "You"
+   },
+   {
+    "title": "View",
+    "rows": [
+     "Nearby",
+     "Around you",
+     "Everyone",
+     "Springfield"
+    ],
+    "current": "Nearby"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Find My with the people hidden, kept on screen while sharing, and things on",
+  "settings": {
+   "look": "dark",
+   "findmy": {
+    "people": "off",
+    "sharing": "show",
+    "things": "on",
+    "view": "everyone"
+   }
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Find My"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "Around you",
+     "People: Hidden",
+     "While sharing: Show",
+     "Things: On",
+     "View: Everyone",
+     "Everyone"
+    ],
+    "current": "Everyone"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Network: the scene, then how it tests the line",
+  "settings": {
+   "look": "dark",
+   "net": {
+    "test": "full"
+   }
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Network",
+   "Network tests: full"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "Internet speed",
+     "Network tests: full"
+    ],
+    "current": null
+   },
+   {
+    "title": "Network tests",
+    "rows": [
+     "Off",
+     "Light",
+     "Full"
+    ],
+    "current": "Full"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Place at the current location: a city typed lists the cities it begins, the most populous first",
+  "settings": {
+   "look": "dark"
+  },
+  "location": "40.73 -73.99 here",
+  "applied": "friends",
+  "path": [
+   "Place: current location"
+  ],
+  "typed": {
+   "column": 1,
+   "text": "portland"
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": [
+     "All 227",
+     "Events 12",
+     "Live 31",
+     "Replays 6",
+     "Playable 62",
+     "Random",
+     "Look: Dark",
+     "Shuffle: off",
+     "Holidays: off",
+     "Place: current location",
+     "Off"
+    ],
+    "current": "All 227"
+   },
+   {
+    "title": "Place",
+    "rows": [
+     "Current location",
+     "Portland, US",
+     "Portland, AU"
+    ],
+    "current": "Current location"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Place at a city chosen: the city, current, after Current location",
+  "settings": {
+   "look": "dark"
+  },
+  "location": "45.522 -122.6819 Portland, US",
+  "applied": "friends",
+  "path": [
+   "Place: Portland, US"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Place",
+    "rows": [
+     "Current location",
+     "Portland, US"
+    ],
+    "current": "Portland, US"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Football's Home: Conference, Division and the team, each list with its All, and the scene's own team first",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "football",
+  "teams": {
+   "leagues": {
+    "football/nfl": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "color": "#00338d",
+       "alt": "#d50a0a"
+      },
+      {
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "color": "#0b1c3a",
+       "alt": "#e64100"
+      },
+      {
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "color": "#204e32",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "KC",
+       "name": "Kansas City Chiefs",
+       "color": "#e31837",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "LV",
+       "name": "Las Vegas Raiders",
+       "color": "#000000",
+       "alt": "#a5acaf"
+      },
+      {
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "color": "#008e97",
+       "alt": "#fc4c02"
+      },
+      {
+       "abbr": "SF",
+       "name": "San Francisco 49ers",
+       "color": "#aa0000",
+       "alt": "#b3995d"
+      },
+      {
+       "abbr": "SEA",
+       "name": "Seattle Seahawks",
+       "color": "#002a5c",
+       "alt": "#69be28"
+      }
+     ],
+     "groups": [
+      {
+       "name": "American Football Conference",
+       "short": "AFC",
+       "divisions": [
+        {
+         "name": "AFC East",
+         "teams": [
+          "BUF",
+          "MIA"
+         ]
+        },
+        {
+         "name": "AFC West",
+         "teams": [
+          "KC",
+          "LV"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "National Football Conference",
+       "short": "NFC",
+       "divisions": [
+        {
+         "name": "NFC North",
+         "teams": [
+          "CHI",
+          "GB"
+         ]
+        },
+        {
+         "name": "NFC West",
+         "teams": [
+          "SF",
+          "SEA"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "soccer/eng.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "ARS",
+       "name": "Arsenal",
+       "color": "#e20520",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "CHE",
+       "name": "Chelsea",
+       "color": "#144992",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "LIV",
+       "name": "Liverpool",
+       "color": "#d11317",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "MCI",
+       "name": "Manchester City",
+       "color": "#99c5ea",
+       "alt": "#ffffff"
+      }
+     ]
+    },
+    "soccer/esp.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BAR",
+       "name": "Barcelona",
+       "color": "#a50044",
+       "alt": "#004d98"
+      },
+      {
+       "abbr": "RMA",
+       "name": "Real Madrid",
+       "color": "#ffffff",
+       "alt": "#00529f"
+      }
+     ]
+    }
+   }
+  },
+  "path": [
+   "All",
+   "Sports",
+   "Football",
+   "Home: SF",
+   "NFC",
+   "NFC West"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": null
+   },
+   {
+    "title": "Conference",
+    "rows": [
+     "All of the NFL",
+     "AFC",
+     "NFC",
+     "Random"
+    ],
+    "current": "NFC"
+   },
+   {
+    "title": "Division",
+    "rows": [
+     "All of the NFC",
+     "NFC North",
+     "NFC West",
+     "Random"
+    ],
+    "current": "NFC West"
+   },
+   {
+    "title": "Home team",
+    "rows": [
+     "Scene's own",
+     "SF   San Francisco 49ers",
+     "SEA  Seattle Seahawks",
+     "Random",
+     "A new team each game"
+    ],
+    "current": "SF   San Francisco 49ers"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Football's Away: All of the NFL needs no Division and lists every team",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "football",
+  "teams": {
+   "leagues": {
+    "football/nfl": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "color": "#00338d",
+       "alt": "#d50a0a"
+      },
+      {
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "color": "#0b1c3a",
+       "alt": "#e64100"
+      },
+      {
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "color": "#204e32",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "KC",
+       "name": "Kansas City Chiefs",
+       "color": "#e31837",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "LV",
+       "name": "Las Vegas Raiders",
+       "color": "#000000",
+       "alt": "#a5acaf"
+      },
+      {
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "color": "#008e97",
+       "alt": "#fc4c02"
+      },
+      {
+       "abbr": "SF",
+       "name": "San Francisco 49ers",
+       "color": "#aa0000",
+       "alt": "#b3995d"
+      },
+      {
+       "abbr": "SEA",
+       "name": "Seattle Seahawks",
+       "color": "#002a5c",
+       "alt": "#69be28"
+      }
+     ],
+     "groups": [
+      {
+       "name": "American Football Conference",
+       "short": "AFC",
+       "divisions": [
+        {
+         "name": "AFC East",
+         "teams": [
+          "BUF",
+          "MIA"
+         ]
+        },
+        {
+         "name": "AFC West",
+         "teams": [
+          "KC",
+          "LV"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "National Football Conference",
+       "short": "NFC",
+       "divisions": [
+        {
+         "name": "NFC North",
+         "teams": [
+          "CHI",
+          "GB"
+         ]
+        },
+        {
+         "name": "NFC West",
+         "teams": [
+          "SF",
+          "SEA"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "soccer/eng.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "ARS",
+       "name": "Arsenal",
+       "color": "#e20520",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "CHE",
+       "name": "Chelsea",
+       "color": "#144992",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "LIV",
+       "name": "Liverpool",
+       "color": "#d11317",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "MCI",
+       "name": "Manchester City",
+       "color": "#99c5ea",
+       "alt": "#ffffff"
+      }
+     ]
+    },
+    "soccer/esp.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BAR",
+       "name": "Barcelona",
+       "color": "#a50044",
+       "alt": "#004d98"
+      },
+      {
+       "abbr": "RMA",
+       "name": "Real Madrid",
+       "color": "#ffffff",
+       "alt": "#00529f"
+      }
+     ]
+    }
+   }
+  },
+  "path": [
+   "All",
+   "Sports",
+   "Football",
+   "Away: CHI",
+   "All of the NFL"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": null
+   },
+   {
+    "title": "Conference",
+    "rows": [
+     "All of the NFL",
+     "AFC",
+     "NFC",
+     "Random"
+    ],
+    "current": "NFC"
+   },
+   {
+    "title": "Away team",
+    "rows": [
+     "Scene's own",
+     "BUF  Buffalo Bills",
+     "CHI  Chicago Bears",
+     "GB   Green Bay Packers",
+     "KC   Kansas City Chiefs",
+     "LV   Las Vegas Raiders",
+     "MIA  Miami Dolphins",
+     "SF   San Francisco 49ers",
+     "SEA  Seattle Seahawks",
+     "Random",
+     "A new team each game"
+    ],
+    "current": "CHI  Chicago Bears"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Soccer's Home: Country with All countries, then League, then the team",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "soccer": {
+     "home": "ARS",
+     "away": "BAR",
+     "homeLeague": "eng.1",
+     "awayLeague": "esp.1"
+    }
+   }
+  },
+  "applied": "soccer",
+  "teams": {
+   "leagues": {
+    "football/nfl": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "color": "#00338d",
+       "alt": "#d50a0a"
+      },
+      {
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "color": "#0b1c3a",
+       "alt": "#e64100"
+      },
+      {
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "color": "#204e32",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "KC",
+       "name": "Kansas City Chiefs",
+       "color": "#e31837",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "LV",
+       "name": "Las Vegas Raiders",
+       "color": "#000000",
+       "alt": "#a5acaf"
+      },
+      {
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "color": "#008e97",
+       "alt": "#fc4c02"
+      },
+      {
+       "abbr": "SF",
+       "name": "San Francisco 49ers",
+       "color": "#aa0000",
+       "alt": "#b3995d"
+      },
+      {
+       "abbr": "SEA",
+       "name": "Seattle Seahawks",
+       "color": "#002a5c",
+       "alt": "#69be28"
+      }
+     ],
+     "groups": [
+      {
+       "name": "American Football Conference",
+       "short": "AFC",
+       "divisions": [
+        {
+         "name": "AFC East",
+         "teams": [
+          "BUF",
+          "MIA"
+         ]
+        },
+        {
+         "name": "AFC West",
+         "teams": [
+          "KC",
+          "LV"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "National Football Conference",
+       "short": "NFC",
+       "divisions": [
+        {
+         "name": "NFC North",
+         "teams": [
+          "CHI",
+          "GB"
+         ]
+        },
+        {
+         "name": "NFC West",
+         "teams": [
+          "SF",
+          "SEA"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "soccer/eng.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "ARS",
+       "name": "Arsenal",
+       "color": "#e20520",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "CHE",
+       "name": "Chelsea",
+       "color": "#144992",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "LIV",
+       "name": "Liverpool",
+       "color": "#d11317",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "MCI",
+       "name": "Manchester City",
+       "color": "#99c5ea",
+       "alt": "#ffffff"
+      }
+     ]
+    },
+    "soccer/esp.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BAR",
+       "name": "Barcelona",
+       "color": "#a50044",
+       "alt": "#004d98"
+      },
+      {
+       "abbr": "RMA",
+       "name": "Real Madrid",
+       "color": "#ffffff",
+       "alt": "#00529f"
+      }
+     ]
+    }
+   }
+  },
+  "path": [
+   "All",
+   "Sports",
+   "Soccer",
+   "Home: ARS",
+   "England",
+   "Premier League"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Sport",
+    "rows": null
+   },
+   {
+    "title": "Game",
+    "rows": null
+   },
+   {
+    "title": "Country",
+    "rows": [
+     "All countries",
+     "England",
+     "Spain",
+     "Germany",
+     "Italy",
+     "France",
+     "Netherlands",
+     "Portugal",
+     "Scotland",
+     "Belgium",
+     "Turkey",
+     "United States",
+     "Mexico",
+     "Brazil",
+     "Argentina",
+     "Europe",
+     "National teams",
+     "Random"
+    ],
+    "current": "England"
+   },
+   {
+    "title": "League",
+    "rows": [
+     "Premier League",
+     "Championship",
+     "Random"
+    ],
+    "current": "Premier League"
+   },
+   {
+    "title": "Home team",
+    "rows": [
+     "Scene's own",
+     "ARS  Arsenal",
+     "CHE  Chelsea",
+     "LIV  Liverpool",
+     "MCI  Manchester City",
+     "Random",
+     "A new team each game"
+    ],
+    "current": "ARS  Arsenal"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Kalshi, \"fed\" typed in Market's field: Search \"fed\" lists each market found in a Markets column, then Format",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "kalshi",
+  "answers": [
+   [
+    "https://api.elections.kalshi.com/v1/search/series?query=fed",
+    "{\"total_results_count\":3,\"current_page\":[{\"series_ticker\":\"KXFEDDECISION\",\"event_ticker\":\"KXFEDDECISION-27JAN\",\"event_title\":\"Fed decision in January 2027?\",\"event_subtitle\":\"Jan 27, 2027\",\"category\":\"Economics\",\"markets\":[]},{\"series_ticker\":\"KXRATECUTCOUNT\",\"event_ticker\":\"KXRATECUTCOUNT-27\",\"event_title\":\"Number of Fed rate cuts in 2027?\",\"category\":\"Economics\",\"markets\":[]},{\"series_ticker\":\"KXFEDCHAIRNOM\",\"event_ticker\":\"KXFEDCHAIRNOM-29\",\"event_title\":\"Who will chair the Fed?\",\"category\":\"Politics\",\"markets\":[]}]}"
+   ],
+   [
+    "https://api.elections.kalshi.com/trade-api/v2/milestones",
+    "{\"milestones\":[]}"
+   ]
+  ],
+  "path": [],
+  "typed": {
+   "column": 2,
+   "text": "fed"
+  },
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Market",
+    "rows": [
+     "Search \"fed\"",
+     "All markets, in turn",
+     "Today's games, in turn",
+     "Politics",
+     "Elections",
+     "Economics",
+     "Financials",
+     "Crypto",
+     "Companies",
+     "Business",
+     "Commodities",
+     "Science and Technology",
+     "Climate and Weather",
+     "Health",
+     "Entertainment",
+     "Social",
+     "Mentions",
+     "Sports",
+     "Random"
+    ],
+    "current": "All markets, in turn"
+   },
+   {
+    "title": "Markets",
+    "rows": [
+     "All of these, in turn",
+     "Fed decision in January 2027?",
+     "Number of Fed rate cuts in 2027?",
+     "Who will chair the Fed?",
+     "Random"
+    ],
+    "current": null
+   },
+   {
+    "title": "Format",
+    "rows": [
+     "Chart",
+     "Board",
+     "Ticker",
+     "Random"
+    ],
+    "current": "Chart"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Kalshi with nothing typed: Market's first row is Search…, which opens its field",
+  "settings": {
+   "look": "dark",
+   "kalshi": {
+    "turn": {
+     "category": "Politics"
+    }
+   }
+  },
+  "applied": "kalshi",
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Market",
+    "rows": [
+     "Search…",
+     "All markets, in turn",
+     "Today's games, in turn",
+     "Politics",
+     "Elections",
+     "Economics",
+     "Financials",
+     "Crypto",
+     "Companies",
+     "Business",
+     "Commodities",
+     "Science and Technology",
+     "Climate and Weather",
+     "Health",
+     "Entertainment",
+     "Social",
+     "Mentions",
+     "Sports",
+     "Random"
+    ],
+    "current": "Politics"
+   },
+   {
+    "title": "Format",
+    "rows": [
+     "Chart",
+     "Board",
+     "Ticker",
+     "Random"
+    ],
+    "current": "Chart"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Chess classics on show: a Game column after the scene, Every game in turn ●, then its six games",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "board-chess-classics",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "board-chess-classics",
+   "label": "Board games: Chess classics",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Games",
+     "note": "6 games",
+     "items": [
+      {
+       "id": "game:1",
+       "label": "The Immortal Game",
+       "note": "London, 1851",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 1
+        }
+       }
+      },
+      {
+       "id": "game:2",
+       "label": "The Evergreen Game",
+       "note": "Berlin, 1852",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 2
+        }
+       }
+      },
+      {
+       "id": "game:3",
+       "label": "The Opera Game",
+       "note": "Paris, 1858",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 3
+        }
+       }
+      },
+      {
+       "id": "game:4",
+       "label": "Réti’s Mate",
+       "note": "Vienna, 1910",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 4
+        }
+       }
+      },
+      {
+       "id": "game:5",
+       "label": "The King Hunt",
+       "note": "London, 1912",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 5
+        }
+       }
+      },
+      {
+       "id": "game:6",
+       "label": "The Game of the Century",
+       "note": "New York, 1956",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 6
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null,
+    "current": "Chess classics"
+   },
+   {
+    "title": "Game",
+    "rows": [
+     "Every game in turn",
+     "The Immortal Game",
+     "The Evergreen Game",
+     "The Opera Game",
+     "Réti’s Mate",
+     "The King Hunt",
+     "The Game of the Century"
+    ],
+    "current": "Every game in turn",
+    "now": [
+     "The Immortal Game",
+     "The Evergreen Game",
+     "The Opera Game",
+     "Réti’s Mate",
+     "The King Hunt",
+     "The Game of the Century"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, the Deep Space Network on show: a Spacecraft column after the scene, All in contact ●, then each spacecraft",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "dsn",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "dsn",
+   "label": "Space: Deep Space Network",
+   "sections": [
+    {
+     "id": "craft",
+     "title": "In contact",
+     "note": "3 spacecraft",
+     "items": [
+      {
+       "id": "craft:vgr1",
+       "label": "Voyager 1",
+       "note": "Madrid · 160 b/s · 23.3 h away",
+       "applies": "dsn",
+       "writes": {
+        "dsn": {
+         "follow": "vgr1"
+        }
+       }
+      },
+      {
+       "id": "craft:mro",
+       "label": "MRO",
+       "note": "Goldstone · 2.6 Mb/s · 13 min away",
+       "applies": "dsn",
+       "writes": {
+        "dsn": {
+         "follow": "mro"
+        }
+       }
+      },
+      {
+       "id": "craft:jwst",
+       "label": "JWST",
+       "note": "Canberra · 28 Mb/s · 5 s away",
+       "applies": "dsn",
+       "writes": {
+        "dsn": {
+         "follow": "jwst"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "All, in turn",
+     "Red light",
+     "Station",
+     "Black hole",
+     "Ringed planet",
+     "Deep Space Network",
+     "Random"
+    ],
+    "current": "Deep Space Network"
+   },
+   {
+    "title": "Spacecraft",
+    "rows": [
+     "All in contact",
+     "Voyager 1",
+     "MRO",
+     "JWST"
+    ],
+    "current": "All in contact",
+    "now": [
+     "Voyager 1",
+     "MRO",
+     "JWST"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Light, Space: the scenes drawn dark only are listed dimmed after the one that shows",
+  "settings": {
+   "look": "light"
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Space"
+  ],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": null
+   },
+   {
+    "title": "Scene",
+    "rows": [
+     "Deep Space Network",
+     "Red light",
+     "Station",
+     "Black hole",
+     "Ringed planet",
+     "Random"
+    ],
+    "current": null,
+    "dim": [
+     "Red light",
+     "Station",
+     "Black hole",
+     "Ringed planet"
+    ]
+   },
+   {
+    "title": "Spacecraft",
+    "rows": [
+     "All in contact"
+    ],
+    "current": "All in contact"
+   }
+  ]
+ },
+ {
+  "name": "Dark, Live Earth's GitHub on show: Repository lists All public events ●, then the repositories on screen",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "earth-github",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "earth-github",
+   "label": "Live Earth: GitHub",
+   "sections": [
+    {
+     "id": "following",
+     "title": "Following",
+     "items": [
+      {
+       "id": "following:all",
+       "label": "All public events",
+       "note": "",
+       "isShown": true,
+       "applies": "earth-github",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "repos",
+     "title": "Repositories on screen",
+     "items": [
+      {
+       "id": "repos:octo/hello",
+       "label": "octo/hello",
+       "note": "3 pushes",
+       "applies": "earth-github",
+       "writes": {
+        "earth": {
+         "repo": "octo/hello"
+        }
+       }
+      },
+      {
+       "id": "repos:acme/rocket",
+       "label": "acme/rocket",
+       "note": "a release",
+       "applies": "earth-github",
+       "writes": {
+        "earth": {
+         "repo": "acme/rocket"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": [
+     "All, in turn",
+     "GitHub",
+     "Earthquakes",
+     "Wikipedia edits",
+     "Ships",
+     "Trains",
+     "Rocket launches",
+     "Random"
+    ],
+    "current": "GitHub"
+   },
+   {
+    "title": "Repository",
+    "rows": [
+     "All public events",
+     "octo/hello",
+     "acme/rocket"
+    ],
+    "current": "All public events",
+    "now": [
+     "octo/hello",
+     "acme/rocket"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Live Earth's earthquakes on show: Quake lists The newest, by itself ●, then the day's quakes",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "earth-quakes",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "earth-quakes",
+   "label": "Live Earth: Earthquakes",
+   "sections": [
+    {
+     "id": "quakes",
+     "title": "Earthquakes, last day",
+     "items": [
+      {
+       "id": "quakes:auto",
+       "label": "The newest, by itself",
+       "note": "",
+       "isShown": true,
+       "applies": "earth-quakes",
+       "writes": {}
+      },
+      {
+       "id": "quakes:us7000aaaa",
+       "label": "M 6.1, off the coast of Honshu",
+       "note": "2 h ago · 35 km deep",
+       "applies": "earth-quakes",
+       "writes": {
+        "earth": {
+         "quake": "us7000aaaa"
+        }
+       }
+      },
+      {
+       "id": "quakes:ak0251bbbb",
+       "label": "M 3.4, Southern Alaska",
+       "note": "40 min ago",
+       "applies": "earth-quakes",
+       "writes": {
+        "earth": {
+         "quake": "ak0251bbbb"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": null,
+    "current": "Earthquakes"
+   },
+   {
+    "title": "Quake",
+    "rows": [
+     "The newest, by itself",
+     "M 6.1, off the coast of Honshu",
+     "M 3.4, Southern Alaska"
+    ],
+    "current": "The newest, by itself",
+    "now": [
+     "M 6.1, off the coast of Honshu",
+     "M 3.4, Southern Alaska"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, Live Earth's launches on show: Launch lists The next launch, by itself ●, then the upcoming and the previous",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "earth-launches",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "earth-launches",
+   "label": "Live Earth: Rocket launches",
+   "sections": [
+    {
+     "id": "launch",
+     "title": "Next launch",
+     "items": [
+      {
+       "id": "launch:auto",
+       "label": "The next launch, by itself",
+       "note": "",
+       "isShown": true,
+       "applies": "earth-launches",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "upcoming",
+     "title": "Upcoming",
+     "items": [
+      {
+       "id": "upcoming:a1",
+       "label": "Falcon 9 · Starlink 12-3",
+       "note": "in 5 h",
+       "applies": "earth-launches",
+       "writes": {
+        "earth": {
+         "launch": "a1"
+        }
+       }
+      },
+      {
+       "id": "upcoming:a2",
+       "label": "Electron · Rocket Lab mission",
+       "note": "tomorrow",
+       "applies": "earth-launches",
+       "writes": {
+        "earth": {
+         "launch": "a2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "previous",
+     "title": "Previous",
+     "items": [
+      {
+       "id": "previous:b1",
+       "label": "Long March 5 · Tianzhou",
+       "note": "yesterday",
+       "applies": "earth-launches",
+       "writes": {
+        "earth": {
+         "launch": "b1"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null
+   },
+   {
+    "title": "View",
+    "rows": null,
+    "current": "Rocket launches"
+   },
+   {
+    "title": "Launch",
+    "rows": [
+     "The next launch, by itself",
+     "Falcon 9 · Starlink 12-3",
+     "Electron · Rocket Lab mission",
+     "Long March 5 · Tianzhou"
+    ],
+    "current": "The next launch, by itself",
+    "now": [
+     "Falcon 9 · Starlink 12-3",
+     "Electron · Rocket Lab mission",
+     "Long March 5 · Tianzhou"
+    ],
+    "nowShown": null
+   }
+  ]
+ },
+ {
+  "name": "Dark, plotter-tide-night saved before the merge: Anthropic's Plotter tide is on show at Window Dark",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "plotter-tide-night",
+  "path": [],
+  "columns": [
+   {
+    "title": "Show",
+    "rows": null
+   },
+   {
+    "title": "Type",
+    "rows": null,
+    "current": "Anthropic 23"
+   },
+   {
+    "title": "Busy",
+    "rows": null
+   },
+   {
+    "title": "Scene",
+    "rows": null,
+    "current": "Plotter tide"
+   },
+   {
+    "title": "Window",
+    "rows": [
+     "All, in turn",
+     "Follow",
+     "Dark",
+     "Light",
+     "Random"
+    ],
+    "current": "Dark",
+    "dim": [
+     "Light"
+    ]
+   }
+  ]
+ }
+]

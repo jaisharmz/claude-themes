@@ -1,0 +1,5485 @@
+{
+  "default": "friends",
+  "choices": [
+    {
+      "id": "friends",
+      "name": "Christmas: Friends",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas painted friends in the snow pixel ascii",
+      "options": [
+        {
+          "key": "style",
+          "title": "Style",
+          "default": "Painted",
+          "values": [
+            {
+              "id": "Painted",
+              "name": "Painted"
+            },
+            {
+              "id": "Pixel",
+              "name": "Pixel"
+            },
+            {
+              "id": "ASCII",
+              "name": "ASCII"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · friends in the snow"
+    },
+    {
+      "id": "cabin",
+      "name": "Christmas: Cabin",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "christmas painted cabin by the fire pixel ascii live weather outside window now",
+      "options": [
+        {
+          "key": "style",
+          "title": "Style",
+          "default": "Painted",
+          "values": [
+            {
+              "id": "Painted",
+              "name": "Painted"
+            },
+            {
+              "id": "Pixel",
+              "name": "Pixel"
+            },
+            {
+              "id": "ASCII",
+              "name": "ASCII"
+            },
+            {
+              "id": "Live weather",
+              "name": "Live weather"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · by the fire"
+    },
+    {
+      "id": "bus",
+      "name": "Christmas: Night bus",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas painted night bus sleepers and something at the window pixel ascii",
+      "options": [
+        {
+          "key": "style",
+          "title": "Style",
+          "default": "Painted",
+          "values": [
+            {
+              "id": "Painted",
+              "name": "Painted"
+            },
+            {
+              "id": "Pixel",
+              "name": "Pixel"
+            },
+            {
+              "id": "ASCII",
+              "name": "ASCII"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · sleepers, and something at the window"
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas: Sleigh",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "christmas painted sleigh lights presents a pixel ascii live weather snow pines in the outside now",
+      "options": [
+        {
+          "key": "style",
+          "title": "Style",
+          "default": "Painted",
+          "values": [
+            {
+              "id": "Painted",
+              "name": "Painted"
+            },
+            {
+              "id": "Pixel",
+              "name": "Pixel"
+            },
+            {
+              "id": "ASCII",
+              "name": "ASCII"
+            },
+            {
+              "id": "Live weather",
+              "name": "Live weather"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · lights, presents, a sleigh"
+    },
+    {
+      "id": "classic",
+      "name": "Christmas: Classic",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "christmas painted classic snow on pines pixel ascii live weather in the outside now",
+      "options": [
+        {
+          "key": "style",
+          "title": "Style",
+          "default": "Painted",
+          "values": [
+            {
+              "id": "Painted",
+              "name": "Painted"
+            },
+            {
+              "id": "Pixel",
+              "name": "Pixel"
+            },
+            {
+              "id": "ASCII",
+              "name": "ASCII"
+            },
+            {
+              "id": "Live weather",
+              "name": "Live weather"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · snow on pines"
+    },
+    {
+      "id": "newyear-countdown",
+      "name": "New Year's Eve: Countdown",
+      "theme": "New Year's Eve",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "new year s eve painted countdown fireworks over the skyline counting to midnight on 31st live",
+      "style": "Painted",
+      "blurb": "yours · fireworks over the skyline, counting to midnight on the 31st"
+    },
+    {
+      "id": "newyear-toast",
+      "name": "New Year's Eve: Midnight toast",
+      "theme": "New Year's Eve",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "new year s eve painted midnight toast a clock tower at twelve glasses raised confetti",
+      "style": "Painted",
+      "blurb": "yours · a clock tower at twelve, glasses raised, confetti"
+    },
+    {
+      "id": "lunar-lanterns",
+      "name": "Lunar New Year: Lanterns",
+      "theme": "Lunar New Year",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "lunar new year painted lanterns red swaying under a gate plum blossom",
+      "style": "Painted",
+      "blurb": "yours · red lanterns swaying under a gate, plum blossom"
+    },
+    {
+      "id": "lunar-dragon",
+      "name": "Lunar New Year: Dragon dance",
+      "theme": "Lunar New Year",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "lunar new year painted dragon dance a rolling along its poles chasing the pearl",
+      "style": "Painted",
+      "blurb": "yours · a dragon rolling along its poles, chasing the pearl"
+    },
+    {
+      "id": "halloween-house",
+      "name": "Halloween: Haunted house",
+      "theme": "Halloween",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "halloween painted haunted house a full moon bats and crooked on the hill",
+      "style": "Painted",
+      "blurb": "yours · a full moon, bats and a crooked house on the hill"
+    },
+    {
+      "id": "halloween-patch",
+      "name": "Halloween: Pumpkin patch",
+      "theme": "Halloween",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "halloween painted pumpkin patch jack o lanterns flickering a scarecrow leaves falling",
+      "style": "Painted",
+      "blurb": "yours · jack-o'-lanterns flickering, a scarecrow, leaves falling"
+    },
+    {
+      "id": "halloween-street",
+      "name": "Halloween: Trick-or-treat",
+      "theme": "Halloween",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "halloween painted trick or treat costumed children walking a lit street",
+      "style": "Painted",
+      "blurb": "yours · costumed children walking a lit street"
+    },
+    {
+      "id": "halloween-friends",
+      "name": "Halloween: Friends",
+      "theme": "Halloween",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "halloween painted friends the in costume asleep after candy",
+      "style": "Painted",
+      "blurb": "yours · the friends in costume, asleep after the candy"
+    },
+    {
+      "id": "pixel-halloween-house",
+      "name": "Halloween: Haunted house",
+      "theme": "Halloween",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "halloween pixel haunted house the on hill bats round moon",
+      "style": "Pixel",
+      "blurb": "yours · the house on the hill, bats round the moon"
+    },
+    {
+      "id": "pixel-halloween-patch",
+      "name": "Halloween: Pumpkin patch",
+      "theme": "Halloween",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "halloween pixel pumpkin patch a scarecrow corn shock and jack o lanterns",
+      "style": "Pixel",
+      "blurb": "yours · a scarecrow, a corn shock and jack-o'-lanterns"
+    },
+    {
+      "id": "diwali-diyas",
+      "name": "Diwali: Diyas and rangoli",
+      "theme": "Diwali",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diwali painted diyas and rangoli a lit doorway terrace of lamps",
+      "style": "Painted",
+      "blurb": "yours · a lit doorway, a rangoli and a terrace of lamps"
+    },
+    {
+      "id": "diwali-rangoli",
+      "name": "Diwali: Rangoli",
+      "theme": "Diwali",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diwali painted rangoli two rangolis from above ringed with diyas",
+      "style": "Painted",
+      "blurb": "yours · two rangolis from above, ringed with diyas"
+    },
+    {
+      "id": "diwali-lanterns",
+      "name": "Diwali: Lanterns",
+      "theme": "Diwali",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "diwali painted lanterns paper before a lit haveli fireworks",
+      "style": "Painted",
+      "blurb": "yours · paper lanterns before a lit haveli, fireworks"
+    },
+    {
+      "id": "thanksgiving-table",
+      "name": "Thanksgiving: Harvest table",
+      "theme": "Thanksgiving",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "thanksgiving painted harvest table a under the maples lights strung over it",
+      "style": "Painted",
+      "blurb": "yours · a table under the maples, lights strung over it"
+    },
+    {
+      "id": "thanksgiving-leaves",
+      "name": "Thanksgiving: Falling leaves",
+      "theme": "Thanksgiving",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "thanksgiving painted falling leaves maples letting go over a leaf pile",
+      "style": "Painted",
+      "blurb": "yours · maples letting go over a leaf pile"
+    },
+    {
+      "id": "thanksgiving-parade",
+      "name": "Thanksgiving: Parade balloon",
+      "theme": "Thanksgiving",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "thanksgiving painted parade balloon a giant turkey floating down the avenue",
+      "style": "Painted",
+      "blurb": "yours · a giant turkey floating down the avenue"
+    },
+    {
+      "id": "hanukkah-menorah",
+      "name": "Hanukkah: Menorah",
+      "theme": "Hanukkah",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "hanukkah painted menorah tonight s candles lit in the window snow outside live",
+      "style": "Painted",
+      "blurb": "yours · tonight's candles lit in the window, snow outside"
+    },
+    {
+      "id": "hanukkah-dreidels",
+      "name": "Hanukkah: Dreidels",
+      "theme": "Hanukkah",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "hanukkah painted dreidels spinning among the gelt",
+      "style": "Painted",
+      "blurb": "yours · dreidels spinning among the gelt"
+    },
+    {
+      "id": "life-evolving",
+      "name": "Automata: Evolving",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata evolving r pentomino 1 103 gens diehard 130 playable life",
+      "blurb": "yours · R-pentomino, 1,103 gens; diehard, 130"
+    },
+    {
+      "id": "life-night",
+      "name": "Automata: Life",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata life glider guns on paper or in green playable",
+      "blurb": "yours · glider guns, on paper or in green"
+    },
+    {
+      "id": "life-swarm",
+      "name": "Automata: Swarm",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 5,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata swarm the busiest life board playable",
+      "blurb": "yours · the busiest Life board"
+    },
+    {
+      "id": "life-traffic",
+      "name": "Automata: Traffic",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata traffic a gun ships and oscillators playable life",
+      "blurb": "yours · a gun, ships and oscillators"
+    },
+    {
+      "id": "life-garden",
+      "name": "Automata: Garden",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata garden oscillators and a stray glider playable life",
+      "blurb": "yours · oscillators and a stray glider"
+    },
+    {
+      "id": "life-drift",
+      "name": "Automata: Drift",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata drift mostly still one glider playable life",
+      "blurb": "yours · mostly still, one glider"
+    },
+    {
+      "id": "life-still",
+      "name": "Automata: Still",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata still the calmest life board playable",
+      "blurb": "yours · the calmest Life board"
+    },
+    {
+      "id": "wireworld",
+      "name": "Automata: Wireworld",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata wireworld electrons on copper wires playable",
+      "blurb": "yours · electrons on copper wires"
+    },
+    {
+      "id": "wireworld-quiet",
+      "name": "Automata: Slow wires",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata slow wires three loops playable wireworld",
+      "blurb": "yours · three slow loops"
+    },
+    {
+      "id": "rule-30",
+      "name": "Automata: Rule 30",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata rule 30 chaos printing on tapes playable life",
+      "blurb": "yours · chaos printing on tapes"
+    },
+    {
+      "id": "life-shooters",
+      "name": "Automata: Shooters",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata shooters glider guns firing into eaters playable life",
+      "blurb": "yours · glider guns firing into eaters"
+    },
+    {
+      "id": "life-adder",
+      "name": "Automata: 2-bit adder",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata 2 bit adder 35 glider guns adding in life playable",
+      "blurb": "yours · 35 glider guns adding in Life"
+    },
+    {
+      "id": "wireworld-counter",
+      "name": "Automata: Counter",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata counter 4 bits counting in wireworld playable",
+      "blurb": "yours · 4 bits counting in Wireworld"
+    },
+    {
+      "id": "brians-brain",
+      "name": "Automata: Brian's Brain",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata brian s brain spaceships of fire playable",
+      "blurb": "yours · spaceships of fire"
+    },
+    {
+      "id": "langtons-ant",
+      "name": "Automata: Langton's ant",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata langton s ant chaos then a highway playable",
+      "blurb": "yours · chaos, then a highway"
+    },
+    {
+      "id": "rule-110",
+      "name": "Automata: Rule 110",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata rule 110 gliders crossing its ether playable",
+      "blurb": "yours · gliders crossing its ether"
+    },
+    {
+      "id": "gray-scott",
+      "name": "Automata: Gray-Scott",
+      "theme": "Automata",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "automata gray scott spots split coral grows playable reaction diffusion",
+      "blurb": "yours · spots split, coral grows"
+    },
+    {
+      "id": "circuits-gates",
+      "name": "Circuits: Gates",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits gates wireworld xor and or",
+      "blurb": "yours · Wireworld XOR and OR"
+    },
+    {
+      "id": "circuits-multiplier",
+      "name": "Circuits: Multiplier",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits multiplier 4 bit products on a waveform",
+      "blurb": "yours · 4-bit products on a waveform"
+    },
+    {
+      "id": "circuits-cpu",
+      "name": "Circuits: Processor",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits processor an 8 bit cpu counting fibonacci",
+      "blurb": "yours · an 8-bit CPU counting Fibonacci"
+    },
+    {
+      "id": "circuits-ripple",
+      "name": "Circuits: Ripple adder",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits ripple adder 4 bits as gates 2n 1 delays",
+      "blurb": "yours · 4 bits as gates, 2n + 1 delays"
+    },
+    {
+      "id": "circuits-lookahead",
+      "name": "Circuits: Lookahead adder",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits lookahead adder p g and one or per carry",
+      "blurb": "yours · p, g and one AND-OR per carry"
+    },
+    {
+      "id": "circuits-select",
+      "name": "Circuits: Carry select",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits carry select both carries at once then a mux",
+      "blurb": "yours · both carries at once, then a mux"
+    },
+    {
+      "id": "circuits-prefix",
+      "name": "Circuits: Prefix adders",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits prefix adders kogge stone and sklansky 8 bits",
+      "blurb": "yours · Kogge–Stone and Sklansky, 8 bits"
+    },
+    {
+      "id": "circuits-carry-save",
+      "name": "Circuits: Carry save",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits carry save three numbers one add",
+      "blurb": "yours · three numbers, one add"
+    },
+    {
+      "id": "circuits-array",
+      "name": "Circuits: Array multiplier",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits array multiplier an and grid rows of adders",
+      "blurb": "yours · an AND grid and rows of adders"
+    },
+    {
+      "id": "circuits-wallace",
+      "name": "Circuits: Wallace and Dadda",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits wallace and dadda 6 dot diagrams stage by",
+      "blurb": "yours · 6 × 6 dot diagrams, stage by stage"
+    },
+    {
+      "id": "circuits-booth",
+      "name": "Circuits: Booth multiplier",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits booth multiplier radix 4 signed 6",
+      "blurb": "yours · radix 4, signed, 6 × 6"
+    },
+    {
+      "id": "circuits-race",
+      "name": "Circuits: Adder race",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits adder race ripple lookahead and kogge stone",
+      "blurb": "yours · ripple, lookahead and Kogge–Stone"
+    },
+    {
+      "id": "machine-cmos-inverter",
+      "name": "Circuits: CMOS inverter",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits cmos inverter a in cross section an inversion channel forming under whichever gate turns on and carriers crossing it as the output charges discharges",
+      "blurb": "yours · a CMOS inverter in cross-section, an inversion channel forming under whichever gate turns on and carriers crossing it as the output charges and discharges"
+    },
+    {
+      "id": "machine-pipeline",
+      "name": "Circuits: Pipeline",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits pipeline a five stage risc v running loop over an array load use hazard stalling cycle values forwarded back to ex and taken branch squashing two instructions",
+      "blurb": "yours · a five-stage RISC-V pipeline running a loop over an array, a load-use hazard stalling a cycle, values forwarded back to EX and a taken branch squashing two instructions"
+    },
+    {
+      "id": "machine-cache-controller",
+      "name": "Circuits: Cache controller",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits cache controller a s four state machine serving loads and stores small direct mapped hitting missing writing dirty blocks back allocating new ones",
+      "blurb": "yours · a cache controller's four-state machine serving loads and stores, a small direct-mapped cache hitting, missing, writing dirty blocks back and allocating new ones"
+    },
+    {
+      "id": "machine-mesi",
+      "name": "Circuits: MESI",
+      "theme": "Circuits",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "circuits mesi four cores on a snooping bus keeping their caches coherent with busrd busrdx busupgr and flush crossing the as each copy moves through modified exclusive shared invalid",
+      "blurb": "yours · four cores on a snooping bus keeping their caches coherent with MESI, BusRd, BusRdX, BusUpgr and Flush crossing the bus as each copy moves through Modified, Exclusive, Shared and Invalid"
+    },
+    {
+      "id": "systems-race-condition",
+      "name": "Systems: Race condition",
+      "theme": "Systems",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "systems race condition two threads run counter 1 as load add and store while a scheduler interleaves them an update is lost then it again under lock the second thread waits its turn reaches 2",
+      "blurb": "yours · two threads run counter = counter + 1 as load, add and store while a scheduler interleaves them and an update is lost, then run it again under a lock, the second thread waits its turn, and the counter reaches 2"
+    },
+    {
+      "id": "systems-ring-buffer",
+      "name": "Systems: Ring buffer",
+      "theme": "Systems",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "systems ring buffer two producers and a consumer share an eight slot the blocking when it fills sleeping empties each wake up signalled down side",
+      "blurb": "yours · two producers and a consumer share an eight-slot ring buffer, the producers blocking when it fills and the consumer sleeping when it empties, each wake-up signalled down the side"
+    },
+    {
+      "id": "systems-cache-replacement",
+      "name": "Systems: Cache replacement",
+      "theme": "Systems",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "systems cache replacement one reference string feeds four caches of frames at once fifo lru clock and belady s optimal each showing its hits misses evictions while their hit counts race",
+      "blurb": "yours · one reference string feeds four caches of four frames at once, FIFO, LRU, Clock and Belady's optimal, each showing its hits, misses and evictions while their hit counts race"
+    },
+    {
+      "id": "systems-priority-queue",
+      "name": "Systems: Priority queue",
+      "theme": "Systems",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "systems priority queue tasks with priorities arrive and are served from a binary min heap drawn as tree its array every sift up down swap moving in both views",
+      "blurb": "yours · tasks with priorities arrive and are served from a binary min-heap drawn as a tree and as its array, every sift-up and sift-down swap moving in both views"
+    },
+    {
+      "id": "algorithms-sorting-race",
+      "name": "Algorithms: Sorting race",
+      "theme": "Algorithms",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "algorithms sorting race six on the same shuffled array bars swapping in narrow lanes each counting its compares and swaps until it finishes place",
+      "blurb": "yours · six sorting algorithms race on the same shuffled array, bars swapping in narrow lanes, each counting its compares and swaps until it finishes in place"
+    },
+    {
+      "id": "algorithms-fibonacci",
+      "name": "Algorithms: Fibonacci",
+      "theme": "Algorithms",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "algorithms fibonacci naive recursion grows the call tree of fib 6 by repeats lit alike while a bottom up table gets same number in seven steps",
+      "blurb": "yours · naive recursion grows the call tree of fib(6) call by call, repeats lit alike, while a bottom-up table gets the same number in seven steps"
+    },
+    {
+      "id": "turing-brainfuck",
+      "name": "Turing complete: Brainfuck",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete brainfuck a hello world in eight commands runs on its tape the pointer jumping between matched brackets and letters printing one by",
+      "blurb": "yours · a hello world in eight commands runs on its tape, the pointer jumping between matched brackets and the letters printing one by one"
+    },
+    {
+      "id": "turing-subleq",
+      "name": "Turing complete: Subleq",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete subleq the one instruction computer multiplies 3 by 4 subtract and jump if result is zero or less",
+      "blurb": "yours · the one-instruction computer multiplies 3 by 4: subtract, and jump if the result is zero or less"
+    },
+    {
+      "id": "turing-scheme",
+      "name": "Turing complete: Scheme",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete scheme factorial 5 by the substitution model expression grows as calls expand and shrinks their values come back",
+      "blurb": "yours · (factorial 5) by the substitution model: the expression grows as calls expand and shrinks as their values come back"
+    },
+    {
+      "id": "turing-lambda",
+      "name": "Turing complete: Lambda calculus",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete lambda calculus plus 2 3 in church numerals one beta reduction at a time down to 5 its tromp diagram redrawn beside the text",
+      "blurb": "yours · PLUS 2 3 in Church numerals, one beta reduction at a time down to 5, its Tromp diagram redrawn beside the text"
+    },
+    {
+      "id": "turing-dominoes",
+      "name": "Turing complete: Dominoes",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete dominoes a two bit adder made of falling rows are wires joined or waves meeting head on xor and row knocked out line makes so the wave spells sum",
+      "blurb": "yours · a two-bit adder made of falling dominoes: rows are wires, joined rows are OR, waves meeting head-on are XOR, and a row knocked out of line makes AND, so the wave spells out the sum"
+    },
+    {
+      "id": "turing-billiard-balls",
+      "name": "Turing complete: Billiard balls",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete billiard balls fredkin and toffoli s ball computer dropped in as bits bounce off mirrors each other where they land is a b not or",
+      "blurb": "yours · Fredkin and Toffoli's billiard ball computer: balls dropped in as bits bounce off mirrors and each other, and where they land is A AND B, A AND NOT B or NOT A AND B"
+    },
+    {
+      "id": "turing-loops",
+      "name": "Turing complete: Self-replicating loops",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete self replicating loops von neumann s building machine as langton cut it down a loop of cells grows an arm curls into copy itself and the copies keep copying colony",
+      "blurb": "yours · von Neumann's self-building machine as Langton cut it down: a loop of cells grows an arm, curls it into a copy of itself, and the copies keep copying into a colony"
+    },
+    {
+      "id": "turing-mtg",
+      "name": "Turing complete: Magic: The Gathering machine",
+      "theme": "Turing complete",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "turing complete magic the gathering machine 2019 proof that is run on a two state binary counter encoded its way instead of paper s universal creature tokens are tape and each step chain forced spells triggers reads writes moves",
+      "blurb": "yours · the 2019 proof that Magic is Turing complete, run on a two-state binary counter encoded its way instead of the paper's universal machine: creature tokens are the tape, and each step is a chain of forced spells and triggers that reads, writes and moves"
+    },
+    {
+      "id": "learning-inference",
+      "name": "Machine learning: Model inference",
+      "theme": "Machine learning",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "machine learning model inference a tiny transformer trained in the build generates text one token at time its attention lines reaching back through kv cache that grows row per logits turning into probabilities and sample",
+      "blurb": "yours · a tiny transformer trained in the build generates text one token at a time, its attention lines reaching back through a KV cache that grows a row per token, the logits turning into probabilities and a sample"
+    },
+    {
+      "id": "learning-lander",
+      "name": "Machine learning: Lunar lander",
+      "theme": "Machine learning",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "machine learning lunar lander a s controller learns by the cross entropy method its flights shown as training goes early ones crash or drift away middle wobble down hard last lands softly on pad reward curve climbs",
+      "blurb": "yours · a lunar lander's controller learns by the cross-entropy method, its flights shown as training goes: early ones crash or drift away, middle ones wobble down hard, the last lands softly on the pad as the reward curve climbs"
+    },
+    {
+      "id": "learning-cartpole",
+      "name": "Machine learning: Learns to balance",
+      "theme": "Machine learning",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "machine learning learns to balance a cart pole controller by the cross entropy method its first runs drop within second later ones last few seconds balances all 500 steps while episode lengths climb beside it",
+      "blurb": "yours · a cart-pole controller learns by the cross-entropy method: its first runs drop the pole within a second, later ones last a few seconds, the last balances all 500 steps while the episode lengths climb beside it"
+    },
+    {
+      "id": "wfc-town",
+      "name": "Tile worlds: Towns",
+      "theme": "Tile worlds",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "tile worlds towns pixel building themselves by",
+      "blurb": "yours · pixel towns building themselves tile by tile"
+    },
+    {
+      "id": "wfc-circuit",
+      "name": "Tile worlds: Circuit boards",
+      "theme": "Tile worlds",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "tile worlds circuit boards laying out traces and chips by",
+      "blurb": "yours · boards laying out traces and chips tile by tile"
+    },
+    {
+      "id": "wfc-dungeon",
+      "name": "Tile worlds: Dungeons",
+      "theme": "Tile worlds",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "tile worlds dungeons dungeon maps drawing themselves backtracking when stuck playable crawl",
+      "blurb": "yours · dungeon maps drawing themselves, backtracking when stuck"
+    },
+    {
+      "id": "rally",
+      "name": "Arcade: Rally",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "arcade rally endless pong playable",
+      "blurb": "yours · endless pong"
+    },
+    {
+      "id": "snake",
+      "name": "Arcade: Snake",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "arcade snake plays itself through portals playable",
+      "blurb": "yours · plays itself, through portals"
+    },
+    {
+      "id": "bricks",
+      "name": "Arcade: Bricks",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "arcade bricks knocks down a wall playable",
+      "blurb": "yours · knocks down a wall"
+    },
+    {
+      "id": "volley",
+      "name": "Arcade: Volley",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "arcade volley balls against numbered blocks playable",
+      "blurb": "yours · balls against numbered blocks"
+    },
+    {
+      "id": "arcade-rocks",
+      "name": "Arcade: Space Rocks",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "arcade space rocks two ships clear waves of playable",
+      "blurb": "yours · two ships clear waves of rocks"
+    },
+    {
+      "id": "arcade-alien-waves",
+      "name": "Arcade: Alien Waves",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "arcade alien waves two cannons hold off rows of marching aliens that step down and speed up as they thin while barricades wear away a saucer crosses now then",
+      "blurb": "yours · two cannons hold off rows of marching aliens that step down and speed up as they thin, while barricades wear away and a saucer crosses now and then"
+    },
+    {
+      "id": "arcade-ball-drop",
+      "name": "Arcade: Jackpot ball drop",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "arcade jackpot ball drop two cabinets steel balls through fields of pins into prize slots and now then one finds the lights cabinet pays out",
+      "blurb": "yours · two ball-drop cabinets drop steel balls through fields of pins into prize slots, and now and then one finds the jackpot, lights the cabinet and pays out"
+    },
+    {
+      "id": "arcade-claw",
+      "name": "Arcade: Claw machine",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "arcade claw machine a over pile of plush toys the drops grabs often slips sometimes wins and prize falls down chute watched up close by camera inside",
+      "blurb": "yours · a claw machine over a pile of plush toys: the claw drops, grabs, often slips, sometimes wins, and the prize falls down the chute, watched up close by a camera inside"
+    },
+    {
+      "id": "arcade-corridors",
+      "name": "Arcade: Corridors",
+      "theme": "Arcade",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "arcade corridors a first person walk round maze drawn by raycaster wall slices distance doors that slide open and creatures shot on the way with an automap tracing route",
+      "blurb": "yours · a first-person walk round a maze drawn by a raycaster: wall slices by distance, doors that slide open and creatures shot on the way, with an automap tracing the route"
+    },
+    {
+      "id": "runners-stack",
+      "name": "Runners: Slab tower",
+      "theme": "Runners",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "runners slab tower stack slabs then it falls playable",
+      "blurb": "yours · stack slabs, then it falls"
+    },
+    {
+      "id": "runners-collect",
+      "name": "Runners: Rail runner",
+      "theme": "Runners",
+      "by": "you",
+      "busy": 5,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "runners rail runner grabs every coin playable",
+      "blurb": "yours · grabs every coin"
+    },
+    {
+      "id": "runners-dodge",
+      "name": "Runners: Coin dodger",
+      "theme": "Runners",
+      "by": "you",
+      "busy": 5,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "runners coin dodger touches no playable",
+      "blurb": "yours · touches no coin"
+    },
+    {
+      "id": "runners-ruin-runner",
+      "name": "Runners: Ruin runner",
+      "theme": "Runners",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "runners ruin runner a flees down stone path through jungle ruins with moss and beast at its heels sharp turns gaps roots to jump low arches slide under coins tilt over for",
+      "blurb": "yours · a runner flees down a stone path through jungle ruins with a moss-and-stone beast at its heels: sharp turns, gaps and roots to jump, low arches to slide under and coins to tilt over for"
+    },
+    {
+      "id": "runners-side-swipe",
+      "name": "Runners: Side swipe",
+      "theme": "Runners",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "runners side swipe the same jungle ruins seen from a runner sprints along stone ledges and rope bridges swipes up down between two levels where one breaks off jumps gaps slides under dropping slabs",
+      "blurb": "yours · the same jungle ruins seen from the side: a runner sprints along stone ledges and rope bridges, swipes up and down between two levels where one breaks off, jumps gaps and slides under dropping slabs"
+    },
+    {
+      "id": "heroes-web-swing",
+      "name": "Heroes: Web swing",
+      "theme": "Heroes",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "heroes web swing a masked hero in teal swings line to down city canyon at dusk flipping between catches",
+      "blurb": "yours · a masked hero in teal swings line to line down a city canyon at dusk, flipping between catches"
+    },
+    {
+      "id": "heroes-night-glide",
+      "name": "Heroes: Night glide",
+      "theme": "Heroes",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "heroes night glide a hooded hero dives off gargoyle in the rain glides over roofs on his cape and grapples up to next perch",
+      "blurb": "yours · a hooded hero dives off a gargoyle in the rain, glides over the roofs on his cape and grapples up to the next perch"
+    },
+    {
+      "id": "heroes-flight",
+      "name": "Heroes: Flight",
+      "theme": "Heroes",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "heroes flight a flying hero in white and gold banks over the city climbs through clouds loops catches something falling to set it safely on roof",
+      "blurb": "yours · a flying hero in white and gold banks over the city, climbs through the clouds, loops, and catches something falling to set it safely on a roof"
+    },
+    {
+      "id": "platformer-pixel",
+      "name": "Platformer: Pixel platformer",
+      "theme": "Platformer",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "platformer pixel a hero runs level by himself playable",
+      "blurb": "yours · a hero runs a pixel level by himself"
+    },
+    {
+      "id": "platformer-flat",
+      "name": "Platformer: Flat platformer",
+      "theme": "Platformer",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "platformer flat the same level in shapes by day or at dusk playable",
+      "blurb": "yours · the same level in flat shapes, by day or at dusk"
+    },
+    {
+      "id": "platformer-ledge",
+      "name": "Platformer: Ledge",
+      "theme": "Platformer",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "platformer ledge your own playing itself playable",
+      "blurb": "yours · your own platformer, playing itself"
+    },
+    {
+      "id": "puzzles-wells",
+      "name": "Puzzles: Falling blocks",
+      "theme": "Puzzles",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "puzzles falling blocks a tall well cleared by scoring rule playable",
+      "blurb": "yours · a tall well cleared by a scoring rule"
+    },
+    {
+      "id": "puzzles-mines",
+      "name": "Puzzles: Minesweeper",
+      "theme": "Puzzles",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "puzzles minesweeper a minefield cleared by logic pausing when it must guess playable",
+      "blurb": "yours · a minefield cleared by logic, pausing when it must guess"
+    },
+    {
+      "id": "liquids-rack",
+      "name": "Puzzles: Liquid sort",
+      "theme": "Puzzles",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "puzzles liquid sort test tubes sorted pour by playable",
+      "blurb": "yours · test tubes sorted pour by pour"
+    },
+    {
+      "id": "puzzles-rule-words",
+      "name": "Puzzles: Rule words",
+      "theme": "Puzzles",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "puzzles rule words a small robot pushes word blocks to break and make rules like wall is stop rock win solving three levels in the fewest moves search finds",
+      "blurb": "yours · a small robot pushes word blocks to break and make rules like WALL IS STOP and ROCK IS WIN, solving three levels in the fewest moves a search finds"
+    },
+    {
+      "id": "shops-pizza",
+      "name": "Shops: Pizza counter",
+      "theme": "Shops",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "shops pizza counter a cook makes each order from dough to box playable",
+      "blurb": "yours · a cook makes each order from dough to box"
+    },
+    {
+      "id": "shops-icecream",
+      "name": "Shops: Ice cream parlor",
+      "theme": "Shops",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "shops ice cream parlor cones and cups scooped to order playable parlour",
+      "blurb": "yours · cones and cups scooped to order"
+    },
+    {
+      "id": "dungeon-crawl",
+      "name": "Dungeon: Dungeon crawl",
+      "theme": "Dungeon",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "dungeon crawl an ascii roguelike that plays itself four floors down playable",
+      "blurb": "yours · an ASCII roguelike that plays itself, four floors down"
+    },
+    {
+      "id": "worlds-creature-trail",
+      "name": "Worlds: Creature trail",
+      "theme": "Worlds",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "worlds creature trail a young trainer walks loop of routes from small town through tall grass past pond and down forest path meeting creatures that pop out the for short turn based battles capsule throw or run home",
+      "blurb": "yours · a young trainer walks a loop of routes from a small town through tall grass, past a pond and down a forest path, meeting creatures that pop out of the grass for short turn-based battles, a capsule throw or a run, and walks home"
+    },
+    {
+      "id": "worlds-village",
+      "name": "Worlds: Village",
+      "theme": "Worlds",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "worlds village ten villagers live a day by their needs for food work rest and company baking farming trading bread wheat coins meeting at the well square to chat going home sleep as night falls",
+      "blurb": "yours · ten villagers live a day by their needs for food, work, rest and company, baking, farming, trading bread for wheat and coins, meeting at the well and the square to chat, and going home to sleep as night falls"
+    },
+    {
+      "id": "worlds-idle-mine",
+      "name": "Worlds: Idle mine",
+      "theme": "Worlds",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "worlds idle mine an mining game a cursor clicks rock face for ore then miners carts drills and smelters are bought as income prices compound everything is sold gems that speed the next run mountain mined out",
+      "blurb": "yours · an idle mining game: a cursor clicks a rock face for ore, then miners, carts, drills and smelters are bought as income and prices compound, everything is sold for gems that speed the next run, and the mountain is mined out"
+    },
+    {
+      "id": "worlds-street-walk",
+      "name": "Worlds: Street walk",
+      "theme": "Worlds",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "worlds street walk a first person round drawn block of terraced houses shopfronts trees and parked cars stepping forward house at time with arrows on the road turning each crossing map walker s place heading",
+      "blurb": "yours · a first-person walk round a drawn block of terraced houses, shopfronts, trees and parked cars, stepping forward a house at a time with arrows on the road, turning at each crossing, with a map of the walker's place and heading"
+    },
+    {
+      "id": "satisfying-parkour",
+      "name": "Satisfying: Parkour",
+      "theme": "Satisfying",
+      "by": "you",
+      "busy": 5,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "satisfying parkour a sprint over floating blocks",
+      "blurb": "yours · a sprint over floating blocks"
+    },
+    {
+      "id": "satisfying-cutting",
+      "name": "Satisfying: Sand cutting",
+      "theme": "Satisfying",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "satisfying sand cutting sliced tipped cubed",
+      "blurb": "yours · sliced, tipped, cubed"
+    },
+    {
+      "id": "satisfying-marbles",
+      "name": "Satisfying: Marble run",
+      "theme": "Satisfying",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "satisfying marble run down the track up screw",
+      "blurb": "yours · down the track, up the screw"
+    },
+    {
+      "id": "satisfying-rings",
+      "name": "Satisfying: Ring escape",
+      "theme": "Satisfying",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "satisfying ring escape a ball breaks out of spinning rings",
+      "blurb": "yours · a ball breaks out of spinning rings"
+    },
+    {
+      "id": "satisfying-lathe",
+      "name": "Satisfying: Wood turning",
+      "theme": "Satisfying",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "satisfying wood turning a lathe turns cups goblets bowls and vases playable",
+      "blurb": "yours · a lathe turns cups, goblets, bowls and vases"
+    },
+    {
+      "id": "football",
+      "name": "Sports: Football",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "live",
+        "event"
+      ],
+      "find": "sports football a whole game eleven on playable live event",
+      "blurb": "yours · a whole game, eleven on eleven"
+    },
+    {
+      "id": "football-classic",
+      "name": "Sports: Super Bowl LI",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "sports super bowl li the patriots comeback replayed playable replay event football",
+      "blurb": "yours · the Patriots' comeback, replayed"
+    },
+    {
+      "id": "soccer",
+      "name": "Sports: Soccer",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 5,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "live",
+        "event"
+      ],
+      "find": "sports soccer a whole game six on playable live event",
+      "blurb": "yours · a whole game, six on six"
+    },
+    {
+      "id": "soccer-classic",
+      "name": "Sports: World Cup final",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "sports world cup final 2022 six goals and penalties playable replay event soccer",
+      "blurb": "yours · 2022: six goals and penalties"
+    },
+    {
+      "id": "basketball",
+      "name": "Sports: Basketball",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "live",
+        "event"
+      ],
+      "find": "sports basketball a whole game five on playable live event",
+      "blurb": "yours · a whole game, five on five"
+    },
+    {
+      "id": "basketball-classic",
+      "name": "Sports: Finals Game 7",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "sports finals game 7 2016 the block and three playable replay event basketball",
+      "blurb": "yours · 2016: the block and the three"
+    },
+    {
+      "id": "baseball",
+      "name": "Sports: Baseball",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "live",
+        "event"
+      ],
+      "find": "sports baseball a whole game at night playable live event",
+      "blurb": "yours · a whole game, at night"
+    },
+    {
+      "id": "baseball-classic",
+      "name": "Sports: World Series Game 7",
+      "theme": "Sports",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "sports world series game 7 2016 cubs and cleveland extra innings playable replay event baseball",
+      "blurb": "yours · 2016: Cubs and Cleveland, extra innings"
+    },
+    {
+      "id": "racing-grand-prix",
+      "name": "Racing: Grand Prix at Monza",
+      "theme": "Racing",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "racing grand prix at monza eight open wheel cars race three laps of from a standing start slipstreaming and passing into the chicanes then form grid again",
+      "blurb": "yours · eight open-wheel cars race three laps of Monza from a standing start, slipstreaming and passing into the chicanes, then form the grid again"
+    },
+    {
+      "id": "fights-boxing",
+      "name": "Fight night: Boxing",
+      "theme": "Fight night",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fight night boxing two boxers go three short rounds jabs hooks a clinch sometimes knockdown and count then knockout stoppage or the judges decision",
+      "blurb": "yours · two boxers go three short rounds: jabs, hooks, a clinch, sometimes a knockdown and a count, then a knockout, a stoppage or the judges' decision"
+    },
+    {
+      "id": "fights-mma",
+      "name": "Fight night: MMA",
+      "theme": "Fight night",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fight night mma two fighters in an octagon trade strikes and kicks wrestle to the mat scramble up finish it by tap stoppage or decision",
+      "blurb": "yours · two fighters in an octagon trade strikes and kicks, wrestle to the mat, scramble up and finish it by tap, stoppage or decision"
+    },
+    {
+      "id": "fractals-mandelbrot",
+      "name": "Fractals: Mandelbrot",
+      "theme": "Fractals",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "fractals mandelbrot colors flowing outward",
+      "blurb": "yours · colors flowing outward"
+    },
+    {
+      "id": "fractals-dragon",
+      "name": "Fractals: Dragon",
+      "theme": "Fractals",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fractals dragon folds and unfolds",
+      "blurb": "yours · folds and unfolds"
+    },
+    {
+      "id": "fractals-tree",
+      "name": "Fractals: Tree",
+      "theme": "Fractals",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fractals tree grows blooms and sheds",
+      "blurb": "yours · grows, blooms and sheds"
+    },
+    {
+      "id": "fractals-hilbert",
+      "name": "Fractals: Hilbert",
+      "theme": "Fractals",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fractals hilbert one line through every cell",
+      "blurb": "yours · one line through every cell"
+    },
+    {
+      "id": "curves-epicycles",
+      "name": "Curves: Epicycles",
+      "theme": "Curves",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "curves epicycles circles drawing a star",
+      "blurb": "yours · circles drawing a star"
+    },
+    {
+      "id": "curves-spirograph",
+      "name": "Curves: Spirograph",
+      "theme": "Curves",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "curves spirograph gears drawing rosettes",
+      "blurb": "yours · gears drawing rosettes"
+    },
+    {
+      "id": "curves-harmonograph",
+      "name": "Curves: Harmonograph",
+      "theme": "Curves",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "curves harmonograph pendulums drawing",
+      "blurb": "yours · pendulums drawing"
+    },
+    {
+      "id": "curves-butterfly",
+      "name": "Curves: Butterfly",
+      "theme": "Curves",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "curves butterfly a curve drawing wings",
+      "blurb": "yours · a curve drawing wings"
+    },
+    {
+      "id": "fields-charges",
+      "name": "Fields: Charges",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields charges e σ q r r² poles drifting",
+      "blurb": "yours · E = Σ q r̂ / r², poles drifting"
+    },
+    {
+      "id": "fields-slopes",
+      "name": "Fields: Slope fields",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields slope y f x solutions drawn through",
+      "blurb": "yours · y′ = f(x, y), solutions drawn through"
+    },
+    {
+      "id": "fields-phase",
+      "name": "Fields: Phase portraits",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields phase portraits θ sin and predators prey",
+      "blurb": "yours · θ″ = −sin θ, and predators and prey"
+    },
+    {
+      "id": "fields-flow",
+      "name": "Fields: Potential flow",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields potential flow w u z a² past a cylinder and wing",
+      "blurb": "yours · w = U(z + a²/z), past a cylinder and a wing"
+    },
+    {
+      "id": "fields-gravity",
+      "name": "Fields: Gravity",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields gravity r gm r² an orbit and a figure eight",
+      "blurb": "yours · r̈ = −GM r̂ / r², an orbit and a figure eight"
+    },
+    {
+      "id": "fields-waves",
+      "name": "Fields: Interference",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields interference r₁ r₂ n ½ λ ripples and nodes",
+      "blurb": "yours · |r₁ − r₂| = (n + ½)λ, ripples and nodes"
+    },
+    {
+      "id": "fields-attractors",
+      "name": "Fields: Attractors",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields attractors ẋ σ y x lorenz and rössler growing",
+      "blurb": "yours · ẋ = σ(y − x): Lorenz and Rössler, growing"
+    },
+    {
+      "id": "fields-domain",
+      "name": "Fields: Domain coloring",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields domain coloring z² 1 2i and tanh z colored",
+      "blurb": "yours · (z² − 1)/(z² + 2i) and tanh z, colored"
+    },
+    {
+      "id": "fields-vortex-street",
+      "name": "Fields: Vortex street",
+      "theme": "Fields",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "fields vortex street re u d ν 150 lattice boltzmann flow past a cylinder sheds von kármán dye from rake at the inlet curling into it with lift and drag feels",
+      "blurb": "yours · Re = U D / ν = 150: lattice Boltzmann flow past a cylinder sheds a von Kármán vortex street, dye from a rake at the inlet curling into it, with the lift and drag it feels"
+    },
+    {
+      "id": "geometry-persistence",
+      "name": "Geometry: Persistent homology",
+      "theme": "Geometry",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "geometry persistent homology balls grow round a noisy point cloud until their alpha complex fills its holes while the barcode of components and is drawn bar by beside it",
+      "blurb": "yours · balls grow round a noisy point cloud until their alpha complex fills its holes, while the barcode of components and holes is drawn bar by bar beside it"
+    },
+    {
+      "id": "geometry-delaunay",
+      "name": "Geometry: Delaunay triangulation",
+      "theme": "Geometry",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "geometry delaunay triangulation points join a one at time by bowyer and watson every triangle whose circumcircle holds the new point is cut out hole fanned from it until voronoi diagram shows through as its dual",
+      "blurb": "yours · points join a triangulation one at a time by Bowyer and Watson: every triangle whose circumcircle holds the new point is cut out and the hole fanned from it, until the Voronoi diagram shows through as its dual"
+    },
+    {
+      "id": "illusions-lilac-chaser",
+      "name": "Illusions: Lilac chaser",
+      "theme": "Illusions",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "illusions lilac chaser jeremy hinton s ring of soft discs round a cross one missing at time stare the and green disc runs as fades",
+      "blurb": "yours · Jeremy Hinton’s ring of soft lilac discs round a cross, one missing at a time: stare at the cross and a green disc runs round as the lilac fades"
+    },
+    {
+      "id": "illusions-stepping-feet",
+      "name": "Illusions: Stepping feet",
+      "theme": "Illusions",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "illusions stepping feet stuart anstis s a yellow and blue block glide down black white stripes at one speed but seem to take turns until the fade",
+      "blurb": "yours · Stuart Anstis’s stepping feet: a yellow and a blue block glide down black and white stripes at one speed but seem to take turns, until the stripes fade"
+    },
+    {
+      "id": "illusions-breathing-square",
+      "name": "Illusions: Breathing square",
+      "theme": "Illusions",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "illusions breathing square shiffrar and pavel s a dark turning over four pale discs seems to swell shrink until its outline shows it only turns",
+      "blurb": "yours · Shiffrar and Pavel’s breathing square: a dark square turning over four pale discs seems to swell and shrink, until its outline shows it only turns"
+    },
+    {
+      "id": "illusions-peripheral-drift",
+      "name": "Illusions: Peripheral drift",
+      "theme": "Illusions",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "illusions peripheral drift a of our own design after fraser and wilcox wheels stepped black slate white sand tiles seem to turn at the edge your eye stand still when you look them",
+      "blurb": "yours · a peripheral drift of our own design, after Fraser and Wilcox: wheels of stepped black, slate, white and sand tiles seem to turn at the edge of your eye and stand still when you look at them"
+    },
+    {
+      "id": "illusions-air-bending",
+      "name": "Illusions: Air bending",
+      "theme": "Illusions",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "illusions air bending a figure in loose robes moves through slow form as the answers ribbons of wind curl round its hands and push sends gust off to bend grass spin up dust whirl",
+      "blurb": "yours · a figure in loose robes moves through a slow form as the air answers: ribbons of wind curl round its hands, and a push sends a gust off to bend the grass and spin up a dust whirl"
+    },
+    {
+      "id": "billiards-pentagon",
+      "name": "Outer billiards: Pentagon",
+      "theme": "Outer billiards",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "outer billiards pentagon the plane round a as mosaic orbits hopping",
+      "blurb": "yours · the plane round a pentagon as a mosaic, orbits hopping"
+    },
+    {
+      "id": "billiards-kite",
+      "name": "Outer billiards: Penrose kite",
+      "theme": "Outer billiards",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "outer billiards penrose kite one orbit wandering out and back",
+      "blurb": "yours · one orbit wandering out and back"
+    },
+    {
+      "id": "billiards-hyperbolic",
+      "name": "Outer billiards: Hyperbolic",
+      "theme": "Outer billiards",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "outer billiards hyperbolic in the poincaré disk",
+      "blurb": "yours · outer billiards in the Poincaré disk"
+    },
+    {
+      "id": "billiards-polygons",
+      "name": "Outer billiards: Polygons",
+      "theme": "Outer billiards",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "outer billiards polygons the table gains a side plane re tiles",
+      "blurb": "yours · the table gains a side, the plane re-tiles"
+    },
+    {
+      "id": "sand-hourglass",
+      "name": "Sand: Hourglasses",
+      "theme": "Sand",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "sand hourglasses real falling turning over playable",
+      "blurb": "yours · real falling sand, turning over"
+    },
+    {
+      "id": "sand-elements",
+      "name": "Sand: Elements",
+      "theme": "Sand",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "sand elements fire water oil and a reed playable falling",
+      "blurb": "yours · fire, water, oil and a reed"
+    },
+    {
+      "id": "sand-painting",
+      "name": "Sand: Sand painting",
+      "theme": "Sand",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "sand painting colored layers then drained playable falling",
+      "blurb": "yours · colored layers, then drained"
+    },
+    {
+      "id": "sand-lab",
+      "name": "Sand: Element lab",
+      "theme": "Sand",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "sand element lab lava ice and a nand clock playable",
+      "blurb": "yours · lava, ice and a NAND clock"
+    },
+    {
+      "id": "tinker-frost",
+      "name": "Tinkering: Frost on the glass",
+      "theme": "Tinkering",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "tinkering frost on the glass grows in from corners melts a sunbeam back",
+      "blurb": "yours · frost grows in from the corners, melts in a sunbeam, grows back"
+    },
+    {
+      "id": "tinker-marbles",
+      "name": "Tinkering: Marble counter",
+      "theme": "Tinkering",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "tinkering marble counter marbles counting to 64 in binary on wooden rockers",
+      "blurb": "yours · marbles counting to 64 in binary on wooden rockers"
+    },
+    {
+      "id": "flight-cockpit",
+      "name": "Flight: Cockpit",
+      "theme": "Flight",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "flight cockpit take off a circuit and landing from the deck playable",
+      "blurb": "yours · take-off, a circuit and a landing, from the flight deck"
+    },
+    {
+      "id": "flight-chase",
+      "name": "Flight: Chase plane",
+      "theme": "Flight",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "flight chase plane a small banking over fields and river playable",
+      "blurb": "yours · a small plane banking over fields and a river"
+    },
+    {
+      "id": "flight-night",
+      "name": "Flight: Night arrivals",
+      "theme": "Flight",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "flight night arrivals landing lights coming down to a lit runway playable",
+      "blurb": "yours · landing lights coming down to a lit runway"
+    },
+    {
+      "id": "night-shift-office",
+      "name": "Night shift: Office",
+      "theme": "Night shift",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "night shift office midnight to six",
+      "blurb": "yours · midnight to six"
+    },
+    {
+      "id": "night-shift-cameras",
+      "name": "Night shift: Cameras",
+      "theme": "Night shift",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "night shift cameras room by",
+      "blurb": "yours · room by room"
+    },
+    {
+      "id": "board-chess-classics",
+      "name": "Board games: Chess classics",
+      "theme": "Board games",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "board games chess classics six famous move by playable replay event",
+      "blurb": "yours · six famous games, move by move"
+    },
+    {
+      "id": "board-chess-engines",
+      "name": "Board games: Chess engines",
+      "theme": "Board games",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "board games chess engines an engine plays itself playable event",
+      "blurb": "yours · an engine plays itself"
+    },
+    {
+      "id": "board-checkers",
+      "name": "Board games: Checkers",
+      "theme": "Board games",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "board games checkers two players at draughts playable",
+      "blurb": "yours · two players at draughts"
+    },
+    {
+      "id": "lichess-tv",
+      "name": "Board games: Lichess TV",
+      "theme": "Board games",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "live",
+        "event"
+      ],
+      "find": "board games lichess tv the top game on now playable live event chess",
+      "blurb": "yours · the top game on Lichess, now"
+    },
+    {
+      "id": "grandmasters",
+      "name": "Grandmasters: Grandmasters",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "oneWay": true,
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters noir carlsen v caruana and play their real games over a trunk bold flat shapes deep shadow red lamp slanting rain playable replay event chess engine nakamura anand gukesh ding kasparov polgár messi ronaldo explainer vivid violet gradients rounded forms ringed planet drifting clouds painted teal room an amber on tall window cabin plank by day snow falling past the pines mug steaming",
+      "options": [
+        {
+          "key": "style",
+          "title": "Style",
+          "default": "turn",
+          "values": [
+            {
+              "id": "noir",
+              "name": "Noir"
+            },
+            {
+              "id": "explainer",
+              "name": "Explainer"
+            },
+            {
+              "id": "painted",
+              "name": "Painted"
+            },
+            {
+              "id": "cabin",
+              "name": "Cabin"
+            }
+          ]
+        },
+        {
+          "key": "players",
+          "title": "Players",
+          "default": "turn",
+          "values": [
+            {
+              "id": "magnus-fabi",
+              "name": "Carlsen v Caruana"
+            },
+            {
+              "id": "magnus-hikaru",
+              "name": "Carlsen v Nakamura"
+            },
+            {
+              "id": "magnus-vishy",
+              "name": "Carlsen v Anand"
+            },
+            {
+              "id": "gukesh-ding",
+              "name": "Gukesh v Ding"
+            },
+            {
+              "id": "kasparov-judit",
+              "name": "Kasparov v Polgár"
+            },
+            {
+              "id": "messi-ronaldo",
+              "name": "Messi v Ronaldo"
+            }
+          ]
+        }
+      ],
+      "blurb": "yours · great players' real games, and an engine's, in four styles"
+    },
+    {
+      "id": "cue-pool",
+      "name": "Table games: Pool",
+      "theme": "Table games",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "table games pool eight ball played out playable",
+      "blurb": "yours · eight-ball, played out"
+    },
+    {
+      "id": "cue-carrom",
+      "name": "Table games: Carrom",
+      "theme": "Table games",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "table games carrom flick pocket set up again playable",
+      "blurb": "yours · flick, pocket, set up again"
+    },
+    {
+      "id": "table-ping-pong",
+      "name": "Table games: Ping pong",
+      "theme": "Table games",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "table games ping pong a game of tennis to eleven side on and from above topspin loops dip pushes float serves change every two points end in miss the net or an edge",
+      "blurb": "yours · a game of table tennis to eleven, side on and from above: topspin loops dip, pushes float, serves change every two points, and points end in a miss, the net or an edge"
+    },
+    {
+      "id": "table-beer-pong",
+      "name": "Table games: Beer pong",
+      "theme": "Table games",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "table games beer pong two pairs at a long take turns arcing ping balls ten cups drop in rim out or bounce off made are stacked short racks pulled into new triangles and the set up again once one side is cleared",
+      "blurb": "yours · two pairs at a long table take turns arcing ping-pong balls at ten cups: balls drop in, rim out or bounce off, made cups are stacked, short racks are pulled into new triangles, and the cups are set up again once one side is cleared"
+    },
+    {
+      "id": "game-night-poker",
+      "name": "Game Night: Hold'em",
+      "theme": "Game Night",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "game night hold em you and three players play a hand of to showdown playable",
+      "blurb": "yours · you and three players play a hand of hold'em to a showdown"
+    },
+    {
+      "id": "game-night-blackjack",
+      "name": "Game Night: Blackjack",
+      "theme": "Game Night",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "game night blackjack the dealer deals a round of from shoe playable",
+      "blurb": "yours · the dealer deals a round of blackjack from the shoe"
+    },
+    {
+      "id": "game-night-teen-patti",
+      "name": "Game Night: Teen Patti",
+      "theme": "Game Night",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "game night teen patti a round of three card poker blind seen sideshow and show playable",
+      "blurb": "yours · a round of three-card poker: blind, seen, a sideshow and a show"
+    },
+    {
+      "id": "game-night-solitaire",
+      "name": "Game Night: Solitaire",
+      "theme": "Game Night",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "game night solitaire a of klondike plays itself out and cascades playable",
+      "blurb": "yours · a game of Klondike plays itself out and cascades"
+    },
+    {
+      "id": "red-light",
+      "name": "Space: Red light",
+      "theme": "Space",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "space red light one breathing",
+      "blurb": "yours · one red light, breathing"
+    },
+    {
+      "id": "wheel-station",
+      "name": "Space: Station",
+      "theme": "Space",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "space station a ring over planet",
+      "blurb": "yours · a ring over a planet"
+    },
+    {
+      "id": "event-horizon",
+      "name": "Space: Black hole",
+      "theme": "Space",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "space black hole light bending round it",
+      "blurb": "yours · light bending round it"
+    },
+    {
+      "id": "ringed-planet",
+      "name": "Space: Ringed planet",
+      "theme": "Space",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "space ringed planet rings and a passing ship",
+      "blurb": "yours · rings and a passing ship"
+    },
+    {
+      "id": "dsn",
+      "name": "Space: Deep Space Network",
+      "theme": "Space",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "space deep network the dishes talking to now live",
+      "blurb": "yours · the dishes talking to space, now"
+    },
+    {
+      "id": "dvd",
+      "name": "Screensavers: DVD",
+      "theme": "Screensavers",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "screensavers dvd bounces now and then into a corner",
+      "blurb": "yours · bounces, now and then into a corner"
+    },
+    {
+      "id": "saver-pipes",
+      "name": "Screensavers: Pipes",
+      "theme": "Screensavers",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "screensavers pipes 3d growing up both sides",
+      "blurb": "yours · 3D pipes growing up both sides"
+    },
+    {
+      "id": "saver-polygons",
+      "name": "Screensavers: Polygons",
+      "theme": "Screensavers",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "screensavers polygons bouncing shapes trailing copies",
+      "blurb": "yours · bouncing shapes trailing copies"
+    },
+    {
+      "id": "saver-starfield",
+      "name": "Screensavers: Starfield",
+      "theme": "Screensavers",
+      "by": "you",
+      "busy": 4,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "screensavers starfield warp speed",
+      "blurb": "yours · warp speed"
+    },
+    {
+      "id": "saver-maze",
+      "name": "Screensavers: Maze",
+      "theme": "Screensavers",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "screensavers maze a dug then walked playable",
+      "blurb": "yours · a maze dug, then walked"
+    },
+    {
+      "id": "saver-rotating-3d",
+      "name": "Screensavers: Rotating 3D",
+      "theme": "Screensavers",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "screensavers rotating 3d a flat shaded solid turning in perspective as its corners are cut from cube to octahedron and back beside tesseract 4d",
+      "blurb": "yours · a flat-shaded solid turning in perspective as its corners are cut from cube to octahedron and back, beside a tesseract turning in 4D"
+    },
+    {
+      "id": "sky-constellations",
+      "name": "Sky: Constellations",
+      "theme": "Sky",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "sky constellations overhead right now live",
+      "blurb": "yours · overhead, right now"
+    },
+    {
+      "id": "sky-planets",
+      "name": "Sky: Planets",
+      "theme": "Sky",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "sky planets the and moon now live",
+      "blurb": "yours · the planets and Moon, now"
+    },
+    {
+      "id": "sky-horizon",
+      "name": "Sky: South",
+      "theme": "Sky",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "sky south over the trees now live",
+      "blurb": "yours · over the trees, now"
+    },
+    {
+      "id": "sky-daylight",
+      "name": "Sky: Daylight",
+      "theme": "Sky",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "sky daylight lit like your right now live",
+      "blurb": "yours · lit like your sky right now"
+    },
+    {
+      "id": "sky-satellites",
+      "name": "Sky: Satellites",
+      "theme": "Sky",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "sky satellites stations hubble starlink now live",
+      "blurb": "yours · stations, Hubble, Starlink, now"
+    },
+    {
+      "id": "kalshi",
+      "name": "Kalshi: Markets",
+      "theme": "Kalshi",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "kalshi markets a market live",
+      "blurb": "yours · a Kalshi market, live"
+    },
+    {
+      "id": "network",
+      "name": "Network: Internet speed",
+      "theme": "Network",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "network internet speed your line measured live",
+      "blurb": "yours · your line, measured"
+    },
+    {
+      "id": "air-path",
+      "name": "Air traffic: Flight path",
+      "theme": "Air traffic",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "air traffic flight path one s whole route live",
+      "blurb": "yours · one flight's whole route, live"
+    },
+    {
+      "id": "air-map",
+      "name": "Air traffic: Follow on the map",
+      "theme": "Air traffic",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "air traffic follow on the map a that pans with one plane live",
+      "blurb": "yours · a map that pans with one plane"
+    },
+    {
+      "id": "air-cockpit",
+      "name": "Air traffic: Cockpit",
+      "theme": "Air traffic",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "air traffic cockpit out of a real plane s windscreen live",
+      "blurb": "yours · out of a real plane's windscreen"
+    },
+    {
+      "id": "air-tower",
+      "name": "Air traffic: Tower",
+      "theme": "Air traffic",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "air traffic tower an airport from its control live",
+      "blurb": "yours · an airport from its control tower"
+    },
+    {
+      "id": "air-spotter",
+      "name": "Air traffic: Spotter",
+      "theme": "Air traffic",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "air traffic spotter an airport from a hill over its map live",
+      "blurb": "yours · an airport from a hill, over its map"
+    },
+    {
+      "id": "air-area",
+      "name": "Air traffic: Area",
+      "theme": "Air traffic",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "air traffic area every plane over one place live",
+      "blurb": "yours · every plane over one place, live"
+    },
+    {
+      "id": "earth-github",
+      "name": "Live Earth: GitHub",
+      "theme": "Live Earth",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "live earth github public pushes pull requests stars and forks where their owners are",
+      "blurb": "yours · public pushes, pull requests, stars and forks, where their owners are"
+    },
+    {
+      "id": "earth-quakes",
+      "name": "Live Earth: Earthquakes",
+      "theme": "Live Earth",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "live earth earthquakes every quake of the last day strong ones pulsing",
+      "blurb": "yours · every quake of the last day, the strong ones pulsing"
+    },
+    {
+      "id": "earth-wiki",
+      "name": "Live Earth: Wikipedia edits",
+      "theme": "Live Earth",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "live earth wikipedia edits people editing articles about places where the are",
+      "blurb": "yours · people editing articles about places, where the places are"
+    },
+    {
+      "id": "earth-ships",
+      "name": "Live Earth: Ships",
+      "theme": "Live Earth",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "live earth ships the northern baltic s moving following one ferry",
+      "blurb": "yours · the northern Baltic's ships moving, following one ferry"
+    },
+    {
+      "id": "earth-trains",
+      "name": "Live Earth: Trains",
+      "theme": "Live Earth",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "live earth trains every train in finland moving following the fastest",
+      "blurb": "yours · every train in Finland moving, following the fastest"
+    },
+    {
+      "id": "earth-launches",
+      "name": "Live Earth: Rocket launches",
+      "theme": "Live Earth",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "live earth rocket launches the next launch counting down and where rockets flew",
+      "blurb": "yours · the next launch counting down and where rockets flew"
+    },
+    {
+      "id": "findmy",
+      "name": "Find My: Around you",
+      "theme": "Find My",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "find my around you who shares their location with mac only live",
+      "blurb": "yours · who shares their location with you, around you (Mac only)"
+    },
+    {
+      "id": "honu-lagoon",
+      "name": "Anthropic: Honu lagoon",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic honu lagoon an ascii turtle",
+      "blurb": "by Anthropic · an ASCII turtle lagoon"
+    },
+    {
+      "id": "koi-mosaic",
+      "name": "Anthropic: Koi mosaic",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic koi mosaic a tiled pond",
+      "blurb": "by Anthropic · a tiled koi pond"
+    },
+    {
+      "id": "halftone-dawn",
+      "name": "Anthropic: Halftone dawn",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic halftone dawn a riso sunrise",
+      "blurb": "by Anthropic · a riso sunrise"
+    },
+    {
+      "id": "halftone-dusk",
+      "name": "Anthropic: Halftone dusk",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic halftone dusk a riso sunset",
+      "blurb": "by Anthropic · a riso sunset"
+    },
+    {
+      "id": "plotter-tide",
+      "name": "Anthropic: Plotter tide",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic plotter tide pen tides day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · pen-plotter tides"
+    },
+    {
+      "id": "dither-dunes",
+      "name": "Anthropic: Dither dunes",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic dither dunes one bit day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · one-bit dunes"
+    },
+    {
+      "id": "paper-garden",
+      "name": "Anthropic: Paper garden",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic paper garden cut leaves",
+      "blurb": "by Anthropic · cut-paper leaves"
+    },
+    {
+      "id": "paper-garden-kraft",
+      "name": "Anthropic: Paper garden (kraft)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic paper garden kraft cut leaves on",
+      "blurb": "by Anthropic · cut-paper leaves on kraft"
+    },
+    {
+      "id": "night-reef",
+      "name": "Anthropic: Night reef",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic night reef a glowing turtle and ray",
+      "blurb": "by Anthropic · a glowing turtle and ray"
+    },
+    {
+      "id": "snow-pines",
+      "name": "Anthropic: Snow pines",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic snow pines an ascii snowy forest",
+      "blurb": "by Anthropic · an ASCII snowy forest"
+    },
+    {
+      "id": "braille-stars",
+      "name": "Anthropic: Braille stars",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic braille stars a night sky",
+      "blurb": "by Anthropic · a braille night sky"
+    },
+    {
+      "id": "teletext-clouds",
+      "name": "Anthropic: Block clouds",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic block clouds teletext",
+      "blurb": "by Anthropic · teletext clouds"
+    },
+    {
+      "id": "vector-range",
+      "name": "Anthropic: Vector range",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic vector range phosphor mountains",
+      "blurb": "by Anthropic · phosphor mountains"
+    },
+    {
+      "id": "departure-board",
+      "name": "Anthropic: Departure board",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic departure board an led",
+      "blurb": "by Anthropic · an LED board"
+    },
+    {
+      "id": "blueprint",
+      "name": "Anthropic: Blueprint",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic blueprint a cyanotype orbit",
+      "blurb": "by Anthropic · a cyanotype orbit"
+    },
+    {
+      "id": "deep-water",
+      "name": "Anthropic: Deep water",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic deep water light through",
+      "blurb": "by Anthropic · light through water"
+    },
+    {
+      "id": "aurora",
+      "name": "Anthropic: Aurora",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic aurora northern lights",
+      "blurb": "by Anthropic · northern lights"
+    },
+    {
+      "id": "ember",
+      "name": "Anthropic: Ember",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic ember rising embers",
+      "blurb": "by Anthropic · rising embers"
+    },
+    {
+      "id": "duck-pond",
+      "name": "Anthropic: Duck pond",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic duck pond pixel ducks day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · pixel ducks"
+    },
+    {
+      "id": "falling-sand",
+      "name": "Anthropic: Falling sand",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "anthropic falling sand pixel playable day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · pixel sand"
+    },
+    {
+      "id": "field-lines",
+      "name": "Anthropic: Field lines",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic field lines magnetic day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · magnetic field lines"
+    },
+    {
+      "id": "garden-beetles",
+      "name": "Anthropic: Garden beetles",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic garden beetles pixel day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · pixel beetles"
+    },
+    {
+      "id": "koi-pond",
+      "name": "Anthropic: Koi pond",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic koi pond a day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · a koi pond"
+    },
+    {
+      "id": "ripple-tank",
+      "name": "Anthropic: Ripple tank",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic ripple tank water striders day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · water striders"
+    },
+    {
+      "id": "sea-sparkle",
+      "name": "Anthropic: Sea sparkle",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic sea sparkle a glowing day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · a glowing sea"
+    },
+    {
+      "id": "semicolony",
+      "name": "Anthropic: Semicolony",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic semicolony punctuation creatures day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · punctuation creatures"
+    },
+    {
+      "id": "star-chart",
+      "name": "Anthropic: Star chart",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic star chart an engraved sky map day night",
+      "options": [
+        {
+          "key": "window",
+          "title": "Window",
+          "default": "follow",
+          "values": [
+            {
+              "id": "follow",
+              "name": "Follow"
+            },
+            {
+              "id": "light",
+              "name": "Light"
+            },
+            {
+              "id": "dark",
+              "name": "Dark"
+            }
+          ]
+        }
+      ],
+      "blurb": "by Anthropic · an engraved sky map"
+    },
+    {
+      "id": "off",
+      "name": "Off",
+      "blurb": "the app's own look"
+    }
+  ],
+  "forms": [
+    {
+      "id": "pixel-friends",
+      "name": "Christmas: Friends",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas pixel friends in the snow",
+      "style": "Pixel",
+      "blurb": "yours · friends in the snow",
+      "of": "friends",
+      "values": {
+        "style": "Pixel"
+      }
+    },
+    {
+      "id": "pixel-cabin",
+      "name": "Christmas: Cabin",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas pixel cabin by the fire",
+      "style": "Pixel",
+      "blurb": "yours · by the fire",
+      "of": "cabin",
+      "values": {
+        "style": "Pixel"
+      }
+    },
+    {
+      "id": "pixel-bus",
+      "name": "Christmas: Night bus",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas pixel night bus sleepers and something at the window",
+      "style": "Pixel",
+      "blurb": "yours · sleepers, and something at the window",
+      "of": "bus",
+      "values": {
+        "style": "Pixel"
+      }
+    },
+    {
+      "id": "pixel-christmas",
+      "name": "Christmas: Sleigh",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas pixel sleigh lights presents a",
+      "style": "Pixel",
+      "blurb": "yours · lights, presents, a sleigh",
+      "of": "christmas",
+      "values": {
+        "style": "Pixel"
+      }
+    },
+    {
+      "id": "pixel-classic",
+      "name": "Christmas: Classic",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas pixel classic snow on pines",
+      "style": "Pixel",
+      "blurb": "yours · snow on pines",
+      "of": "classic",
+      "values": {
+        "style": "Pixel"
+      }
+    },
+    {
+      "id": "ascii-friends",
+      "name": "Christmas: Friends",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas ascii friends in the snow",
+      "style": "ASCII",
+      "blurb": "yours · friends in the snow",
+      "of": "friends",
+      "values": {
+        "style": "ASCII"
+      }
+    },
+    {
+      "id": "ascii-cabin",
+      "name": "Christmas: Cabin",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas ascii cabin by the fire",
+      "style": "ASCII",
+      "blurb": "yours · by the fire",
+      "of": "cabin",
+      "values": {
+        "style": "ASCII"
+      }
+    },
+    {
+      "id": "ascii-bus",
+      "name": "Christmas: Night bus",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas ascii night bus sleepers and something at the window",
+      "style": "ASCII",
+      "blurb": "yours · sleepers, and something at the window",
+      "of": "bus",
+      "values": {
+        "style": "ASCII"
+      }
+    },
+    {
+      "id": "ascii-christmas",
+      "name": "Christmas: Sleigh",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas ascii sleigh lights presents a",
+      "style": "ASCII",
+      "blurb": "yours · lights, presents, a sleigh",
+      "of": "christmas",
+      "values": {
+        "style": "ASCII"
+      }
+    },
+    {
+      "id": "ascii-classic",
+      "name": "Christmas: Classic",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 1,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [],
+      "find": "christmas ascii classic snow on pines",
+      "style": "ASCII",
+      "blurb": "yours · snow on pines",
+      "of": "classic",
+      "values": {
+        "style": "ASCII"
+      }
+    },
+    {
+      "id": "weather-classic",
+      "name": "Christmas: Classic",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "christmas live weather classic snow pines in the outside now",
+      "style": "Live weather",
+      "blurb": "yours · snow pines in the weather outside, now",
+      "of": "classic",
+      "values": {
+        "style": "Live weather"
+      }
+    },
+    {
+      "id": "weather-christmas",
+      "name": "Christmas: Christmas",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "christmas live weather snow pines in the outside now",
+      "style": "Live weather",
+      "blurb": "yours · snow pines in the weather outside, now",
+      "of": "christmas",
+      "values": {
+        "style": "Live weather"
+      }
+    },
+    {
+      "id": "weather-cabin",
+      "name": "Christmas: Cabin",
+      "theme": "Christmas",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light",
+        "dark"
+      ],
+      "tags": [
+        "live"
+      ],
+      "find": "christmas live weather cabin the outside window now",
+      "style": "Live weather",
+      "blurb": "yours · the weather outside the window, now",
+      "of": "cabin",
+      "values": {
+        "style": "Live weather"
+      }
+    },
+    {
+      "id": "gm-noir-magnus-fabi",
+      "name": "Grandmasters: Noir: Carlsen v Caruana",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters noir carlsen v caruana and play their real games over a trunk bold flat shapes deep shadow red lamp slanting rain playable replay event chess",
+      "blurb": "yours · Carlsen and Caruana play their real games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "magnus-fabi",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-noir-magnus-fabi-engine",
+      "name": "Grandmasters: Noir: Carlsen v Caruana, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters noir carlsen v caruana engine and play games over a trunk bold flat shapes deep shadow red lamp slanting rain playable event chess",
+      "blurb": "yours · Caruana and Carlsen play engine games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "magnus-fabi",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-noir-magnus-hikaru",
+      "name": "Grandmasters: Noir: Carlsen v Nakamura",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters noir carlsen v nakamura and play their real games over a trunk bold flat shapes deep shadow red lamp slanting rain playable replay event chess",
+      "blurb": "yours · Carlsen and Nakamura play their real games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "magnus-hikaru",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-noir-magnus-hikaru-engine",
+      "name": "Grandmasters: Noir: Carlsen v Nakamura, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters noir carlsen v nakamura engine and play games over a trunk bold flat shapes deep shadow red lamp slanting rain playable event chess",
+      "blurb": "yours · Nakamura and Carlsen play engine games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "magnus-hikaru",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-noir-magnus-vishy",
+      "name": "Grandmasters: Noir: Carlsen v Anand",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters noir carlsen v anand and play their real games over a trunk bold flat shapes deep shadow red lamp slanting rain playable replay event chess",
+      "blurb": "yours · Anand and Carlsen play their real games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "magnus-vishy",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-noir-magnus-vishy-engine",
+      "name": "Grandmasters: Noir: Carlsen v Anand, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters noir carlsen v anand engine and play games over a trunk bold flat shapes deep shadow red lamp slanting rain playable event chess",
+      "blurb": "yours · Carlsen and Anand play engine games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "magnus-vishy",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-noir-gukesh-ding",
+      "name": "Grandmasters: Noir: Gukesh v Ding",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters noir gukesh v ding and play their real games over a trunk bold flat shapes deep shadow red lamp slanting rain playable replay event chess",
+      "blurb": "yours · Gukesh and Ding play their real games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "gukesh-ding",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-noir-gukesh-ding-engine",
+      "name": "Grandmasters: Noir: Gukesh v Ding, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters noir gukesh v ding engine and play games over a trunk bold flat shapes deep shadow red lamp slanting rain playable event chess",
+      "blurb": "yours · Ding and Gukesh play engine games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "gukesh-ding",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-noir-kasparov-judit",
+      "name": "Grandmasters: Noir: Kasparov v Polgár",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters noir kasparov v polgár and play their real games over a trunk bold flat shapes deep shadow red lamp slanting rain playable replay event chess",
+      "blurb": "yours · Polgár and Kasparov play their real games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "kasparov-judit",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-noir-kasparov-judit-engine",
+      "name": "Grandmasters: Noir: Kasparov v Polgár, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters noir kasparov v polgár engine and play games over a trunk bold flat shapes deep shadow red lamp slanting rain playable event chess",
+      "blurb": "yours · Kasparov and Polgár play engine games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "kasparov-judit",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-noir-messi-ronaldo",
+      "name": "Grandmasters: Noir: Messi v Ronaldo",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters noir messi v ronaldo and play engine games over a trunk bold flat shapes deep shadow red lamp slanting rain playable event chess",
+      "blurb": "yours · Messi and Ronaldo play engine games over a trunk, bold flat shapes, deep shadow, a red lamp and slanting rain",
+      "of": "grandmasters",
+      "values": {
+        "style": "noir",
+        "players": "messi-ronaldo",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-explainer-magnus-fabi",
+      "name": "Grandmasters: Explainer: Carlsen v Caruana",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters explainer carlsen v caruana and play their real games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable replay event chess",
+      "blurb": "yours · Carlsen and Caruana play their real games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "magnus-fabi",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-explainer-magnus-fabi-engine",
+      "name": "Grandmasters: Explainer: Carlsen v Caruana, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters explainer carlsen v caruana engine and play games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable event chess",
+      "blurb": "yours · Caruana and Carlsen play engine games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "magnus-fabi",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-explainer-magnus-hikaru",
+      "name": "Grandmasters: Explainer: Carlsen v Nakamura",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters explainer carlsen v nakamura and play their real games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable replay event chess",
+      "blurb": "yours · Carlsen and Nakamura play their real games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "magnus-hikaru",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-explainer-magnus-hikaru-engine",
+      "name": "Grandmasters: Explainer: Carlsen v Nakamura, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters explainer carlsen v nakamura engine and play games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable event chess",
+      "blurb": "yours · Nakamura and Carlsen play engine games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "magnus-hikaru",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-explainer-magnus-vishy",
+      "name": "Grandmasters: Explainer: Carlsen v Anand",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters explainer carlsen v anand and play their real games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable replay event chess",
+      "blurb": "yours · Anand and Carlsen play their real games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "magnus-vishy",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-explainer-magnus-vishy-engine",
+      "name": "Grandmasters: Explainer: Carlsen v Anand, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters explainer carlsen v anand engine and play games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable event chess",
+      "blurb": "yours · Carlsen and Anand play engine games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "magnus-vishy",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-explainer-gukesh-ding",
+      "name": "Grandmasters: Explainer: Gukesh v Ding",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters explainer gukesh v ding and play their real games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable replay event chess",
+      "blurb": "yours · Gukesh and Ding play their real games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "gukesh-ding",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-explainer-gukesh-ding-engine",
+      "name": "Grandmasters: Explainer: Gukesh v Ding, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters explainer gukesh v ding engine and play games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable event chess",
+      "blurb": "yours · Ding and Gukesh play engine games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "gukesh-ding",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-explainer-kasparov-judit",
+      "name": "Grandmasters: Explainer: Kasparov v Polgár",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters explainer kasparov v polgár and play their real games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable replay event chess",
+      "blurb": "yours · Polgár and Kasparov play their real games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "kasparov-judit",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-explainer-kasparov-judit-engine",
+      "name": "Grandmasters: Explainer: Kasparov v Polgár, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters explainer kasparov v polgár engine and play games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable event chess",
+      "blurb": "yours · Kasparov and Polgár play engine games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "kasparov-judit",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-explainer-messi-ronaldo",
+      "name": "Grandmasters: Explainer: Messi v Ronaldo",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters explainer messi v ronaldo and play engine games over a trunk vivid violet gradients rounded forms ringed planet drifting clouds playable event chess",
+      "blurb": "yours · Messi and Ronaldo play engine games over a trunk, vivid violet gradients, rounded forms, a ringed planet and drifting clouds",
+      "of": "grandmasters",
+      "values": {
+        "style": "explainer",
+        "players": "messi-ronaldo",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-painted-magnus-fabi",
+      "name": "Grandmasters: Painted: Carlsen v Caruana",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters painted carlsen v caruana and play their real games over a trunk teal room an amber lamp rain on tall window playable replay event chess",
+      "blurb": "yours · Carlsen and Caruana play their real games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "magnus-fabi",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-painted-magnus-fabi-engine",
+      "name": "Grandmasters: Painted: Carlsen v Caruana, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters painted carlsen v caruana engine and play games over a trunk teal room an amber lamp rain on tall window playable event chess",
+      "blurb": "yours · Caruana and Carlsen play engine games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "magnus-fabi",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-painted-magnus-hikaru",
+      "name": "Grandmasters: Painted: Carlsen v Nakamura",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters painted carlsen v nakamura and play their real games over a trunk teal room an amber lamp rain on tall window playable replay event chess",
+      "blurb": "yours · Carlsen and Nakamura play their real games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "magnus-hikaru",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-painted-magnus-hikaru-engine",
+      "name": "Grandmasters: Painted: Carlsen v Nakamura, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters painted carlsen v nakamura engine and play games over a trunk teal room an amber lamp rain on tall window playable event chess",
+      "blurb": "yours · Nakamura and Carlsen play engine games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "magnus-hikaru",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-painted-magnus-vishy",
+      "name": "Grandmasters: Painted: Carlsen v Anand",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters painted carlsen v anand and play their real games over a trunk teal room an amber lamp rain on tall window playable replay event chess",
+      "blurb": "yours · Anand and Carlsen play their real games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "magnus-vishy",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-painted-magnus-vishy-engine",
+      "name": "Grandmasters: Painted: Carlsen v Anand, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters painted carlsen v anand engine and play games over a trunk teal room an amber lamp rain on tall window playable event chess",
+      "blurb": "yours · Carlsen and Anand play engine games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "magnus-vishy",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-painted-gukesh-ding",
+      "name": "Grandmasters: Painted: Gukesh v Ding",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters painted gukesh v ding and play their real games over a trunk teal room an amber lamp rain on tall window playable replay event chess",
+      "blurb": "yours · Gukesh and Ding play their real games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "gukesh-ding",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-painted-gukesh-ding-engine",
+      "name": "Grandmasters: Painted: Gukesh v Ding, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters painted gukesh v ding engine and play games over a trunk teal room an amber lamp rain on tall window playable event chess",
+      "blurb": "yours · Ding and Gukesh play engine games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "gukesh-ding",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-painted-kasparov-judit",
+      "name": "Grandmasters: Painted: Kasparov v Polgár",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters painted kasparov v polgár and play their real games over a trunk teal room an amber lamp rain on tall window playable replay event chess",
+      "blurb": "yours · Polgár and Kasparov play their real games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "kasparov-judit",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-painted-kasparov-judit-engine",
+      "name": "Grandmasters: Painted: Kasparov v Polgár, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters painted kasparov v polgár engine and play games over a trunk teal room an amber lamp rain on tall window playable event chess",
+      "blurb": "yours · Kasparov and Polgár play engine games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "kasparov-judit",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-painted-messi-ronaldo",
+      "name": "Grandmasters: Painted: Messi v Ronaldo",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters painted messi v ronaldo and play engine games over a trunk teal room an amber lamp rain on tall window playable event chess",
+      "blurb": "yours · Messi and Ronaldo play engine games over a trunk, a teal room, an amber lamp and rain on a tall window",
+      "of": "grandmasters",
+      "values": {
+        "style": "painted",
+        "players": "messi-ronaldo",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-cabin-magnus-fabi",
+      "name": "Grandmasters: Cabin: Carlsen v Caruana",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters cabin carlsen v caruana and play their real games over a trunk plank by day snow falling past the pines mug steaming playable replay event chess",
+      "blurb": "yours · Carlsen and Caruana play their real games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "magnus-fabi",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-cabin-magnus-fabi-engine",
+      "name": "Grandmasters: Cabin: Carlsen v Caruana, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters cabin carlsen v caruana engine and play games over a trunk plank by day snow falling past the pines mug steaming playable event chess",
+      "blurb": "yours · Caruana and Carlsen play engine games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "magnus-fabi",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-cabin-magnus-hikaru",
+      "name": "Grandmasters: Cabin: Carlsen v Nakamura",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters cabin carlsen v nakamura and play their real games over a trunk plank by day snow falling past the pines mug steaming playable replay event chess",
+      "blurb": "yours · Carlsen and Nakamura play their real games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "magnus-hikaru",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-cabin-magnus-hikaru-engine",
+      "name": "Grandmasters: Cabin: Carlsen v Nakamura, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters cabin carlsen v nakamura engine and play games over a trunk plank by day snow falling past the pines mug steaming playable event chess",
+      "blurb": "yours · Nakamura and Carlsen play engine games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "magnus-hikaru",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-cabin-magnus-vishy",
+      "name": "Grandmasters: Cabin: Carlsen v Anand",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters cabin carlsen v anand and play their real games over a trunk plank by day snow falling past the pines mug steaming playable replay event chess",
+      "blurb": "yours · Anand and Carlsen play their real games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "magnus-vishy",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-cabin-magnus-vishy-engine",
+      "name": "Grandmasters: Cabin: Carlsen v Anand, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters cabin carlsen v anand engine and play games over a trunk plank by day snow falling past the pines mug steaming playable event chess",
+      "blurb": "yours · Carlsen and Anand play engine games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "magnus-vishy",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-cabin-gukesh-ding",
+      "name": "Grandmasters: Cabin: Gukesh v Ding",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters cabin gukesh v ding and play their real games over a trunk plank by day snow falling past the pines mug steaming playable replay event chess",
+      "blurb": "yours · Gukesh and Ding play their real games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "gukesh-ding",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-cabin-gukesh-ding-engine",
+      "name": "Grandmasters: Cabin: Gukesh v Ding, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters cabin gukesh v ding engine and play games over a trunk plank by day snow falling past the pines mug steaming playable event chess",
+      "blurb": "yours · Ding and Gukesh play engine games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "gukesh-ding",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-cabin-kasparov-judit",
+      "name": "Grandmasters: Cabin: Kasparov v Polgár",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "replay",
+        "event"
+      ],
+      "find": "grandmasters cabin kasparov v polgár and play their real games over a trunk plank by day snow falling past the pines mug steaming playable replay event chess",
+      "blurb": "yours · Polgár and Kasparov play their real games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "kasparov-judit",
+        "kind": "real"
+      }
+    },
+    {
+      "id": "gm-cabin-kasparov-judit-engine",
+      "name": "Grandmasters: Cabin: Kasparov v Polgár, engine",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters cabin kasparov v polgár engine and play games over a trunk plank by day snow falling past the pines mug steaming playable event chess",
+      "blurb": "yours · Kasparov and Polgár play engine games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "kasparov-judit",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "gm-cabin-messi-ronaldo",
+      "name": "Grandmasters: Cabin: Messi v Ronaldo",
+      "theme": "Grandmasters",
+      "by": "you",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable",
+        "event"
+      ],
+      "find": "grandmasters cabin messi v ronaldo and play engine games over a trunk plank by day snow falling past the pines mug steaming playable event chess",
+      "blurb": "yours · Messi and Ronaldo play engine games over a trunk, a plank cabin by day, snow falling past the pines and a mug steaming",
+      "of": "grandmasters",
+      "values": {
+        "style": "cabin",
+        "players": "messi-ronaldo",
+        "kind": "engine"
+      }
+    },
+    {
+      "id": "plotter-tide-day",
+      "name": "Anthropic: Plotter tide (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic plotter tide pen tides day",
+      "blurb": "by Anthropic · pen-plotter tides",
+      "of": "plotter-tide",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "plotter-tide-night",
+      "name": "Anthropic: Plotter tide (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic plotter tide night pen tides",
+      "blurb": "by Anthropic · pen-plotter tides",
+      "of": "plotter-tide",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "dither-dunes-day",
+      "name": "Anthropic: Dither dunes (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic dither dunes one bit day",
+      "blurb": "by Anthropic · one-bit dunes",
+      "of": "dither-dunes",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "dither-dunes-night",
+      "name": "Anthropic: Dither dunes (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic dither dunes night one bit",
+      "blurb": "by Anthropic · one-bit dunes",
+      "of": "dither-dunes",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "duck-pond-day",
+      "name": "Anthropic: Duck pond (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic duck pond pixel ducks day",
+      "blurb": "by Anthropic · pixel ducks",
+      "of": "duck-pond",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "duck-pond-night",
+      "name": "Anthropic: Duck pond (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic duck pond night pixel ducks",
+      "blurb": "by Anthropic · pixel ducks",
+      "of": "duck-pond",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "falling-sand-day",
+      "name": "Anthropic: Falling sand (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "light"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "anthropic falling sand pixel playable day",
+      "blurb": "by Anthropic · pixel sand",
+      "of": "falling-sand",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "falling-sand-night",
+      "name": "Anthropic: Falling sand (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [
+        "playable"
+      ],
+      "find": "anthropic falling sand night pixel playable",
+      "blurb": "by Anthropic · pixel sand",
+      "of": "falling-sand",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "field-lines-day",
+      "name": "Anthropic: Field lines (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic field lines magnetic day",
+      "blurb": "by Anthropic · magnetic field lines",
+      "of": "field-lines",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "field-lines-night",
+      "name": "Anthropic: Field lines (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic field lines night magnetic",
+      "blurb": "by Anthropic · magnetic field lines",
+      "of": "field-lines",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "garden-beetles-day",
+      "name": "Anthropic: Garden beetles (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic garden beetles pixel day",
+      "blurb": "by Anthropic · pixel beetles",
+      "of": "garden-beetles",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "garden-beetles-night",
+      "name": "Anthropic: Garden beetles (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic garden beetles night pixel",
+      "blurb": "by Anthropic · pixel beetles",
+      "of": "garden-beetles",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "koi-pond-day",
+      "name": "Anthropic: Koi pond (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic koi pond a day",
+      "blurb": "by Anthropic · a koi pond",
+      "of": "koi-pond",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "koi-pond-night",
+      "name": "Anthropic: Koi pond (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic koi pond night a",
+      "blurb": "by Anthropic · a koi pond",
+      "of": "koi-pond",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "ripple-tank-day",
+      "name": "Anthropic: Ripple tank (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic ripple tank water striders day",
+      "blurb": "by Anthropic · water striders",
+      "of": "ripple-tank",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "ripple-tank-night",
+      "name": "Anthropic: Ripple tank (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 3,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic ripple tank night water striders",
+      "blurb": "by Anthropic · water striders",
+      "of": "ripple-tank",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "sea-sparkle-day",
+      "name": "Anthropic: Sea sparkle (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic sea sparkle a glowing day",
+      "blurb": "by Anthropic · a glowing sea",
+      "of": "sea-sparkle",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "sea-sparkle-night",
+      "name": "Anthropic: Sea sparkle (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 2,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic sea sparkle night a glowing",
+      "blurb": "by Anthropic · a glowing sea",
+      "of": "sea-sparkle",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "semicolony-day",
+      "name": "Anthropic: Semicolony (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic semicolony punctuation creatures day",
+      "blurb": "by Anthropic · punctuation creatures",
+      "of": "semicolony",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "semicolony-night",
+      "name": "Anthropic: Semicolony (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic semicolony night punctuation creatures",
+      "blurb": "by Anthropic · punctuation creatures",
+      "of": "semicolony",
+      "values": {
+        "window": "dark"
+      }
+    },
+    {
+      "id": "star-chart-day",
+      "name": "Anthropic: Star chart (day)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "light"
+      ],
+      "tags": [],
+      "find": "anthropic star chart an engraved sky map day",
+      "blurb": "by Anthropic · an engraved sky map",
+      "of": "star-chart",
+      "values": {
+        "window": "light"
+      }
+    },
+    {
+      "id": "star-chart-night",
+      "name": "Anthropic: Star chart (night)",
+      "theme": "Anthropic",
+      "by": "Anthropic",
+      "busy": 1,
+      "looks": [
+        "dark"
+      ],
+      "tags": [],
+      "find": "anthropic star chart night an engraved sky map",
+      "blurb": "by Anthropic · an engraved sky map",
+      "of": "star-chart",
+      "values": {
+        "window": "dark"
+      }
+    }
+  ]
+}

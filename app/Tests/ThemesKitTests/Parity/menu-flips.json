@@ -1,0 +1,61 @@
+[
+ {
+  "name": "g on Football simulated follows SF, its home team",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "football",
+  "then": "Dark, Football following SF"
+ },
+ {
+  "name": "g on Football following SF goes back to the simulated game",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   },
+   "live": {
+    "football": "SF"
+   }
+  },
+  "applied": "football",
+  "then": "Dark, Football simulated: the Game column right after Sport"
+ },
+ {
+  "name": "g on Football's replay goes back to the simulated game",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "football-classic",
+  "then": "Dark, Football simulated: the Game column right after Sport"
+ },
+ {
+  "name": "g on Football simulated, its home team random, follows CHI, its away team",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "random",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "football",
+  "then": "Dark, Football following CHI, its home team random"
+ }
+]

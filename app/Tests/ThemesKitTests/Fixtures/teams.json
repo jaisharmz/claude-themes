@@ -1,0 +1,52 @@
+{
+  "leagues": {
+    "football/nfl": {
+      "at": 1765000000000,
+      "teams": [
+        { "abbr": "BUF", "name": "Buffalo Bills", "color": "#00338d", "alt": "#d50a0a" },
+        { "abbr": "DAL", "name": "Dallas Cowboys", "color": "#002a5c", "alt": "#b0b7bc" },
+        { "abbr": "GB", "name": "Green Bay Packers", "color": "#204e32", "alt": "#ffb612" },
+        { "abbr": "KC", "name": "Kansas City Chiefs", "color": "#e31837", "alt": "#ffb612" },
+        { "abbr": "MIA", "name": "Miami Dolphins", "color": "#008e97", "alt": "#fc4c02" }
+      ],
+      "groups": [
+        { "name": "American Football Conference", "short": "AFC", "divisions": [
+          { "name": "AFC East", "teams": ["BUF", "MIA"] },
+          { "name": "AFC West", "teams": ["KC"] }
+        ] },
+        { "name": "National Football Conference", "short": "NFC", "divisions": [
+          { "name": "NFC East", "teams": ["DAL"] },
+          { "name": "NFC North", "teams": ["GB"] }
+        ] }
+      ]
+    },
+    "baseball/mlb": {
+      "at": 1765000000000,
+      "teams": [
+        { "abbr": "BOS", "name": "Boston Red Sox", "color": "#bd3039", "alt": "#0c2340" },
+        { "abbr": "NYY", "name": "New York Yankees", "color": "#132448", "alt": "#c4ced4" },
+        { "abbr": "ATL", "name": "Atlanta Braves", "color": "#13274f", "alt": "#ce1141" }
+      ],
+      "groups": [
+        { "name": "American League", "short": "AL", "divisions": [ { "name": "American League East", "teams": ["BOS", "NYY"] } ] },
+        { "name": "National League", "short": "NL", "divisions": [ { "name": "National League East", "teams": ["ATL"] } ] }
+      ]
+    },
+    "basketball/nba": {
+      "at": 1765000000000,
+      "teams": [
+        { "abbr": "BOS", "name": "Boston Celtics", "color": "#008348", "alt": "#ffffff" },
+        { "abbr": "DEN", "name": "Denver Nuggets", "color": "#0e2240", "alt": "#fec524" }
+      ]
+    },
+    "soccer/eng.1": {
+      "at": 1765000000000,
+      "teams": [
+        { "abbr": "CHE", "name": "Chelsea", "color": "#034694", "alt": "#ffffff" },
+        { "abbr": "LIV", "name": "Liverpool", "color": "#c8102e", "alt": "#ffffff" },
+        { "abbr": "MUN", "name": "Manchester United", "color": "#da291c", "alt": "#fbe122" }
+      ]
+    },
+    "broken/entry": { "at": 1 }
+  }
+}

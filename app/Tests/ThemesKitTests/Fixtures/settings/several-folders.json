@@ -1,0 +1,6 @@
+{
+  "env": {
+    "CLAUDE_CODE_PLUGIN_DIRS": "$ROOT/code/missing:$ROOT/code/sounds:~/code/claude-mods/themes:$ROOT/code/later/themes",
+    "OTHER": "1"
+  }
+}

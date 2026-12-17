@@ -1,0 +1,18 @@
+{
+  "name": "themes",
+  "version": "0.4.0",
+  "description": "Animated backdrops for the Claude desktop app: 233 prebuilt scenes, live sports, sky, weather and markets, and games you can play. /themes picks one, and every open chat switches at once.",
+  "author": {
+    "name": "Jai Sharma"
+  },
+  "homepage": "https://github.com/jaisharmz/claude-themes",
+  "repository": "https://github.com/jaisharmz/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "themes",
+    "backdrops",
+    "desktop",
+    "games",
+    "live"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "events": [
+    { "event_ticker": "EXONE", "title": "Example City wins the cup", "sub_title": "This season", "category": "Sports" },
+    { "event_ticker": "EXTWO", "title": "Something else entirely", "category": "Science and Technology" },
+    { "event_ticker": "", "title": "no ticker" }
+  ]
+}

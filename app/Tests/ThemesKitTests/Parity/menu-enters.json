@@ -1,0 +1,2944 @@
+[
+ {
+  "name": "From Tinker frost, Enter on Spotter's LaGuardia writes the airport the tower and the spotter share and shows the spotter",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Spotter",
+   "LGA LaGuardia Airport"
+  ],
+  "applies": "air-spotter",
+  "writes": {
+   "air": {
+    "tower": "KLGA"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Kalshi's Format Board writes the format and shows Kalshi",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Kalshi",
+   "All markets, in turn",
+   "Board"
+  ],
+  "applies": "kalshi",
+  "writes": {
+   "kalshi": {
+    "format": "board"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Kalshi's Market Politics writes the turn and shows Kalshi",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Kalshi",
+   "Politics"
+  ],
+  "applies": "kalshi",
+  "writes": {
+   "kalshi": {
+    "turn": {
+     "category": "Politics"
+    }
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Air traffic's Plane Auto takes the callsign out and shows the flight path",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "plane": "BAW117"
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Flight path",
+   "Auto: JFK",
+   "Auto"
+  ],
+  "applies": "air-path",
+  "writes": {
+   "air": {
+    "plane": null
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Flight path's Newark writes the airport every view shares and shows flight path",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Flight path",
+   "EWR Newark Liberty International Airport"
+  ],
+  "applies": "air-path",
+  "writes": {
+   "air": {
+    "tower": "KEWR"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Follow on the map's Newark writes the airport every view shares and shows follow on the map",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Follow on the map",
+   "EWR Newark Liberty International Airport"
+  ],
+  "applies": "air-map",
+  "writes": {
+   "air": {
+    "tower": "KEWR"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Cockpit's Newark writes the airport every view shares and shows cockpit",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Cockpit",
+   "EWR Newark Liberty International Airport"
+  ],
+  "applies": "air-cockpit",
+  "writes": {
+   "air": {
+    "tower": "KEWR"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Tower's Newark writes the airport every view shares and shows the tower",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Tower",
+   "EWR Newark Liberty International Airport"
+  ],
+  "applies": "air-tower",
+  "writes": {
+   "air": {
+    "tower": "KEWR"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Follow on the map's Plane Auto takes the callsign out and shows follow on the map",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "plane": "BAW117",
+    "tower": "KLGA"
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Follow on the map",
+   "LGA LaGuardia Airport",
+   "Auto"
+  ],
+  "applies": "air-map",
+  "writes": {
+   "air": {
+    "plane": null,
+    "tower": "KLGA"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Cockpit's Plane Auto takes the callsign out and shows cockpit",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "plane": "BAW117",
+    "tower": "KLGA"
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Cockpit",
+   "LGA LaGuardia Airport",
+   "Auto"
+  ],
+  "applies": "air-cockpit",
+  "writes": {
+   "air": {
+    "plane": null,
+    "tower": "KLGA"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Tower's Plane Auto takes the callsign out and shows the tower",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "plane": "BAW117",
+    "tower": "KLGA"
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Tower",
+   "LGA LaGuardia Airport",
+   "Auto"
+  ],
+  "applies": "air-tower",
+  "writes": {
+   "air": {
+    "plane": null,
+    "tower": "KLGA"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Spotter's Plane Auto takes the callsign out and shows the spotter",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "plane": "BAW117",
+    "tower": "KLGA"
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Spotter",
+   "LGA LaGuardia Airport",
+   "Auto"
+  ],
+  "applies": "air-spotter",
+  "writes": {
+   "air": {
+    "plane": null,
+    "tower": "KLGA"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Area's Plane Auto takes the callsign out and shows the area view",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "plane": "BAW117",
+    "recent": [
+     "country:JP"
+    ]
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Area",
+   "Auto",
+   "Auto"
+  ],
+  "applies": "air-area",
+  "writes": {
+   "air": {
+    "plane": null,
+    "recent": [
+     "country:JP"
+    ]
+   }
+  }
+ },
+ {
+  "name": "On the spotter, Enter on a flight at its field makes it the featured plane",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "air-spotter",
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "air-spotter",
+   "label": "Air traffic: Spotter",
+   "sections": [
+    {
+     "id": "field",
+     "title": "At JFK",
+     "items": [
+      {
+       "id": "field:DAL668",
+       "label": "DAL668",
+       "note": "B739 · ATL → JFK · landing 22L in 2 min",
+       "applies": "air-spotter",
+       "writes": {
+        "air": {
+         "plane": "DAL668"
+        }
+       },
+       "find": "dal668 dal delta air lines katl atl atlanta kjfk jfk new york"
+      },
+      {
+       "id": "field:ICE614",
+       "label": "ICE614",
+       "note": "B763 · JFK → KEF · departing · 3,900 ft",
+       "applies": "air-spotter",
+       "writes": {
+        "air": {
+         "plane": "ICE614"
+        }
+       },
+       "find": "ice614 ice icelandair kjfk jfk new york bikf kef reykjavik"
+      }
+     ]
+    },
+    {
+     "id": "near",
+     "title": "Nearby",
+     "items": [
+      {
+       "id": "near:JBU1173",
+       "label": "JBU1173",
+       "note": "FL180 · 11 nm",
+       "applies": "air-spotter",
+       "writes": {
+        "air": {
+         "plane": "JBU1173"
+        }
+       },
+       "find": "jbu1173 jbu"
+      }
+     ]
+    }
+   ]
+  },
+  "path": [
+   "Live",
+   "Air traffic",
+   "Spotter",
+   "Auto: JFK",
+   "ICE614"
+  ],
+  "applies": "air-spotter",
+  "writes": {
+   "air": {
+    "plane": "ICE614"
+   }
+  }
+ },
+ {
+  "name": "On the area view, Enter on a plane on its map rings it there",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "area": "KJFK"
+   }
+  },
+  "applied": "air-area",
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "air-area",
+   "label": "Air traffic: Area",
+   "sections": [
+    {
+     "id": "area",
+     "title": "Area",
+     "items": [
+      {
+       "id": "area:KJFK",
+       "label": "JFK",
+       "note": "New York · 41 planes",
+       "isShown": true,
+       "applies": "air-area",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "screen",
+     "title": "On screen",
+     "note": "2 of 41",
+     "items": [
+      {
+       "id": "screen:DAL668",
+       "label": "DAL668",
+       "note": "ATL → JFK · final 22l · 3 nm",
+       "applies": "air-area",
+       "writes": {
+        "air": {
+         "plane": "DAL668"
+        }
+       },
+       "find": "dal668 delta air lines atl jfk atlanta new york"
+      },
+      {
+       "id": "screen:ICE614",
+       "label": "ICE614",
+       "note": "JFK → KEF · climbing · 14 nm",
+       "applies": "air-area",
+       "writes": {
+        "air": {
+         "plane": "ICE614"
+        }
+       },
+       "find": "ice614 icelandair jfk kef new york reykjavik"
+      }
+     ]
+    },
+    {
+     "id": "airport",
+     "title": "Tower",
+     "items": [
+      {
+       "id": "airport:KJFK",
+       "label": "Tower at JFK",
+       "note": "John F. Kennedy International Airport",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "tower": "KJFK"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [
+   "Live",
+   "Air traffic",
+   "Area",
+   "KJFK",
+   "ICE614"
+  ],
+  "applies": "air-area",
+  "writes": {
+   "air": {
+    "area": "KJFK",
+    "plane": "ICE614"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Grandmasters' Players Carlsen v Caruana writes the pair and shows Grandmasters",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Grandmasters",
+   "Noir",
+   "Carlsen v Caruana"
+  ],
+  "applies": "grandmasters",
+  "writes": {
+   "grandmasters": {
+    "players": "magnus-fabi",
+    "style": null
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Grandmasters' Style Noir writes the style and shows Grandmasters",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Grandmasters",
+   "Noir"
+  ],
+  "applies": "grandmasters",
+  "writes": {
+   "grandmasters": {
+    "style": "noir",
+    "players": null
+   }
+  }
+ },
+ {
+  "name": "On Grandmasters in Noir, Enter on Style's All, in turn takes the style out",
+  "settings": {
+   "look": "dark",
+   "grandmasters": {
+    "style": "noir"
+   }
+  },
+  "applied": "grandmasters",
+  "path": [
+   "All",
+   "Grandmasters",
+   "All, in turn"
+  ],
+  "applies": "grandmasters",
+  "writes": {
+   "grandmasters": {
+    "style": null
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Friends' Style ASCII writes it and shows Friends",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Christmas",
+   "Any",
+   "Friends",
+   "ASCII"
+  ],
+  "applies": "friends",
+  "writes": {
+   "styles": {
+    "friends": "ASCII"
+   }
+  }
+ },
+ {
+  "name": "On Friends in Pixel, Enter on Style Painted, its default, takes the style out",
+  "settings": {
+   "look": "dark",
+   "styles": {
+    "friends": "Pixel"
+   }
+  },
+  "applied": "friends",
+  "path": [
+   "All",
+   "Christmas",
+   "Any",
+   "Friends",
+   "Painted"
+  ],
+  "applies": "friends",
+  "writes": {
+   "styles": {
+    "friends": null
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Plotter tide's Window Light, dimmed at Dark, writes it and shows Plotter tide in its day look",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Anthropic",
+   "Any",
+   "Plotter tide",
+   "Light"
+  ],
+  "applies": "plotter-tide",
+  "writes": {
+   "windows": {
+    "plotter-tide": "light"
+   },
+   "look": "dark"
+  }
+ },
+ {
+  "name": "On plotter-tide-night, saved before the merge, Enter on Window Follow, its default, shows Plotter tide and writes no window",
+  "settings": {
+   "look": "dark",
+   "windows": {
+    "plotter-tide": "dark"
+   }
+  },
+  "applied": "plotter-tide-night",
+  "path": [
+   "All",
+   "Anthropic",
+   "Any",
+   "Plotter tide",
+   "Follow"
+  ],
+  "applies": "plotter-tide",
+  "writes": {
+   "windows": {
+    "plotter-tide": null
+   }
+  }
+ },
+ {
+  "name": "On pixel-friends, saved before the merge, Enter on Style All, in turn writes it and shows Friends",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "pixel-friends",
+  "path": [
+   "All",
+   "Christmas",
+   "Any",
+   "Friends",
+   "All, in turn"
+  ],
+  "applies": "friends",
+  "writes": {
+   "styles": {
+    "friends": "turn"
+   }
+  }
+ },
+ {
+  "name": "On Kalshi in turn, Enter on a market of the turn pins it, which stops the turn on it",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "kalshi",
+  "path": [
+   "All",
+   "Kalshi",
+   "Pro Football Champion?"
+  ],
+  "applies": "kalshi",
+  "writes": {
+   "kalshi": {
+    "event": "KXSB-27",
+    "turn": null
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "kalshi",
+   "label": "Kalshi: Markets",
+   "sections": [
+    {
+     "id": "shown",
+     "title": "On show",
+     "items": [
+      {
+       "id": "shown:KXPRESNOMD-28",
+       "label": "2028 Democratic presidential nominee",
+       "note": "Gavin Newsom 31% · 2 of 3, in turn",
+       "isShown": true,
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": null,
+         "turn": null
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "outcome",
+     "title": "Lines on the chart",
+     "items": [
+      {
+       "id": "outcome:KXPRESNOMD-28-GN",
+       "label": "Gavin Newsom",
+       "note": "31%",
+       "isShown": true,
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": "KXPRESNOMD-28-GN",
+         "turn": null
+        }
+       }
+      },
+      {
+       "id": "outcome:KXPRESNOMD-28-JO",
+       "label": "Jon Ossoff",
+       "note": "22%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": "KXPRESNOMD-28-JO",
+         "turn": null
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "also",
+     "title": "Also trading",
+     "items": [
+      {
+       "id": "also:KXBTCD-26DEC1219",
+       "label": "BTC price today at 7pm EST?",
+       "note": "$92,000 or above 52%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXBTCD-26DEC1219",
+         "market": null,
+         "turn": null
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "queue",
+     "title": "In turn",
+     "note": "2 of 3",
+     "nextAt": "2026-12-12T22:06:00.000Z",
+     "items": [
+      {
+       "id": "queue:KXSB-27",
+       "label": "Pro Football Champion?",
+       "note": "Kansas City 18%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXSB-27",
+         "market": null,
+         "turn": null
+        }
+       }
+      },
+      {
+       "id": "queue:KXPRESNOMD-28",
+       "label": "2028 Democratic presidential nominee",
+       "note": "Gavin Newsom 31%",
+       "isShown": true,
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXPRESNOMD-28",
+         "market": null,
+         "turn": null
+        }
+       }
+      },
+      {
+       "id": "queue:KXBTCD-26DEC1219",
+       "label": "BTC price today at 7pm EST?",
+       "note": "$92,000 or above 52%",
+       "applies": "kalshi",
+       "writes": {
+        "kalshi": {
+         "event": "KXBTCD-26DEC1219",
+         "market": null,
+         "turn": null
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On the map, Enter on a plane heard nearby follows it, past the airport's flights",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "air-map",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Follow on the map",
+   "Auto: JFK",
+   "DAL668"
+  ],
+  "applies": "air-map",
+  "writes": {
+   "air": {
+    "plane": "DAL668"
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "air-map",
+   "label": "Air traffic: Follow on the map",
+   "sections": [
+    {
+     "id": "plane",
+     "title": "Now following",
+     "items": [
+      {
+       "id": "plane:BEL52B",
+       "label": "BEL52B",
+       "note": "JFK → BRU · 10,400 ft",
+       "isShown": true,
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "BEL52B"
+        }
+       },
+       "find": "bel52b bel brussels airlines kjfk jfk new york ebbr bru brussels"
+      }
+     ]
+    },
+    {
+     "id": "field",
+     "title": "At JFK",
+     "items": [
+      {
+       "id": "field:ICE614",
+       "label": "ICE614",
+       "note": "B763 · JFK → KEF · departing · 3,900 ft",
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "ICE614"
+        }
+       },
+       "find": "ice614 ice icelandair kjfk jfk new york bikf kef reykjavik"
+      }
+     ]
+    },
+    {
+     "id": "near",
+     "title": "Nearby",
+     "items": [
+      {
+       "id": "near:DAL668",
+       "label": "DAL668",
+       "note": "ATL → JFK · 2,100 ft · 6 nm",
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "DAL668"
+        }
+       },
+       "find": "dal668 dal delta air lines katl atl atlanta kjfk jfk new york"
+      },
+      {
+       "id": "near:JBU1173",
+       "label": "JBU1173",
+       "note": "FL180 · 11 nm",
+       "applies": "air-map",
+       "writes": {
+        "air": {
+         "plane": "JBU1173"
+        }
+       },
+       "find": "jbu1173 jbu"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On the tower, Enter on a flight at its field watches it there",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "air-tower",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Tower",
+   "Auto: JFK",
+   "DAL668"
+  ],
+  "applies": "air-tower",
+  "writes": {
+   "air": {
+    "plane": "DAL668"
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "air-tower",
+   "label": "Air traffic: Tower",
+   "sections": [
+    {
+     "id": "field",
+     "title": "At JFK",
+     "items": [
+      {
+       "id": "field:DAL668",
+       "label": "DAL668",
+       "note": "B739 · ATL → JFK · landing 22L in 2 min",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "plane": "DAL668"
+        }
+       },
+       "find": "dal668 dal delta air lines katl atl atlanta kjfk jfk new york"
+      },
+      {
+       "id": "field:ICE614",
+       "label": "ICE614",
+       "note": "B763 · JFK → KEF · departing · 3,900 ft",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "plane": "ICE614"
+        }
+       },
+       "find": "ice614 ice icelandair kjfk jfk new york bikf kef reykjavik"
+      }
+     ]
+    },
+    {
+     "id": "near",
+     "title": "Nearby",
+     "items": [
+      {
+       "id": "near:JBU1173",
+       "label": "JBU1173",
+       "note": "FL180 · 11 nm",
+       "applies": "air-tower",
+       "writes": {
+        "air": {
+         "plane": "JBU1173"
+        }
+       },
+       "find": "jbu1173 jbu"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On Lichess TV, Enter on Blitz writes the channel",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "lichess-tv",
+  "path": [
+   "All",
+   "Board games",
+   "Any",
+   "Lichess TV",
+   "Blitz"
+  ],
+  "applies": "lichess-tv",
+  "writes": {
+   "lichess": {
+    "channel": "blitz"
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "lichess-tv",
+   "label": "Board games: Lichess TV",
+   "sections": [
+    {
+     "id": "channel",
+     "title": "Channels",
+     "items": [
+      {
+       "id": "channel:best",
+       "label": "All channels",
+       "note": "GM Meridian1610 2766",
+       "applies": "lichess-tv",
+       "writes": {},
+       "isShown": true
+      },
+      {
+       "id": "channel:bullet",
+       "label": "Bullet",
+       "note": "NM Juniper_Fox97 2974",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "bullet"
+        }
+       }
+      },
+      {
+       "id": "channel:blitz",
+       "label": "Blitz",
+       "note": "GM Player9 2571",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "blitz"
+        }
+       }
+      },
+      {
+       "id": "channel:rapid",
+       "label": "Rapid",
+       "note": "Player14 2489",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "rapid"
+        }
+       }
+      },
+      {
+       "id": "channel:classical",
+       "label": "Classical",
+       "note": "Player13 1853",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "classical"
+        }
+       }
+      },
+      {
+       "id": "channel:ultraBullet",
+       "label": "UltraBullet",
+       "note": "CM Player8 2207",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "ultraBullet"
+        }
+       }
+      },
+      {
+       "id": "channel:bot",
+       "label": "Bot",
+       "note": "BOT Player6 2964",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "bot"
+        }
+       }
+      },
+      {
+       "id": "channel:computer",
+       "label": "Computer",
+       "note": "Player3 2026",
+       "applies": "lichess-tv",
+       "writes": {
+        "lichess": {
+         "channel": "computer"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "Following SF, Enter on another of the day's teams follows it",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   },
+   "live": {
+    "football": "SF"
+   }
+  },
+  "applied": "football",
+  "path": [
+   "Live",
+   "Sports",
+   "Football",
+   "Follow KC"
+  ],
+  "applies": "football",
+  "writes": {
+   "live": {
+    "football": "KC"
+   },
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-12T22:03:41.000Z",
+   "scene": "football",
+   "label": "Sports: Football",
+   "sections": [
+    {
+     "id": "board",
+     "title": "Next game",
+     "note": "LAR @ SF · SUN 1:25 PM",
+     "items": [
+      {
+       "id": "board:401873120:LAR",
+       "label": "Follow LAR",
+       "note": "LAR @ SF · SUN 1:25 PM",
+       "applies": "football",
+       "writes": {
+        "live": {
+         "football": "LAR"
+        }
+       },
+       "group": "401873120"
+      },
+      {
+       "id": "board:401873120:SF",
+       "label": "Follow SF",
+       "note": "LAR @ SF · SUN 1:25 PM",
+       "applies": "football",
+       "writes": {},
+       "group": "401873120",
+       "isShown": true
+      }
+     ]
+    },
+    {
+     "id": "today",
+     "title": "Today in the NFL",
+     "items": [
+      {
+       "id": "today:401873119:KC",
+       "label": "Follow KC",
+       "note": "KC @ CIN · SUN 10:00 AM",
+       "applies": "football",
+       "writes": {
+        "live": {
+         "football": "KC"
+        }
+       },
+       "group": "401873119"
+      },
+      {
+       "id": "today:401873119:CIN",
+       "label": "Follow CIN",
+       "note": "KC @ CIN · SUN 10:00 AM",
+       "applies": "football",
+       "writes": {
+        "live": {
+         "football": "CIN"
+        }
+       },
+       "group": "401873119"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On Grandmasters Noir Carlsen v Caruana, Enter on one of their games writes it for the pair and shows the pair's scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "gm-noir-magnus-fabi",
+  "path": [
+   "All",
+   "Grandmasters",
+   "Noir",
+   "Carlsen v Caruana",
+   "World Championship 2018, game 12"
+  ],
+  "applies": "grandmasters",
+  "writes": {
+   "grandmasters": {
+    "players": "magnus-fabi",
+    "magnus-fabi": "lichess-oLo7q12t"
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "gm-noir-magnus-fabi",
+   "label": "Grandmasters: Noir: Carlsen v Caruana",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Carlsen v Caruana games",
+     "note": "219 games",
+     "items": [
+      {
+       "id": "game:turn",
+       "label": "Every game in turn",
+       "note": "game 2 of 219 now",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {},
+       "find": "every game in turn all"
+      },
+      {
+       "id": "game:lichess-oLo7q12t",
+       "label": "World Championship 2018, game 12",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-oLo7q12t"
+        }
+       },
+       "find": "world championship 2018 game 12 2018.11.26 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:20181121-w6wtw",
+       "label": "World Championship 2018, game 9",
+       "note": "½-½ · Carlsen White · English Opening",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181121-w6wtw"
+        }
+       },
+       "find": "world championship 2018 game 9 2018.11.21 london eng english opening a29 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:lichess-gnCbmvaX",
+       "label": "World Championship 2018, game 8",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-gnCbmvaX"
+        }
+       },
+       "find": "world championship 2018 game 8 2018.11.19 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real",
+       "isShown": true
+      },
+      {
+       "id": "game:20181109-d5gac",
+       "label": "World Championship 2018, game 1",
+       "note": "½-½ · Caruana White · Sicilian, Rossolimo",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181109-d5gac"
+        }
+       },
+       "find": "world championship 2018 game 1 2018.11.09 london eng sicilian rossolimo b31 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:engine-magnus-fabi-1",
+       "label": "Engine game 1",
+       "note": "½-½ · Carlsen White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-magnus-fabi-1"
+        }
+       },
+       "find": "engine game 1 2026 magnus carlsen fabiano caruana"
+      },
+      {
+       "id": "game:engine-fabi-magnus-2",
+       "label": "Engine game 2",
+       "note": "0-1 · Caruana White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-fabi-magnus-2"
+        }
+       },
+       "find": "engine game 2 2026 magnus carlsen fabiano caruana"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On Grandmasters Noir Carlsen v Caruana, Enter on an engine game writes it and shows the pair's engine scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "gm-noir-magnus-fabi",
+  "path": [
+   "All",
+   "Grandmasters",
+   "Noir",
+   "Carlsen v Caruana",
+   "Engine game 2"
+  ],
+  "applies": "grandmasters",
+  "writes": {
+   "grandmasters": {
+    "players": "magnus-fabi",
+    "magnus-fabi": "engine-fabi-magnus-2"
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "gm-noir-magnus-fabi",
+   "label": "Grandmasters: Noir: Carlsen v Caruana",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Carlsen v Caruana games",
+     "note": "219 games",
+     "items": [
+      {
+       "id": "game:turn",
+       "label": "Every game in turn",
+       "note": "game 2 of 219 now",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {},
+       "find": "every game in turn all"
+      },
+      {
+       "id": "game:lichess-oLo7q12t",
+       "label": "World Championship 2018, game 12",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-oLo7q12t"
+        }
+       },
+       "find": "world championship 2018 game 12 2018.11.26 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:20181121-w6wtw",
+       "label": "World Championship 2018, game 9",
+       "note": "½-½ · Carlsen White · English Opening",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181121-w6wtw"
+        }
+       },
+       "find": "world championship 2018 game 9 2018.11.21 london eng english opening a29 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:lichess-gnCbmvaX",
+       "label": "World Championship 2018, game 8",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-gnCbmvaX"
+        }
+       },
+       "find": "world championship 2018 game 8 2018.11.19 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real",
+       "isShown": true
+      },
+      {
+       "id": "game:20181109-d5gac",
+       "label": "World Championship 2018, game 1",
+       "note": "½-½ · Caruana White · Sicilian, Rossolimo",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181109-d5gac"
+        }
+       },
+       "find": "world championship 2018 game 1 2018.11.09 london eng sicilian rossolimo b31 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:engine-magnus-fabi-1",
+       "label": "Engine game 1",
+       "note": "½-½ · Carlsen White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-magnus-fabi-1"
+        }
+       },
+       "find": "engine game 1 2026 magnus carlsen fabiano caruana"
+      },
+      {
+       "id": "game:engine-fabi-magnus-2",
+       "label": "Engine game 2",
+       "note": "0-1 · Caruana White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-fabi-magnus-2"
+        }
+       },
+       "find": "engine game 2 2026 magnus carlsen fabiano caruana"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On Grandmasters with a game chosen, Enter on Every game in turn takes the choice away",
+  "settings": {
+   "look": "dark",
+   "grandmasters": {
+    "magnus-fabi": "lichess-gnCbmvaX"
+   }
+  },
+  "applied": "gm-noir-magnus-fabi",
+  "path": [
+   "All",
+   "Grandmasters",
+   "Noir",
+   "Carlsen v Caruana",
+   "All, in turn"
+  ],
+  "applies": "grandmasters",
+  "writes": {
+   "grandmasters": {
+    "magnus-fabi": null
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "gm-noir-magnus-fabi",
+   "label": "Grandmasters: Noir: Carlsen v Caruana",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Carlsen v Caruana games",
+     "note": "219 games",
+     "items": [
+      {
+       "id": "game:turn",
+       "label": "Every game in turn",
+       "note": "the famous ones first, then the newest",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": null
+        }
+       },
+       "find": "every game in turn all"
+      },
+      {
+       "id": "game:lichess-oLo7q12t",
+       "label": "World Championship 2018, game 12",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "lichess-oLo7q12t"
+        }
+       },
+       "find": "world championship 2018 game 12 2018.11.26 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:20181121-w6wtw",
+       "label": "World Championship 2018, game 9",
+       "note": "½-½ · Carlsen White · English Opening",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181121-w6wtw"
+        }
+       },
+       "find": "world championship 2018 game 9 2018.11.21 london eng english opening a29 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:lichess-gnCbmvaX",
+       "label": "World Championship 2018, game 8",
+       "note": "½-½ · Caruana White · Sicilian, Sveshnikov",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {},
+       "find": "world championship 2018 game 8 2018.11.19 london eng sicilian sveshnikov b33 classical magnus carlsen fabiano caruana real",
+       "isShown": true
+      },
+      {
+       "id": "game:20181109-d5gac",
+       "label": "World Championship 2018, game 1",
+       "note": "½-½ · Caruana White · Sicilian, Rossolimo",
+       "applies": "gm-noir-magnus-fabi",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "20181109-d5gac"
+        }
+       },
+       "find": "world championship 2018 game 1 2018.11.09 london eng sicilian rossolimo b31 classical magnus carlsen fabiano caruana real"
+      },
+      {
+       "id": "game:engine-magnus-fabi-1",
+       "label": "Engine game 1",
+       "note": "½-½ · Carlsen White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-magnus-fabi-1"
+        }
+       },
+       "find": "engine game 1 2026 magnus carlsen fabiano caruana"
+      },
+      {
+       "id": "game:engine-fabi-magnus-2",
+       "label": "Engine game 2",
+       "note": "0-1 · Caruana White",
+       "applies": "gm-noir-magnus-fabi-engine",
+       "writes": {
+        "grandmasters": {
+         "magnus-fabi": "engine-fabi-magnus-2"
+        }
+       },
+       "find": "engine game 2 2026 magnus carlsen fabiano caruana"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On the Satellites chart, Enter on a satellite overhead follows it",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "sky-satellites",
+  "path": [
+   "All",
+   "Sky",
+   "Satellites",
+   "HST"
+  ],
+  "applies": "sky-satellites",
+  "writes": {
+   "sky": {
+    "follow": 20580
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "sky-satellites",
+   "label": "Sky: Satellites",
+   "sections": [
+    {
+     "id": "overhead",
+     "title": "Overhead now",
+     "items": [
+      {
+       "id": "overhead:25544",
+       "label": "ISS (ZARYA)",
+       "note": "SW 58° · 418 km · sunlit",
+       "applies": "sky-satellites",
+       "writes": {
+        "sky": {
+         "follow": 25544
+        }
+       },
+       "find": "iss (zarya) station 25544"
+      },
+      {
+       "id": "overhead:20580",
+       "label": "HST",
+       "note": "E 31° · 535 km · sunlit",
+       "applies": "sky-satellites",
+       "writes": {
+        "sky": {
+         "follow": 20580
+        }
+       },
+       "find": "hst telescope 20580"
+      },
+      {
+       "id": "overhead:44235",
+       "label": "STARLINK-1007",
+       "note": "rising in the NW",
+       "applies": "sky-satellites",
+       "writes": {
+        "sky": {
+         "follow": 44235
+        }
+       },
+       "find": "starlink-1007 starlink 44235"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on South, whose View is the last column, shows it",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Sky",
+   "South"
+  ],
+  "applies": "sky-horizon",
+  "writes": {}
+ },
+ {
+  "name": "From Tinker frost, Enter on Notable over Planets writes the satellites and shows Planets",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Sky",
+   "Planets",
+   "Notable"
+  ],
+  "applies": "sky-planets",
+  "writes": {
+   "sky": {
+    "satellites": "notable"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Japanese Wikipedia writes it and shows the Wikipedia edits",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Live Earth",
+   "Wikipedia edits",
+   "Japanese Wikipedia"
+  ],
+  "applies": "earth-wiki",
+  "writes": {
+   "earth": {
+    "wiki": "ja"
+   }
+  }
+ },
+ {
+  "name": "On GitHub following a repository, Enter on All public events takes it out",
+  "settings": {
+   "look": "dark",
+   "earth": {
+    "repo": "octo/hello"
+   }
+  },
+  "applied": "earth-github",
+  "path": [
+   "All",
+   "Live Earth",
+   "GitHub",
+   "All public events"
+  ],
+  "applies": "earth-github",
+  "writes": {
+   "earth": {
+    "repo": null
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on a recent area writes it and shows the area view",
+  "settings": {
+   "look": "dark",
+   "air": {
+    "recent": [
+     "country:JP"
+    ]
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Live",
+   "Air traffic",
+   "Area",
+   "JP"
+  ],
+  "applies": "air-area",
+  "writes": {
+   "air": {
+    "area": "country:JP"
+   }
+  }
+ },
+ {
+  "name": "On Find My, Enter on a view writes it and shows the scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "findmy",
+  "path": [
+   "All",
+   "Find My",
+   "View: Nearby",
+   "Springfield"
+  ],
+  "applies": "findmy",
+  "writes": {
+   "findmy": {
+    "view": "city:springfield"
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "findmy",
+   "label": "Find My: Around you",
+   "sections": [
+    {
+     "id": "view",
+     "title": "View",
+     "items": [
+      {
+       "id": "view:nearby",
+       "label": "Nearby",
+       "note": "everyone within 50 mi",
+       "isShown": true,
+       "applies": "findmy",
+       "writes": {}
+      },
+      {
+       "id": "view:around",
+       "label": "Around you",
+       "note": "rings round you",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "around"
+        }
+       }
+      },
+      {
+       "id": "view:everyone",
+       "label": "Everyone",
+       "note": "fits every person",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "everyone"
+        }
+       }
+      },
+      {
+       "id": "view:city:springfield",
+       "label": "Springfield",
+       "note": "20 mi across",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "city:springfield"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "around",
+     "title": "Centred on",
+     "items": [
+      {
+       "id": "around:you",
+       "label": "You",
+       "note": "Springfield",
+       "isShown": true,
+       "applies": "findmy",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "people",
+     "title": "People",
+     "items": [
+      {
+       "id": "people:Avery Example",
+       "label": "Avery Example",
+       "note": "2 mi NE · 5 min ago",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "focus": "Avery Example"
+        }
+       }
+      },
+      {
+       "id": "people:Blake Example",
+       "label": "Blake Example",
+       "note": "with you",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "focus": "Blake Example"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "On Find My, Enter on a person centres the map on them",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "findmy",
+  "path": [
+   "All",
+   "Find My",
+   "Avery Example"
+  ],
+  "applies": "findmy",
+  "writes": {
+   "findmy": {
+    "focus": "Avery Example"
+   }
+  },
+  "now": {
+   "v": 1,
+   "at": "2026-12-13T21:03:41.000Z",
+   "scene": "findmy",
+   "label": "Find My: Around you",
+   "sections": [
+    {
+     "id": "view",
+     "title": "View",
+     "items": [
+      {
+       "id": "view:nearby",
+       "label": "Nearby",
+       "note": "everyone within 50 mi",
+       "isShown": true,
+       "applies": "findmy",
+       "writes": {}
+      },
+      {
+       "id": "view:around",
+       "label": "Around you",
+       "note": "rings round you",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "around"
+        }
+       }
+      },
+      {
+       "id": "view:everyone",
+       "label": "Everyone",
+       "note": "fits every person",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "everyone"
+        }
+       }
+      },
+      {
+       "id": "view:city:springfield",
+       "label": "Springfield",
+       "note": "20 mi across",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "view": "city:springfield"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "around",
+     "title": "Centred on",
+     "items": [
+      {
+       "id": "around:you",
+       "label": "You",
+       "note": "Springfield",
+       "isShown": true,
+       "applies": "findmy",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "people",
+     "title": "People",
+     "items": [
+      {
+       "id": "people:Avery Example",
+       "label": "Avery Example",
+       "note": "2 mi NE · 5 min ago",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "focus": "Avery Example"
+        }
+       }
+      },
+      {
+       "id": "people:Blake Example",
+       "label": "Blake Example",
+       "note": "with you",
+       "applies": "findmy",
+       "writes": {
+        "findmy": {
+         "focus": "Blake Example"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Network tests Off writes it and shows the Network scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Network",
+   "Network tests: light",
+   "Off"
+  ],
+  "applies": "network",
+  "writes": {
+   "net": {
+    "test": "off"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on a city typed in Place writes it to .themes-location and changes no scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Place: not set",
+   "Portland, AU"
+  ],
+  "typed": {
+   "column": 1,
+   "text": "portland"
+  },
+  "applies": "tinker-frost",
+  "writes": {},
+  "writesLocation": "-38.34 141.59 Portland, AU"
+ },
+ {
+  "name": "From Tinker frost, Enter on Current location marks the place as the one the Themes app keeps",
+  "settings": {
+   "look": "dark"
+  },
+  "location": "40.71 -74.01",
+  "applied": "tinker-frost",
+  "path": [
+   "Place: 40.71, -74.01",
+   "Current location"
+  ],
+  "applies": "tinker-frost",
+  "writes": {},
+  "writesLocation": "40.71 -74.01 here"
+ },
+ {
+  "name": "From Tinker frost, Enter on Holidays In season writes it and changes no scene",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Holidays: off",
+   "In season"
+  ],
+  "applies": "tinker-frost",
+  "writes": {
+   "holidays": "in-season"
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Football's Seattle under NFC West writes the home team and shows football",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "tinker-frost",
+  "teams": {
+   "leagues": {
+    "football/nfl": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "color": "#00338d",
+       "alt": "#d50a0a"
+      },
+      {
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "color": "#0b1c3a",
+       "alt": "#e64100"
+      },
+      {
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "color": "#204e32",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "KC",
+       "name": "Kansas City Chiefs",
+       "color": "#e31837",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "LV",
+       "name": "Las Vegas Raiders",
+       "color": "#000000",
+       "alt": "#a5acaf"
+      },
+      {
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "color": "#008e97",
+       "alt": "#fc4c02"
+      },
+      {
+       "abbr": "SF",
+       "name": "San Francisco 49ers",
+       "color": "#aa0000",
+       "alt": "#b3995d"
+      },
+      {
+       "abbr": "SEA",
+       "name": "Seattle Seahawks",
+       "color": "#002a5c",
+       "alt": "#69be28"
+      }
+     ],
+     "groups": [
+      {
+       "name": "American Football Conference",
+       "short": "AFC",
+       "divisions": [
+        {
+         "name": "AFC East",
+         "teams": [
+          "BUF",
+          "MIA"
+         ]
+        },
+        {
+         "name": "AFC West",
+         "teams": [
+          "KC",
+          "LV"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "National Football Conference",
+       "short": "NFC",
+       "divisions": [
+        {
+         "name": "NFC North",
+         "teams": [
+          "CHI",
+          "GB"
+         ]
+        },
+        {
+         "name": "NFC West",
+         "teams": [
+          "SF",
+          "SEA"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "soccer/eng.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "ARS",
+       "name": "Arsenal",
+       "color": "#e20520",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "CHE",
+       "name": "Chelsea",
+       "color": "#144992",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "LIV",
+       "name": "Liverpool",
+       "color": "#d11317",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "MCI",
+       "name": "Manchester City",
+       "color": "#99c5ea",
+       "alt": "#ffffff"
+      }
+     ]
+    },
+    "soccer/esp.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BAR",
+       "name": "Barcelona",
+       "color": "#a50044",
+       "alt": "#004d98"
+      },
+      {
+       "abbr": "RMA",
+       "name": "Real Madrid",
+       "color": "#ffffff",
+       "alt": "#00529f"
+      }
+     ]
+    }
+   }
+  },
+  "path": [
+   "All",
+   "Sports",
+   "Football",
+   "Home: SF",
+   "NFC",
+   "NFC West",
+   "SEA  Seattle Seahawks"
+  ],
+  "applies": "football",
+  "writes": {
+   "teams": {
+    "football": {
+     "home": "SEA",
+     "away": "CHI"
+    }
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Football's Scene's own takes the home team out and shows football",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "football": {
+     "home": "SF",
+     "away": "CHI"
+    }
+   }
+  },
+  "applied": "tinker-frost",
+  "teams": {
+   "leagues": {
+    "football/nfl": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "color": "#00338d",
+       "alt": "#d50a0a"
+      },
+      {
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "color": "#0b1c3a",
+       "alt": "#e64100"
+      },
+      {
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "color": "#204e32",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "KC",
+       "name": "Kansas City Chiefs",
+       "color": "#e31837",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "LV",
+       "name": "Las Vegas Raiders",
+       "color": "#000000",
+       "alt": "#a5acaf"
+      },
+      {
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "color": "#008e97",
+       "alt": "#fc4c02"
+      },
+      {
+       "abbr": "SF",
+       "name": "San Francisco 49ers",
+       "color": "#aa0000",
+       "alt": "#b3995d"
+      },
+      {
+       "abbr": "SEA",
+       "name": "Seattle Seahawks",
+       "color": "#002a5c",
+       "alt": "#69be28"
+      }
+     ],
+     "groups": [
+      {
+       "name": "American Football Conference",
+       "short": "AFC",
+       "divisions": [
+        {
+         "name": "AFC East",
+         "teams": [
+          "BUF",
+          "MIA"
+         ]
+        },
+        {
+         "name": "AFC West",
+         "teams": [
+          "KC",
+          "LV"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "National Football Conference",
+       "short": "NFC",
+       "divisions": [
+        {
+         "name": "NFC North",
+         "teams": [
+          "CHI",
+          "GB"
+         ]
+        },
+        {
+         "name": "NFC West",
+         "teams": [
+          "SF",
+          "SEA"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "soccer/eng.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "ARS",
+       "name": "Arsenal",
+       "color": "#e20520",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "CHE",
+       "name": "Chelsea",
+       "color": "#144992",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "LIV",
+       "name": "Liverpool",
+       "color": "#d11317",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "MCI",
+       "name": "Manchester City",
+       "color": "#99c5ea",
+       "alt": "#ffffff"
+      }
+     ]
+    },
+    "soccer/esp.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BAR",
+       "name": "Barcelona",
+       "color": "#a50044",
+       "alt": "#004d98"
+      },
+      {
+       "abbr": "RMA",
+       "name": "Real Madrid",
+       "color": "#ffffff",
+       "alt": "#00529f"
+      }
+     ]
+    }
+   }
+  },
+  "path": [
+   "All",
+   "Sports",
+   "Football",
+   "Home: SF",
+   "All of the NFL",
+   "Scene's own"
+  ],
+  "applies": "football",
+  "writes": {
+   "teams": {
+    "football": {
+     "home": null,
+     "away": "CHI"
+    }
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Soccer's Chelsea writes the away team with its league and shows soccer",
+  "settings": {
+   "look": "dark",
+   "teams": {
+    "soccer": {
+     "home": "ARS",
+     "away": "BAR",
+     "homeLeague": "eng.1",
+     "awayLeague": "esp.1"
+    }
+   }
+  },
+  "applied": "tinker-frost",
+  "teams": {
+   "leagues": {
+    "football/nfl": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "color": "#00338d",
+       "alt": "#d50a0a"
+      },
+      {
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "color": "#0b1c3a",
+       "alt": "#e64100"
+      },
+      {
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "color": "#204e32",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "KC",
+       "name": "Kansas City Chiefs",
+       "color": "#e31837",
+       "alt": "#ffb612"
+      },
+      {
+       "abbr": "LV",
+       "name": "Las Vegas Raiders",
+       "color": "#000000",
+       "alt": "#a5acaf"
+      },
+      {
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "color": "#008e97",
+       "alt": "#fc4c02"
+      },
+      {
+       "abbr": "SF",
+       "name": "San Francisco 49ers",
+       "color": "#aa0000",
+       "alt": "#b3995d"
+      },
+      {
+       "abbr": "SEA",
+       "name": "Seattle Seahawks",
+       "color": "#002a5c",
+       "alt": "#69be28"
+      }
+     ],
+     "groups": [
+      {
+       "name": "American Football Conference",
+       "short": "AFC",
+       "divisions": [
+        {
+         "name": "AFC East",
+         "teams": [
+          "BUF",
+          "MIA"
+         ]
+        },
+        {
+         "name": "AFC West",
+         "teams": [
+          "KC",
+          "LV"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "National Football Conference",
+       "short": "NFC",
+       "divisions": [
+        {
+         "name": "NFC North",
+         "teams": [
+          "CHI",
+          "GB"
+         ]
+        },
+        {
+         "name": "NFC West",
+         "teams": [
+          "SF",
+          "SEA"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "soccer/eng.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "ARS",
+       "name": "Arsenal",
+       "color": "#e20520",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "CHE",
+       "name": "Chelsea",
+       "color": "#144992",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "LIV",
+       "name": "Liverpool",
+       "color": "#d11317",
+       "alt": "#ffffff"
+      },
+      {
+       "abbr": "MCI",
+       "name": "Manchester City",
+       "color": "#99c5ea",
+       "alt": "#ffffff"
+      }
+     ]
+    },
+    "soccer/esp.1": {
+     "at": 1800000000000,
+     "teams": [
+      {
+       "abbr": "BAR",
+       "name": "Barcelona",
+       "color": "#a50044",
+       "alt": "#004d98"
+      },
+      {
+       "abbr": "RMA",
+       "name": "Real Madrid",
+       "color": "#ffffff",
+       "alt": "#00529f"
+      }
+     ]
+    }
+   }
+  },
+  "path": [
+   "All",
+   "Sports",
+   "Soccer",
+   "Away: BAR",
+   "England",
+   "Premier League",
+   "CHE  Chelsea"
+  ],
+  "applies": "soccer",
+  "writes": {
+   "teams": {
+    "soccer": {
+     "home": "ARS",
+     "away": "CHE",
+     "awayLeague": "eng.1"
+    }
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on a market Kalshi's search found pins it, as a chart",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "answers": [
+   [
+    "https://api.elections.kalshi.com/v1/search/series?query=fed",
+    "{\"total_results_count\":3,\"current_page\":[{\"series_ticker\":\"KXFEDDECISION\",\"event_ticker\":\"KXFEDDECISION-27JAN\",\"event_title\":\"Fed decision in January 2027?\",\"event_subtitle\":\"Jan 27, 2027\",\"category\":\"Economics\",\"markets\":[]},{\"series_ticker\":\"KXRATECUTCOUNT\",\"event_ticker\":\"KXRATECUTCOUNT-27\",\"event_title\":\"Number of Fed rate cuts in 2027?\",\"category\":\"Economics\",\"markets\":[]},{\"series_ticker\":\"KXFEDCHAIRNOM\",\"event_ticker\":\"KXFEDCHAIRNOM-29\",\"event_title\":\"Who will chair the Fed?\",\"category\":\"Politics\",\"markets\":[]}]}"
+   ],
+   [
+    "https://api.elections.kalshi.com/trade-api/v2/milestones",
+    "{\"milestones\":[]}"
+   ]
+  ],
+  "path": [
+   "All",
+   "Kalshi",
+   "Search \"fed\"",
+   "Who will chair the Fed?"
+  ],
+  "typed": {
+   "column": 2,
+   "text": "fed"
+  },
+  "applies": "kalshi",
+  "writes": {
+   "kalshi": {
+    "event": "KXFEDCHAIRNOM-29",
+    "format": "chart",
+    "turn": null
+   }
+  }
+ },
+ {
+  "name": "On Chess classics, Enter on The Opera Game starts the scene on it",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "board-chess-classics",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "board-chess-classics",
+   "label": "Board games: Chess classics",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Games",
+     "note": "6 games",
+     "items": [
+      {
+       "id": "game:1",
+       "label": "The Immortal Game",
+       "note": "London, 1851",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 1
+        }
+       }
+      },
+      {
+       "id": "game:2",
+       "label": "The Evergreen Game",
+       "note": "Berlin, 1852",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 2
+        }
+       }
+      },
+      {
+       "id": "game:3",
+       "label": "The Opera Game",
+       "note": "Paris, 1858",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 3
+        }
+       }
+      },
+      {
+       "id": "game:4",
+       "label": "Réti’s Mate",
+       "note": "Vienna, 1910",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 4
+        }
+       }
+      },
+      {
+       "id": "game:5",
+       "label": "The King Hunt",
+       "note": "London, 1912",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 5
+        }
+       }
+      },
+      {
+       "id": "game:6",
+       "label": "The Game of the Century",
+       "note": "New York, 1956",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 6
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [
+   "All",
+   "Board games",
+   "Any",
+   "Chess classics",
+   "The Opera Game"
+  ],
+  "applies": "board-chess-classics",
+  "writes": {
+   "chess": {
+    "board-chess-classics": 3
+   }
+  }
+ },
+ {
+  "name": "On Chess classics started on a game, Enter on Every game in turn takes the game out",
+  "settings": {
+   "look": "dark",
+   "chess": {
+    "board-chess-classics": 3
+   }
+  },
+  "applied": "board-chess-classics",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "board-chess-classics",
+   "label": "Board games: Chess classics",
+   "sections": [
+    {
+     "id": "game",
+     "title": "Games",
+     "note": "6 games",
+     "items": [
+      {
+       "id": "game:1",
+       "label": "The Immortal Game",
+       "note": "London, 1851",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 1
+        }
+       }
+      },
+      {
+       "id": "game:2",
+       "label": "The Evergreen Game",
+       "note": "Berlin, 1852",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 2
+        }
+       }
+      },
+      {
+       "id": "game:3",
+       "label": "The Opera Game",
+       "note": "Paris, 1858",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 3
+        }
+       }
+      },
+      {
+       "id": "game:4",
+       "label": "Réti’s Mate",
+       "note": "Vienna, 1910",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 4
+        }
+       }
+      },
+      {
+       "id": "game:5",
+       "label": "The King Hunt",
+       "note": "London, 1912",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 5
+        }
+       }
+      },
+      {
+       "id": "game:6",
+       "label": "The Game of the Century",
+       "note": "New York, 1956",
+       "applies": "board-chess-classics",
+       "writes": {
+        "chess": {
+         "board-chess-classics": 6
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [
+   "All",
+   "Board games",
+   "Any",
+   "Chess classics",
+   "Every game in turn"
+  ],
+  "applies": "board-chess-classics",
+  "writes": {
+   "chess": {
+    "board-chess-classics": null
+   }
+  }
+ },
+ {
+  "name": "On the Deep Space Network, Enter on a spacecraft marks it",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "dsn",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "dsn",
+   "label": "Space: Deep Space Network",
+   "sections": [
+    {
+     "id": "craft",
+     "title": "In contact",
+     "note": "3 spacecraft",
+     "items": [
+      {
+       "id": "craft:vgr1",
+       "label": "Voyager 1",
+       "note": "Madrid · 160 b/s · 23.3 h away",
+       "applies": "dsn",
+       "writes": {
+        "dsn": {
+         "follow": "vgr1"
+        }
+       }
+      },
+      {
+       "id": "craft:mro",
+       "label": "MRO",
+       "note": "Goldstone · 2.6 Mb/s · 13 min away",
+       "applies": "dsn",
+       "writes": {
+        "dsn": {
+         "follow": "mro"
+        }
+       }
+      },
+      {
+       "id": "craft:jwst",
+       "label": "JWST",
+       "note": "Canberra · 28 Mb/s · 5 s away",
+       "applies": "dsn",
+       "writes": {
+        "dsn": {
+         "follow": "jwst"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [
+   "All",
+   "Space",
+   "Deep Space Network",
+   "Voyager 1"
+  ],
+  "applies": "dsn",
+  "writes": {
+   "dsn": {
+    "follow": "vgr1"
+   }
+  }
+ },
+ {
+  "name": "On GitHub, Enter on a repository on screen follows it",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "earth-github",
+  "now": {
+   "v": 1,
+   "at": "2026-12-15T20:00:00.000Z",
+   "scene": "earth-github",
+   "label": "Live Earth: GitHub",
+   "sections": [
+    {
+     "id": "following",
+     "title": "Following",
+     "items": [
+      {
+       "id": "following:all",
+       "label": "All public events",
+       "note": "",
+       "isShown": true,
+       "applies": "earth-github",
+       "writes": {}
+      }
+     ]
+    },
+    {
+     "id": "repos",
+     "title": "Repositories on screen",
+     "items": [
+      {
+       "id": "repos:octo/hello",
+       "label": "octo/hello",
+       "note": "3 pushes",
+       "applies": "earth-github",
+       "writes": {
+        "earth": {
+         "repo": "octo/hello"
+        }
+       }
+      },
+      {
+       "id": "repos:acme/rocket",
+       "label": "acme/rocket",
+       "note": "a release",
+       "applies": "earth-github",
+       "writes": {
+        "earth": {
+         "repo": "acme/rocket"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "path": [
+   "All",
+   "Live Earth",
+   "GitHub",
+   "acme/rocket"
+  ],
+  "applies": "earth-github",
+  "writes": {
+   "earth": {
+    "repo": "acme/rocket"
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Find My's Everyone writes the view and shows Find My",
+  "settings": {
+   "look": "dark"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Find My",
+   "Everyone"
+  ],
+  "applies": "findmy",
+  "writes": {
+   "findmy": {
+    "view": "everyone",
+    "focus": null
+   }
+  }
+ },
+ {
+  "name": "From Tinker frost, Enter on Lichess TV's All channels shows the top-rated game",
+  "settings": {
+   "look": "dark",
+   "lichess": {
+    "channel": "blitz"
+   }
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "All",
+   "Board games",
+   "Any",
+   "Lichess TV",
+   "All channels"
+  ],
+  "applies": "lichess-tv",
+  "writes": {
+   "lichess": {
+    "channel": null
+   }
+  }
+ },
+ {
+  "name": "At Light, Enter on Baseball's replay, drawn dark only, shows it and sets the look to All",
+  "settings": {
+   "look": "light"
+  },
+  "applied": "tinker-frost",
+  "path": [
+   "Replays",
+   "Sports",
+   "World Series Game 7"
+  ],
+  "applies": "baseball-classic",
+  "writes": {
+   "look": "all"
+  }
+ }
+]

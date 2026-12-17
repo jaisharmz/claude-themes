@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "plugins": {
+    "themes@claude-themes": [
+      {
+        "scope": "project",
+        "projectPath": "/tmp/project",
+        "installPath": "$CONFIG/plugins/cache/claude-themes/themes/0.4.0",
+        "version": "0.4.0",
+        "installedAt": "2026-12-14T17:46:30.934Z",
+        "lastUpdated": "2026-12-14T17:46:30.934Z",
+        "gitCommitSha": "0123456789abcdef0123456789abcdef01234567",
+        "entryDeclarations": { "strict": true, "relativeSource": "./" }
+      },
+      {
+        "scope": "user",
+        "installPath": "$CONFIG/plugins/cache/claude-themes/themes/0.5.0",
+        "version": "0.5.0",
+        "installedAt": "2026-12-14T17:46:00.682Z",
+        "lastUpdated": "2026-12-14T17:46:31.366Z",
+        "gitCommitSha": "89abcdef0123456789abcdef0123456789abcdef",
+        "entryDeclarations": { "strict": true, "relativeSource": "./" }
+      }
+    ],
+    "themes@removed-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "$CONFIG/plugins/cache/removed-marketplace/themes/9.9.9",
+        "version": "9.9.9",
+        "installedAt": "2026-12-15T09:00:00.000Z",
+        "lastUpdated": "2026-12-15T09:00:00.000Z"
+      }
+    ],
+    "themes-extra@claude-themes": [
+      {
+        "scope": "user",
+        "installPath": "$CONFIG/plugins/cache/claude-themes/themes-extra/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-12-16T09:00:00.000Z",
+        "lastUpdated": "2026-12-16T09:00:00.000Z"
+      }
+    ],
+    "sounds@claude-themes": [
+      {
+        "scope": "user",
+        "installPath": "$CONFIG/plugins/cache/claude-themes/sounds/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-12-16T09:00:00.000Z",
+        "lastUpdated": "2026-12-16T09:00:00.000Z"
+      }
+    ]
+  }
+}

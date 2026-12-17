@@ -1,0 +1,12 @@
+{
+  "milestones": [
+    { "id": "m-2", "type": "basketball_game", "title": "Later Team at Example City", "start_date": "2026-12-15T23:00:00Z",
+      "details": { "league": "NBA", "status": "scheduled", "main_game_event_ticker": "EXHOOPS-26DEC15LE" }, "primary_event_tickers": ["EXHOOPS-26DEC15LE"] },
+    { "id": "m-1", "type": "football_game", "title": "Example City at Sample Town", "start_date": "2026-12-15T18:00:00Z",
+      "details": { "league": "NFL", "status": "in_progress", "main_game_event_ticker": "EXGAME-26DEC15AB" }, "primary_event_tickers": ["EXGAME-26DEC15AB"] },
+    { "id": "m-3", "type": "football_game", "title": "Example City next week", "start_date": "2026-12-22T18:00:00Z",
+      "details": { "league": "NFL" }, "primary_event_tickers": ["EXGAME-26DEC22"] },
+    { "id": "m-4", "type": "curling_match", "title": "Example City curling", "start_date": "2026-12-15T18:00:00Z", "primary_event_tickers": ["EXCURL"] },
+    { "id": "m-5", "type": "soccer_tournament_multi_leg", "title": "Another match", "start_date": "2026-12-15T19:00:00Z", "primary_event_tickers": ["EXSOC"] }
+  ]
+}

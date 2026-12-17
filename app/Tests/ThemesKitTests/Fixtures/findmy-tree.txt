@@ -1,0 +1,406 @@
+# people
+0	Window	standard window	SceneWindow	0,32,1352,843		Find My
+0.0.0	Group	group	FindMy.Application	0,32,1352,843		
+0.0.0.0.0.0.0	Button	button		1250,822,36,36	Heading: 0 degrees North	Compass
+0.0.0.0.0.0.1	GenericElement			1052,266,42,44		My Location
+0.0.0.0.0.0.2	GenericElement			1052,266,42,44		My Location
+0.0.0.0.0.0.3	GenericElement			987,286,44,44		Avery Quill,Map pin
+0.0.0.0.0.0.4	GenericElement			982,309,44,44		Bram Ibsen,Map pin
+0.0.0.0.0.0.5	GenericElement			994,289,44,44		Cleo Varga,Map pin
+0.0.0.0.0.0.6	GenericElement			1017,307,44,44		Dario Okafor,Map pin
+0.0.0.0.0.0.7	GenericElement			1020,310,44,44		Esme Novak,Map pin
+0.0.0.0.0.0.8	GenericElement			1003,269,44,44		Felix Whitlow,Map pin
+0.0.0.0.0.0.9	GenericElement			1045,263,44,44		Greta Lindqvist,Map pin
+0.0.0.0.0.0.10	GenericElement			973,295,44,44		Hugo Oduya,Map pin
+0.0.0.0.0.0.11	GenericElement			1001,290,44,44		Iris Yilmaz,Map pin
+0.0.0.0.0.0.12	GenericElement			1050,300,44,44		Jonah Marsh,Map pin
+0.0.0.0.0.0.13	GenericElement			968,284,44,44		Kira Pryce,Map pin
+0.0.0.0.0.0.14	GenericElement			964,276,44,44		Leon Zubiri,Map pin
+0.0.0.0.0.0.15	GenericElement			991,296,44,44		Mira Tanaka,Map pin
+0.0.0.0.0.0.16	GenericElement			989,294,44,44		Nico Rasmussen,Map pin
+0.0.0.0.0.0.17	GenericElement			975,284,44,44		Opal Ambrose,Map pin
+0.0.0.0.0.0.18	GenericElement			1008,248,44,44		Pavel Ferro,Map pin
+0.0.0.0.0.0.19	GenericElement			1051,265,44,44		Quinn Sato,Map pin
+0.0.0.0.0.0.20	GenericElement			1052,265,44,44		Rosa Brandt,Map pin
+0.0.0.0.0.0.21	GenericElement			960,289,44,44		Silas Haldane,Map pin
+0.0.0.0.0.0.22	GenericElement			968,306,44,44		Tess Thorne,Map pin
+0.0.0.0.0.0.23	GenericElement			999,260,44,44		Umar Quill,Map pin
+0.0.0.0.0.0.24	GenericElement			1031,318,44,44		Vera Ibsen,Map pin
+0.0.0.0.0.0.25	GenericElement			1038,307,44,44		Wren Varga,Map pin
+0.0.0.0.0.0.26	GenericElement			981,308,44,44		Xavi Okafor,Map pin
+0.0.0.0.0.0.27	GenericElement			1051,265,44,44		Yara Novak,Map pin
+0.0.0.0.0.0.28	GenericElement			958,288,44,44		Zane Whitlow,Map pin
+0.0.0.0.0.0.29	GenericElement			1036,301,44,44		Anya Lindqvist,Map pin
+0.0.0.0.0.0.30	GenericElement			998,262,44,44		Basil Oduya,Map pin
+0.0.0.0.0.0.31	GenericElement			1046,280,44,44		Cyra Yilmaz,Map pin
+0.0.0.0.0.0.32	GenericElement			1008,276,44,44		Dex Marsh,Map pin
+0.0.0.0.0.0.33	GenericElement			949,297,44,44		Elio Pryce,Map pin
+0.0.0.0.0.0.34	GenericElement			1028,269,44,44		Sage,Map pin
+0.0.0.0.0.0.35	GenericElement			978,283,44,44		Gus Tanaka,Map pin
+0.0.0.0.0.0.36	GenericElement			981,266,44,44		Hana Rasmussen,Map pin
+0.0.0.0.0.0.37	GenericElement			995,280,44,44		Ivo Ambrose,Map pin
+0.0.0.0.0.0.38	GenericElement			998,262,44,44		Juno Ferro,Map pin
+0.0.0.0.0.0.39	GenericElement			990,284,44,44		Kai Sato,Map pin
+0.0.0.0.0.0.40	GenericElement			1013,248,44,44		Lark Brandt,Map pin
+0.0.0.0.0.0.41	GenericElement			1032,319,44,44		Milo Haldane,Map pin
+0.0.0.0.0.0.42	GenericElement			978,283,44,44		Nell Thorne,Map pin
+0.0.0.0.0.0.43	GenericElement			1073,278,44,44		Oren Quill,Map pin
+0.0.0.0.0.0.44	GenericElement			469,1051,44,44		+1 (555) 010-0041,Map pin
+0.0.0.0.0.0.45	GenericElement			469,1052,44,44		Rafe Varga,Map pin
+0.0.0.0.0.0.46	GenericElement			1029,-586,44,44		Sage Okafor,Map pin
+0.0.0.0.0.0.47	GenericElement			1211,-551,44,44		Theo Novak,Map pin
+0.0.0.0.0.0.48	GenericElement			1235,-498,44,44		Uma Whitlow,Map pin
+0.0.0.0.0.0.49	GenericElement			1214,266,44,44		Vik Lindqvist,Map pin
+0.0.0.0.0.0.50	GenericElement			862,96,44,44		Wynn Oduya,Map pin
+0.0.0.0.0.0.51	GenericElement			856,-921,44,44		Ari Yilmaz,Map pin
+0.0.0.0.0.0.52	GenericElement			1146,-691,44,44		Bea Marsh,Map pin
+0.0.0.0.0.0.53	GenericElement			1184,0,44,44		Avery Pryce,Map pin
+0.0.0.0.0.0.54	GenericElement			863,102,44,44		Bram Zubiri,Map pin
+0.0.0.0.0.0.55	GenericElement			1122,-474,44,44		Cleo Tanaka,Map pin
+0.0.0.0.0.0.56	GenericElement			-380,631,44,44		Dario Rasmussen,Map pin
+0.0.0.0.0.0.57	Button	button		1296,822,36,36		Zoom in
+0.0.0.0.0.0.58	Button	button		1296,786,36,36		Zoom out
+0.0.0.0.0.0.59	Image	image		0,32,1352,843		Map
+0.0.0.0.0.0.59.0	GenericElement		VKPointFeature	1084,22,30,30		North Quarter
+0.0.0.0.0.0.59.1	GenericElement		VKPointFeature	38,41,29,30		Mill Park
+0.0.0.0.0.0.59.2	GenericElement		VKPointFeature	1016,46,30,30		Harbor Flats
+0.0.0.0.0.0.59.3	GenericElement		VKPointFeature	720,103,30,30		Old Town
+0.0.0.0.0.0.59.4	GenericElement		VKPointFeature	871,103,30,30		Cedar Hill
+0.0.0.0.0.0.59.5	GenericElement		VKPointFeature	1173,114,30,30		Lantern Bay
+0.0.0.0.0.0.59.6	GenericElement		VKPointFeature	939,163,30,30		West Commons
+0.0.0.0.0.0.59.7	GenericElement		VKPointFeature	826,163,30,30		Stone Bridge
+0.0.0.0.0.0.59.8	GenericElement		VKPointFeature	216,199,30,30		Orchard Row
+0.0.0.0.0.0.59.9	GenericElement		VKPointFeature	1284,204,30,30		Kite Point
+0.0.0.0.0.0.59.10	GenericElement		VKPointFeature	183,244,30,30		Upper Meadow
+0.0.0.0.0.0.59.11	GenericElement		VKPointFeature	1106,248,30,30		Saltworks
+0.0.0.0.0.0.59.12	GenericElement		VKPointFeature	1106,250,30,30		Ferry Landing
+0.0.0.0.0.0.59.13	GenericElement		VKPointFeature	1049,250,30,30		Clocktower
+0.0.0.0.0.0.59.14	GenericElement		VKPointFeature	1081,250,30,30		Riverbend
+0.0.0.0.0.0.59.15	GenericElement		VKPointFeature	1093,253,30,30		Copper Street Cafe
+0.0.0.0.0.0.59.16	GenericElement		VKPointFeature	1091,258,30,30		Tannery Market
+0.0.0.0.0.0.59.17	GenericElement		VKPointFeature	1110,263,30,30		Lakeside School
+0.0.0.0.0.0.59.18	GenericElement		VKPointFeature	1070,266,30,30		Pine Hollow
+0.0.0.0.0.0.59.19	GenericElement		VKPointFeature	1109,267,30,30		Signal Hill
+0.0.0.0.0.0.59.20	GenericElement		VKPointFeature	73,268,30,30		North Quarter 20
+0.0.0.0.0.0.59.21	GenericElement		VKPointFeature	1056,273,30,30		Mill Park 21
+0.0.0.0.0.0.59.22	GenericElement		VKPointFeature	1056,274,30,30		Harbor Flats 22
+0.0.0.0.0.0.59.23	GenericElement		VKPointFeature	1056,274,30,30		Old Town 23
+0.0.0.0.0.0.59.24	GenericElement		VKPointFeature	1059,279,30,30		Cedar Hill 24
+0.0.0.0.0.0.59.25	GenericElement		VKPointFeature	1076,287,30,30		Lantern Bay 25
+0.0.0.0.0.0.59.26	GenericElement		VKPointFeature	863,287,30,30		West Commons 26
+0.0.0.0.0.0.59.27	GenericElement		VKPointFeature	1136,290,30,30		Stone Bridge 27
+0.0.0.0.0.0.59.28	GenericElement		VKPointFeature	1110,290,30,30		Orchard Row 28
+0.0.0.0.0.0.59.29	GenericElement		VKPointFeature	1136,291,30,30		Kite Point 29
+0.0.0.0.0.0.59.30	GenericElement		VKPointFeature	1121,293,30,30		Upper Meadow 30
+0.0.0.0.0.0.59.31	GenericElement		VKPointFeature	1114,295,30,30		Saltworks 31
+0.0.0.0.0.0.59.32	GenericElement		VKPointFeature	1121,295,30,30		Ferry Landing 32
+0.0.0.0.0.0.59.33	GenericElement		VKPointFeature	1095,296,30,30		Clocktower 33
+0.0.0.0.0.0.59.34	GenericElement		VKPointFeature	251,296,30,30		Riverbend 34
+0.0.0.0.0.0.59.35	GenericElement		VKPointFeature	1106,301,30,30		Copper Street Cafe 35
+0.0.0.0.0.0.59.36	GenericElement		VKPointFeature	1144,301,30,30		Tannery Market 36
+0.0.0.0.0.0.59.37	GenericElement		VKPointFeature	1114,302,30,30		Lakeside School 37
+0.0.0.0.0.0.59.38	GenericElement		VKPointFeature	1116,302,30,30		Pine Hollow 38
+0.0.0.0.0.0.59.39	GenericElement		VKPointFeature	1094,303,30,30		Signal Hill 39
+0.0.0.0.0.0.59.40	GenericElement		VKPointFeature	1224,304,30,30		North Quarter 40
+0.0.0.0.0.0.59.41	GenericElement		VKPointFeature	1133,305,30,30		Mill Park 41
+0.0.0.0.0.0.60	GenericElement			1052,266,42,44		My Location
+0.0.0.0.0.0.61	GenericElement			987,286,44,44		Avery Quill,Map pin
+0.0.0.0.0.0.62	GenericElement			982,309,44,44		Bram Ibsen,Map pin
+0.0.0.0.0.0.63	GenericElement			994,289,44,44		Cleo Varga,Map pin
+0.0.0.0.0.0.64	GenericElement			1017,307,44,44		Dario Okafor,Map pin
+0.0.0.0.0.0.65	GenericElement			1020,310,44,44		Esme Novak,Map pin
+0.0.0.0.0.0.66	GenericElement			1003,269,44,44		Felix Whitlow,Map pin
+0.0.0.0.0.0.67	GenericElement			1045,263,44,44		Greta Lindqvist,Map pin
+0.0.0.0.0.0.68	GenericElement			973,295,44,44		Hugo Oduya,Map pin
+0.0.0.0.0.0.69	GenericElement			1001,290,44,44		Iris Yilmaz,Map pin
+0.0.0.0.0.0.70	GenericElement			1050,300,44,44		Jonah Marsh,Map pin
+0.0.0.0.0.0.71	GenericElement			968,284,44,44		Kira Pryce,Map pin
+0.0.0.0.0.0.72	GenericElement			964,276,44,44		Leon Zubiri,Map pin
+0.0.0.0.0.0.73	GenericElement			991,296,44,44		Mira Tanaka,Map pin
+0.0.0.0.0.0.74	GenericElement			989,294,44,44		Nico Rasmussen,Map pin
+0.0.0.0.0.0.75	GenericElement			975,284,44,44		Opal Ambrose,Map pin
+0.0.0.0.0.0.76	GenericElement			1008,248,44,44		Pavel Ferro,Map pin
+0.0.0.0.0.0.77	GenericElement			1051,265,44,44		Quinn Sato,Map pin
+0.0.0.0.0.0.78	GenericElement			1052,265,44,44		Rosa Brandt,Map pin
+0.0.0.0.0.0.79	GenericElement			960,289,44,44		Silas Haldane,Map pin
+0.0.0.0.0.0.80	GenericElement			968,306,44,44		Tess Thorne,Map pin
+0.0.0.0.0.0.81	GenericElement			999,260,44,44		Umar Quill,Map pin
+0.0.0.0.0.0.82	GenericElement			1031,318,44,44		Vera Ibsen,Map pin
+0.0.0.0.0.0.83	GenericElement			1038,307,44,44		Wren Varga,Map pin
+0.0.0.0.0.0.84	GenericElement			981,308,44,44		Xavi Okafor,Map pin
+0.0.0.0.0.0.85	GenericElement			1051,265,44,44		Yara Novak,Map pin
+0.0.0.0.0.0.86	GenericElement			958,288,44,44		Zane Whitlow,Map pin
+0.0.0.0.0.0.87	GenericElement			1036,301,44,44		Anya Lindqvist,Map pin
+0.0.0.0.0.0.88	GenericElement			998,262,44,44		Basil Oduya,Map pin
+0.0.0.0.0.0.89	GenericElement			1046,280,44,44		Cyra Yilmaz,Map pin
+0.0.0.0.0.0.90	GenericElement			1008,276,44,44		Dex Marsh,Map pin
+0.0.0.0.0.0.91	GenericElement			949,297,44,44		Elio Pryce,Map pin
+0.0.0.0.0.0.92	GenericElement			1028,269,44,44		Sage,Map pin
+0.0.0.0.0.0.93	GenericElement			978,283,44,44		Gus Tanaka,Map pin
+0.0.0.0.0.0.94	GenericElement			981,266,44,44		Hana Rasmussen,Map pin
+0.0.0.0.0.0.95	GenericElement			995,280,44,44		Ivo Ambrose,Map pin
+0.0.0.0.0.0.96	GenericElement			998,262,44,44		Juno Ferro,Map pin
+0.0.0.0.0.0.97	GenericElement			990,284,44,44		Kai Sato,Map pin
+0.0.0.0.0.0.98	GenericElement			1013,248,44,44		Lark Brandt,Map pin
+0.0.0.0.0.0.99	GenericElement			1032,319,44,44		Milo Haldane,Map pin
+0.0.0.0.0.0.100	GenericElement			978,283,44,44		Nell Thorne,Map pin
+0.0.0.0.0.0.101	GenericElement			1073,278,44,44		Oren Quill,Map pin
+0.0.0.0.0.0.102	GenericElement			1211,-551,44,44		Theo Novak,Map pin
+0.0.0.0.0.0.103	GenericElement			1235,-498,44,44		Uma Whitlow,Map pin
+0.0.0.0.0.0.104	GenericElement			1214,266,44,44		Vik Lindqvist,Map pin
+0.0.0.0.0.0.105	GenericElement			862,96,44,44		Wynn Oduya,Map pin
+0.0.0.0.0.0.106	GenericElement			1184,0,44,44		Avery Pryce,Map pin
+0.0.0.0.0.0.107	GenericElement			863,102,44,44		Bram Zubiri,Map pin
+0.0.0.0.0.0.108	GenericElement			1122,-474,44,44		Cleo Tanaka,Map pin
+0.0.0.0.0.0.109	Button	button		1296,786,36,36		Zoom out
+0.0.0.0.0.0.110	Button	button		1296,822,36,36		Zoom in
+0.0.0.0.0.0.111	Link	link		258,854,29,11		Legal
+0.0.0.1.0.0	TabGroup	tab group		18,84,272,32		
+0.0.0.1.0.0.0	RadioButton	tab		18,84,90,32	1	People
+0.0.0.1.0.0.1	RadioButton	tab		108,84,91,32	0	Devices
+0.0.0.1.0.0.2	RadioButton	tab		199,84,91,32	0	Items
+0.0.0.1.0.1	Group	table		8,125,292,742		
+0.0.0.1.0.1.0	Group	group	HomeElementCell	16,126,276,54		
+0.0.0.1.0.1.0.0	StaticText	text	HomeElementCell	16,126,276,54		Me, Rivermont, CA
+0.0.0.1.0.1.1	Group	group	HomeElementCell	16,180,276,54		
+0.0.0.1.0.1.1.0	StaticText	text	HomeElementCell	16,180,276,54		Yara Novak, Rivermont, CA , Paused, 0 mi
+0.0.0.1.0.1.2	Group	group	HomeElementCell	16,234,276,54		
+0.0.0.1.0.1.2.0	StaticText	text	HomeElementCell	16,234,276,54		Rosa Brandt, Rivermont, CA , Paused, 0 mi
+0.0.0.1.0.1.3	Group	group	HomeElementCell	16,288,276,54		
+0.0.0.1.0.1.3.0	StaticText	text	HomeElementCell	16,288,276,54		Quinn Sato, Rivermont, CA , Paused, 0 mi
+0.0.0.1.0.1.4	Group	group	HomeElementCell	16,342,276,54		
+0.0.0.1.0.1.4.0	StaticText	text	HomeElementCell	16,342,276,54		Greta Lindqvist, Rivermont, CA , Paused, 0.1 mi
+0.0.0.1.0.1.5	Group	group	HomeElementCell	16,396,276,54		
+0.0.0.1.0.1.5.0	StaticText	text	HomeElementCell	16,396,276,54		Cyra Yilmaz, Rivermont, CA , Paused, 0.2 mi
+0.0.0.1.0.1.6	Group	group	HomeElementCell	16,450,276,54		
+0.0.0.1.0.1.6.0	StaticText	text	HomeElementCell	16,450,276,54		Sage, Rivermont, CA , Paused, 0.3 mi
+0.0.0.1.0.1.7	Group	group	HomeElementCell	16,504,276,54		
+0.0.0.1.0.1.7.0	StaticText	text	HomeElementCell	16,504,276,54		Oren Quill, Rivermont, CA , Paused, 0.3 mi
+0.0.0.1.0.1.8	Group	group	HomeElementCell	16,558,276,54		
+0.0.0.1.0.1.8.0	StaticText	text	HomeElementCell	16,558,276,54		Jonah Marsh, Rivermont, CA , Paused, 0.4 mi
+0.0.0.1.0.1.9	Group	group	HomeElementCell	16,612,276,54		
+0.0.0.1.0.1.9.0	StaticText	text	HomeElementCell	16,612,276,54		Anya Lindqvist, Rivermont, CA , Paused, 0.4 mi
+0.0.0.1.0.1.10	Group	group	HomeElementCell	16,666,276,54		
+0.0.0.1.0.1.10.0	StaticText	text	HomeElementCell	16,666,276,54		Lark Brandt, Rivermont, CA , Paused, 0.5 mi
+0.0.0.1.0.1.11	Group	group	HomeElementCell	16,720,276,54		
+0.0.0.1.0.1.11.0	StaticText	text	HomeElementCell	16,720,276,54		Wren Varga, Rivermont, CA , Paused, 0.5 mi
+0.0.0.1.0.1.12	Group	group	HomeElementCell	16,774,276,54		
+0.0.0.1.0.1.12.0	StaticText	text	HomeElementCell	16,774,276,54		Dex Marsh, Rivermont, CA , Paused, 0.5 mi
+0.0.0.1.0.1.13	Group	group	HomeElementCell	16,828,276,54		
+0.0.0.1.0.1.13.0	StaticText	text	HomeElementCell	16,828,276,54		Felix Whitlow, Rivermont, CA , Paused, 0.6 mi
+0.1	Toolbar	toolbar		0,32,1352,52		
+0.1.0	Button	button		256,32,44,52		add
+0.1.1	Button	button		1225,32,42,52		show map
+0.1.2	Button	button		1267,32,37,52		location services
+0.1.3	Button	button		1304,32,44,52		show in 3d
+0.2	Button	close button		18,50,16,16		
+0.3	Button	full screen button		64,50,16,16		
+0.4	Button	minimize button		41,50,16,16		
+# devices
+0	Window	standard window	SceneWindow	0,32,1352,843		Find My
+0.0.0	Group	group	FindMy.Application	0,32,1352,843		
+0.0.0.0.0.0.0	Button	button		1250,822,36,36	Heading: 0 degrees North	Compass
+0.0.0.0.0.0.1	GenericElement			762,456,42,44		My Location
+0.0.0.0.0.0.2	GenericElement			762,456,42,44		My Location
+0.0.0.0.0.0.3	GenericElement			714,412,136,133		Sam’s MacBook Pro, Sam’s iPhone, and 1 device, Map pin
+0.0.0.0.0.0.4	Button	button		1296,822,36,36		Zoom in
+0.0.0.0.0.0.5	Button	button		1296,786,36,36		Zoom out
+0.0.0.0.0.0.6	Image	image		0,32,1352,843		Map
+0.0.0.0.0.0.6.0	GenericElement		VKPointFeature	408,19,30,30		Harbor Flats 42
+0.0.0.0.0.0.6.1	GenericElement		VKPointFeature	14,49,30,30		Old Town 43
+0.0.0.0.0.0.6.2	GenericElement		VKPointFeature	803,67,30,30		Cedar Hill 44
+0.0.0.0.0.0.6.3	GenericElement		VKPointFeature	452,81,30,30		Lantern Bay 45
+0.0.0.0.0.0.6.4	GenericElement		VKPointFeature	597,85,30,30		West Commons 46
+0.0.0.0.0.0.6.5	GenericElement		VKPointFeature	20,87,30,30		Stone Bridge 47
+0.0.0.0.0.0.6.6	GenericElement		VKPointFeature	189,88,30,30		Orchard Row 48
+0.0.0.0.0.0.6.7	GenericElement		VKPointFeature	833,118,30,30		Kite Point 49
+0.0.0.0.0.0.6.8	GenericElement		VKPointFeature	23,118,30,30		Upper Meadow 50
+0.0.0.0.0.0.6.9	GenericElement		VKPointFeature	822,148,30,30		Saltworks 51
+0.0.0.0.0.0.6.10	GenericElement		VKPointFeature	37,174,29,30		Ferry Landing 52
+0.0.0.0.0.0.6.11	GenericElement		VKPointFeature	361,187,30,30		Clocktower 53
+0.0.0.0.0.0.6.12	GenericElement		VKPointFeature	957,187,30,30		Riverbend 54
+0.0.0.0.0.0.6.13	GenericElement		VKPointFeature	1074,196,30,30		Copper Street Cafe 55
+0.0.0.0.0.0.6.14	GenericElement		VKPointFeature	-6,208,30,30		Tannery Market 56
+0.0.0.0.0.0.6.15	GenericElement		VKPointFeature	843,218,30,30		Lakeside School 57
+0.0.0.0.0.0.6.16	GenericElement		VKPointFeature	792,270,30,30		Pine Hollow 58
+0.0.0.0.0.0.6.17	GenericElement		VKPointFeature	838,271,30,30		Signal Hill 59
+0.0.0.0.0.0.6.18	GenericElement		VKPointFeature	273,274,30,30		North Quarter 60
+0.0.0.0.0.0.6.19	GenericElement		VKPointFeature	1230,285,30,30		Mill Park 61
+0.0.0.0.0.0.6.20	GenericElement		VKPointFeature	1089,302,30,30		Harbor Flats 62
+0.0.0.0.0.0.6.21	GenericElement		VKPointFeature	1227,326,30,30		Old Town 63
+0.0.0.0.0.0.6.22	GenericElement		VKPointFeature	107,326,30,30		Cedar Hill 64
+0.0.0.0.0.0.6.23	GenericElement		VKPointFeature	838,333,30,30		Lantern Bay 65
+0.0.0.0.0.0.6.24	GenericElement		VKPointFeature	1002,359,30,29		West Commons 66
+0.0.0.0.0.0.6.25	GenericElement		VKPointFeature	409,370,30,30		Lantern Bay 45
+0.0.0.0.0.0.6.26	GenericElement		VKPointFeature	107,401,30,30		Stone Bridge 67
+0.0.0.0.0.0.6.27	GenericElement		VKPointFeature	577,410,30,30		Orchard Row 68
+0.0.0.0.0.0.6.28	GenericElement		VKPointFeature	6,441,29,30		Kite Point 69
+0.0.0.0.0.0.6.29	GenericElement		VKPointFeature	710,443,30,30		Upper Meadow 70
+0.0.0.0.0.0.6.30	GenericElement		VKPointFeature	1090,448,30,30		Saltworks 71
+0.0.0.0.0.0.6.31	GenericElement		VKPointFeature	826,472,30,30		Ferry Landing 72
+0.0.0.0.0.0.6.32	GenericElement		VKPointFeature	1243,472,30,30		Clocktower 73
+0.0.0.0.0.0.6.33	GenericElement		VKPointFeature	522,497,30,30		Riverbend 74
+0.0.0.0.0.0.6.34	GenericElement		VKPointFeature	452,503,30,30		Copper Street Cafe 75
+0.0.0.0.0.0.6.35	GenericElement		VKPointFeature	867,505,30,30		Tannery Market 76
+0.0.0.0.0.0.6.36	GenericElement		VKPointFeature	1116,510,30,30		Lakeside School 77
+0.0.0.0.0.0.6.37	GenericElement		VKPointFeature	744,544,30,30		Pine Hollow 78
+0.0.0.0.0.0.6.38	GenericElement		VKPointFeature	1252,551,30,30		Signal Hill 79
+0.0.0.0.0.0.6.39	GenericElement		VKPointFeature	959,557,30,30		North Quarter 80
+0.0.0.0.0.0.6.40	GenericElement		VKPointFeature	33,574,30,30		Mill Park 81
+0.0.0.0.0.0.6.41	GenericElement		VKPointFeature	1019,579,30,30		Harbor Flats 82
+0.0.0.0.0.0.6.42	GenericElement		VKPointFeature	310,579,30,30		Old Town 83
+0.0.0.0.0.0.6.43	GenericElement		VKPointFeature	1301,580,30,30		Cedar Hill 84
+0.0.0.0.0.0.6.44	GenericElement		VKPointFeature	-12,591,30,30		Lantern Bay 85
+0.0.0.0.0.0.6.45	GenericElement		VKPointFeature	1132,600,30,30		West Commons 86
+0.0.0.0.0.0.6.46	GenericElement		VKPointFeature	764,604,30,30		Stone Bridge 87
+0.0.0.0.0.0.6.47	GenericElement		VKPointFeature	884,619,30,30		Orchard Row 88
+0.0.0.0.0.0.6.48	GenericElement		VKPointFeature	325,621,30,30		Kite Point 89
+0.0.0.0.0.0.6.49	GenericElement		VKPointFeature	883,656,30,30		Upper Meadow 90
+0.0.0.0.0.0.6.50	GenericElement		VKPointFeature	1136,662,30,30		Saltworks 91
+0.0.0.0.0.0.6.51	GenericElement		VKPointFeature	82,691,30,30		Ferry Landing 92
+0.0.0.0.0.0.6.52	GenericElement		VKPointFeature	890,714,30,30		Clocktower 93
+0.0.0.0.0.0.6.53	GenericElement		VKPointFeature	873,828,30,30		Riverbend 94
+0.0.0.0.0.0.6.54	GenericElement		VKPointFeature	1316,853,30,30		Copper Street Cafe 95
+0.0.0.0.0.0.6.55	GenericElement		VKPointFeature	1204,854,30,30		Tannery Market 96
+0.0.0.0.0.0.7	GenericElement			762,456,42,44		My Location
+0.0.0.0.0.0.8	GenericElement			714,412,136,133		Sam’s MacBook Pro, Sam’s iPhone, and 1 device, Map pin
+0.0.0.0.0.0.9	Button	button		1296,786,36,36		Zoom out
+0.0.0.0.0.0.10	Button	button		1296,822,36,36		Zoom in
+0.0.0.0.0.0.11	Link	link		258,854,29,11		Legal
+0.0.0.1.0.0	TabGroup	tab group		18,84,272,32		
+0.0.0.1.0.0.0	RadioButton	tab		18,84,90,32	0	People
+0.0.0.1.0.0.1	RadioButton	tab		108,84,91,32	1	Devices
+0.0.0.1.0.0.2	RadioButton	tab		199,84,91,32	0	Items
+0.0.0.1.0.1	Group	table		8,125,292,742		
+0.0.0.1.0.1.0	Group	group	HomeElementCell	16,125,276,54		
+0.0.0.1.0.1.0.0	StaticText	text	HomeElementCell	16,125,276,54		Sam’s MacBook Pro, This Mac, With You
+0.0.0.1.0.1.1	Group	group	HomeElementCell	16,179,276,54		
+0.0.0.1.0.1.1.0	StaticText	text	HomeElementCell	16,179,276,54		iPad, Home , Paused, 0 mi
+0.0.0.1.0.1.2	Group	group	HomeElementCell	16,233,276,54		
+0.0.0.1.0.1.2.0	StaticText	text	HomeElementCell	16,233,276,54		Sam’s iPhone, Home , Paused, 0 mi
+0.0.0.1.0.1.3	Group	group	HomeElementCell	16,287,276,54		
+0.0.0.1.0.1.3.0	StaticText	text	HomeElementCell	16,287,276,54		Sam Rivera, Paused
+0.0.0.1.0.1.4	Group	group	HomeElementCell	16,341,276,54		
+0.0.0.1.0.1.4.0	StaticText	text	HomeElementCell	16,341,276,54		Sam Rivera, Paused
+0.0.0.1.0.1.5	Group	group	HomeElementCell	16,395,276,54		
+0.0.0.1.0.1.5.0	StaticText	text	HomeElementCell	16,395,276,54		Sam Rivera’s AirPods Pro, Paused
+0.0.0.1.0.1.6	Group	group	HomeElementCell	16,449,276,54		
+0.0.0.1.0.1.6.0	StaticText	text	HomeElementCell	16,449,276,54		Pip’s AirPods Pro - Find My, Paused
+0.0.0.1.0.1.7	Group	group	HomeElementCell	16,503,276,54		
+0.0.0.1.0.1.7.0	StaticText	text	HomeElementCell	16,503,276,54		Tamsin's Beats Studio Buds, Paused
+0.0.0.1.0.1.8	Group	group	HomeElementCell	16,557,276,54		
+0.0.0.1.0.1.8.0	StaticText	text	HomeElementCell	16,557,276,54		Tamsin’s MacBook Air, Paused
+0.1	Toolbar	toolbar		0,32,1352,52		
+0.1.0	Button	button		256,32,44,52		add
+0.1.1	Button	button		1225,32,42,52		show map
+0.1.2	Button	button		1267,32,37,52		location services
+0.1.3	Button	button		1304,32,44,52		show in 3d
+0.2	Button	close button		18,50,16,16		
+0.3	Button	full screen button		64,50,16,16		
+0.4	Button	minimize button		41,50,16,16		
+# items
+0	Window	standard window	SceneWindow	0,32,1352,843		Find My
+0.0.0	Group	group	FindMy.Application	0,32,1352,843		
+0.0.0.0.0.0.0	Button	button		1250,822,36,36	Heading: 0 degrees North	Compass
+0.0.0.0.0.0.1	GenericElement			763,457,42,44		My Location
+0.0.0.0.0.0.2	GenericElement			763,457,42,44		My Location
+0.0.0.0.0.0.3	Button	button		1296,822,36,36		Zoom in
+0.0.0.0.0.0.4	Button	button		1296,786,36,36		Zoom out
+0.0.0.0.0.0.5	Image	image		0,32,1352,843		Map
+0.0.0.0.0.0.5.0	GenericElement		VKPointFeature	1006,41,30,30		Lakeside School 97
+0.0.0.0.0.0.5.1	GenericElement		VKPointFeature	978,74,30,30		Lantern Bay 65
+0.0.0.0.0.0.5.2	GenericElement		VKPointFeature	1155,133,30,30		Pine Hollow 98
+0.0.0.0.0.0.5.3	GenericElement		VKPointFeature	1022,179,30,30		Signal Hill 99
+0.0.0.0.0.0.5.4	GenericElement		VKPointFeature	1037,241,30,30		North Quarter 100
+0.0.0.0.0.0.5.5	GenericElement		VKPointFeature	990,255,30,30		Mill Park 101
+0.0.0.0.0.0.5.6	GenericElement		VKPointFeature	449,263,30,30		Harbor Flats 102
+0.0.0.0.0.0.5.7	GenericElement		VKPointFeature	1178,302,30,30		Old Town 103
+0.0.0.0.0.0.5.8	GenericElement		VKPointFeature	196,307,30,30		Orchard Row 68
+0.0.0.0.0.0.5.9	GenericElement		VKPointFeature	687,319,30,30		Cedar Hill 104
+0.0.0.0.0.0.5.10	GenericElement		VKPointFeature	589,325,30,30		Lantern Bay 105
+0.0.0.0.0.0.5.11	GenericElement		VKPointFeature	1064,362,30,30		West Commons 106
+0.0.0.0.0.0.5.12	GenericElement		VKPointFeature	987,379,30,30		Old Town 43
+0.0.0.0.0.0.5.13	GenericElement		VKPointFeature	913,387,30,30		Stone Bridge 107
+0.0.0.0.0.0.5.14	GenericElement		VKPointFeature	595,406,30,30		Upper Meadow 70
+0.0.0.0.0.0.5.15	GenericElement		VKPointFeature	1091,415,30,30		Orchard Row 108
+0.0.0.0.0.0.5.16	GenericElement		VKPointFeature	956,416,30,30		Kite Point 109
+0.0.0.0.0.0.5.17	GenericElement		VKPointFeature	681,429,30,30		Upper Meadow 110
+0.0.0.0.0.0.5.18	GenericElement		VKPointFeature	941,491,30,30		Ferry Landing 72
+0.0.0.0.0.0.5.19	GenericElement		VKPointFeature	586,498,30,30		Saltworks 111
+0.0.0.0.0.0.5.20	GenericElement		VKPointFeature	444,509,30,30		Ferry Landing 112
+0.0.0.0.0.0.5.21	GenericElement		VKPointFeature	142,516,30,29		Clocktower 113
+0.0.0.0.0.0.5.22	GenericElement		VKPointFeature	1053,530,30,30		Riverbend 114
+0.0.0.0.0.0.5.23	GenericElement		VKPointFeature	32,534,30,30		Copper Street Cafe 115
+0.0.0.0.0.0.5.24	GenericElement		VKPointFeature	914,540,30,30		Tannery Market 116
+0.0.0.0.0.0.5.25	GenericElement		VKPointFeature	835,544,30,30		Lakeside School 117
+0.0.0.0.0.0.5.26	GenericElement		VKPointFeature	151,557,30,30		Pine Hollow 118
+0.0.0.0.0.0.5.27	GenericElement		VKPointFeature	1196,559,30,30		Signal Hill 119
+0.0.0.0.0.0.5.28	GenericElement		VKPointFeature	31,566,30,30		Riverbend 74
+0.0.0.0.0.0.5.29	GenericElement		VKPointFeature	1013,567,30,30		North Quarter 120
+0.0.0.0.0.0.5.30	GenericElement		VKPointFeature	1066,592,30,30		Tannery Market 76
+0.0.0.0.0.0.5.31	GenericElement		VKPointFeature	1143,598,30,30		Mill Park 121
+0.0.0.0.0.0.5.32	GenericElement		VKPointFeature	903,601,30,30		Harbor Flats 122
+0.0.0.0.0.0.5.33	GenericElement		VKPointFeature	594,613,30,30		Old Town 123
+0.0.0.0.0.0.5.34	GenericElement		VKPointFeature	1044,619,30,30		Cedar Hill 124
+0.0.0.0.0.0.5.35	GenericElement		VKPointFeature	1326,639,30,30		Lantern Bay 125
+0.0.0.0.0.0.5.36	GenericElement		VKPointFeature	1091,653,30,30		West Commons 126
+0.0.0.0.0.0.5.37	GenericElement		VKPointFeature	1188,665,30,30		Stone Bridge 127
+0.0.0.0.0.0.5.38	GenericElement		VKPointFeature	951,671,30,30		Orchard Row 128
+0.0.0.0.0.0.5.39	GenericElement		VKPointFeature	152,677,30,30		Kite Point 129
+0.0.0.0.0.0.5.40	GenericElement		VKPointFeature	814,693,30,30		Upper Meadow 130
+0.0.0.0.0.0.5.41	GenericElement		VKPointFeature	697,709,30,30		Pine Hollow 78
+0.0.0.0.0.0.5.42	GenericElement		VKPointFeature	1014,725,30,30		Saltworks 131
+0.0.0.0.0.0.5.43	GenericElement		VKPointFeature	154,749,30,30		Ferry Landing 132
+0.0.0.0.0.0.5.44	GenericElement		VKPointFeature	1089,759,30,30		Clocktower 133
+0.0.0.0.0.0.5.45	GenericElement		VKPointFeature	1009,830,30,30		Riverbend 134
+0.0.0.0.0.0.5.46	GenericElement		VKPointFeature	60,840,30,30		Copper Street Cafe 135
+0.0.0.0.0.0.5.47	GenericElement		VKPointFeature	634,841,30,30		Tannery Market 136
+0.0.0.0.0.0.6	GenericElement			763,457,42,44		My Location
+0.0.0.0.0.0.7	Button	button		1296,786,36,36		Zoom out
+0.0.0.0.0.0.8	Button	button		1296,822,36,36		Zoom in
+0.0.0.0.0.0.9	Link	link		258,854,29,11		Legal
+0.0.0.1.0.0	TabGroup	tab group		18,84,272,32		
+0.0.0.1.0.0.0	RadioButton	tab		18,84,90,32	0	People
+0.0.0.1.0.0.1	RadioButton	tab		108,84,91,32	0	Devices
+0.0.0.1.0.0.2	RadioButton	tab		199,84,91,32	1	Items
+0.0.0.1.0.1	Group	table	ItemsTableView	8,125,292,742		
+0.0.0.1.0.1.0	Group	group	HomeElementCell	16,125,276,54		
+0.0.0.1.0.1.0.0	StaticText	text	HomeElementCell	16,125,276,54		Sam’s Backpack, Paused
+0.0.0.1.0.1.0.1	GenericElement		Battery	172,139,25,11		Battery charge is 15 percent.
+0.1	Toolbar	toolbar		0,32,1352,52		
+0.1.0	Button	button		256,32,44,52		add
+0.1.1	Button	button		1225,32,42,52		show map
+0.1.2	Button	button		1267,32,37,52		location services
+0.1.3	Button	button		1304,32,44,52		show in 3d
+0.2	Button	close button		18,50,16,16		
+0.3	Button	full screen button		64,50,16,16		
+0.4	Button	minimize button		41,50,16,16		
+# people page 2
+0.0.0.1.0.1.0	Group	group	HomeElementCell	16,125,276,54		
+0.0.0.1.0.1.0.0	StaticText	text	HomeElementCell	16,125,276,54		Pavel Ferro, Rivermont, CA , 2 min. ago, 0.5 mi
+0.0.0.1.0.1.1	Group	group	HomeElementCell	16,179,276,54		
+0.0.0.1.0.1.1.0	StaticText	text	HomeElementCell	16,179,276,54		Ivo Ambrose, Rivermont, CA , 2 min. ago, 0.6 mi
+0.0.0.1.0.1.2	Group	group	HomeElementCell	16,233,276,54		
+0.0.0.1.0.1.2.0	StaticText	text	HomeElementCell	16,233,276,54		Esme Novak, Rivermont, CA , Now, 0.6 mi
+0.0.0.1.0.1.3	Group	group	HomeElementCell	16,287,276,54		
+0.0.0.1.0.1.3.0	StaticText	text	HomeElementCell	16,287,276,54		Umar Quill, Rivermont, CA , 3 min. ago, 0.6 mi
+0.0.0.1.0.1.4	Group	group	HomeElementCell	16,341,276,54		
+0.0.0.1.0.1.4.0	StaticText	text	HomeElementCell	16,341,276,54		Basil Oduya, Larkport, CA , 2 min. ago, 0.6 mi
+0.0.0.1.0.1.5	Group	group	HomeElementCell	16,395,276,54		
+0.0.0.1.0.1.5.0	StaticText	text	HomeElementCell	16,395,276,54		Dario Okafor, Rivermont, CA , 1 min. ago, 0.6 mi
+0.0.0.1.0.1.6	Group	group	HomeElementCell	16,449,276,54		
+0.0.0.1.0.1.6.0	StaticText	text	HomeElementCell	16,449,276,54		Juno Ferro, Rivermont, CA , 1 min. ago, 0.6 mi
+0.0.0.1.0.1.7	Group	group	HomeElementCell	16,503,276,54		
+0.0.0.1.0.1.7.0	StaticText	text	HomeElementCell	16,503,276,54		Vera Ibsen, Rivermont, CA , 3 min. ago, 0.7 mi
+0.0.0.1.0.1.8	Group	group	HomeElementCell	16,557,276,54		
+0.0.0.1.0.1.8.0	StaticText	text	HomeElementCell	16,557,276,54		Iris Yilmaz, Rivermont, CA , 5 min. ago, 0.7 mi
+0.0.0.1.0.1.9	Group	group	HomeElementCell	16,611,276,54		
+0.0.0.1.0.1.9.0	StaticText	text	HomeElementCell	16,611,276,54		Milo Haldane, Rivermont, CA , 28 min. ago, 0.7 mi
+0.0.0.1.0.1.10	Group	group	HomeElementCell	16,665,276,54		
+0.0.0.1.0.1.10.0	StaticText	text	HomeElementCell	16,665,276,54		Cleo Varga, Address Unavailable , 2 min. ago, 0.7 mi
+0.0.0.1.0.1.11	Group	group	HomeElementCell	16,719,276,54		
+0.0.0.1.0.1.11.0	StaticText	text	HomeElementCell	16,719,276,54		Kai Sato, Rivermont, CA , Now, 0.7 mi
+0.0.0.1.0.1.12	Group	group	HomeElementCell	16,773,276,54		
+0.0.0.1.0.1.12.0	StaticText	text	HomeElementCell	16,773,276,54		Avery Quill, Home , Now, 0.8 mi
+0.0.0.1.0.1.13	Group	group	HomeElementCell	16,827,276,54		
+0.0.0.1.0.1.13.0	StaticText	text	HomeElementCell	16,827,276,54		Mira Tanaka, Rivermont, CA , Now, 0.8 mi
